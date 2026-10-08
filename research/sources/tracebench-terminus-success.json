@@ -1,0 +1,21 @@
+{
+  "traj_id": "terminus2-Anthropic__Claude-Sonnet-4-20250514-Thinking-amuse-install-ad1597ab",
+  "agent": "Terminus2",
+  "model": "Anthropic/Claude-Sonnet-4-20250514-Thinking",
+  "task_name": "amuse-install",
+  "task_slug": "amuse-install-ad1597ab",
+  "difficulty": "easy",
+  "category": "scientific-computing",
+  "tags": [
+    "simulation",
+    "astrophysics"
+  ],
+  "solved": true,
+  "step_count": 49,
+  "stage_count": 5,
+  "incorrect_error_stage_count": 0,
+  "trial_name": "amuse-install.1-of-1.2025-12-15__16-26-13",
+  "source_relpath": "terminus2/Anthropic__Claude-Sonnet-4-20250514-Thinking/terminus2-claude/amuse-install/amuse-install.1-of-1.2025-12-15__16-26-13",
+  "generated_at": "2026-03-05T00:31:36+00:00",
+  "artifact_path": "bench_artifacts/full/terminus2-Anthropic__Claude-Sonnet-4-20250514-Thinking-amuse-install-ad1597ab.tar.zst"
+}

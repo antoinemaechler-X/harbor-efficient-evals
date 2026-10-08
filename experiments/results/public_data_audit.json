@@ -1,0 +1,199 @@
+{
+  "scope": "data availability and schema audit; not a representative efficacy experiment",
+  "swebench_runs": [
+    {
+      "file": "swe-run-0-details.json",
+      "tasks": 500,
+      "resolved_rate": 0.744,
+      "total_reported_cost_usd": 360.6224985,
+      "cost_quantiles_p10_p50_p90": [
+        0.23208695000000001,
+        0.526363625,
+        1.4246821500000006
+      ],
+      "api_call_quantiles_p10_p50_p90": [
+        16.0,
+        34.0,
+        67.0
+      ],
+      "per_step_metrics_available_in_this_file": false
+    },
+    {
+      "file": "swe-run-1-details.json",
+      "tasks": 500,
+      "resolved_rate": 0.718,
+      "total_reported_cost_usd": 260.1295018,
+      "cost_quantiles_p10_p50_p90": [
+        0.10365467000000002,
+        0.320482575,
+        1.2546460150000007
+      ],
+      "api_call_quantiles_p10_p50_p90": [
+        10.0,
+        17.0,
+        34.0
+      ],
+      "per_step_metrics_available_in_this_file": false
+    },
+    {
+      "file": "swe-run-2-details.json",
+      "tasks": 500,
+      "resolved_rate": 0.554,
+      "total_reported_cost_usd": 48.3050376,
+      "cost_quantiles_p10_p50_p90": [
+        0.03067854,
+        0.0668508,
+        0.1677007
+      ],
+      "api_call_quantiles_p10_p50_p90": [
+        19.0,
+        41.0,
+        91.0
+      ],
+      "per_step_metrics_available_in_this_file": false
+    }
+  ],
+  "trace_samples": [
+    {
+      "file": "tracebench-terminus-success.tar.zst",
+      "selection": "first matching >=20-step Terminus2 run by outcome",
+      "archive_members": 197,
+      "has_atif_trajectory_json": false,
+      "episode_debug_keys": [
+        "litellm_trace_id",
+        "litellm_call_id",
+        "input",
+        "litellm_params",
+        "applied_guardrails",
+        "model",
+        "messages",
+        "optional_params",
+        "start_time",
+        "stream",
+        "user",
+        "call_type",
+        "completion_start_time",
+        "standard_callback_dynamic_params",
+        "stream_options",
+        "temperature",
+        "extra_body",
+        "custom_llm_provider",
+        "additional_args",
+        "log_event_type",
+        "api_call_start_time",
+        "llm_api_duration_ms",
+        "response_headers",
+        "original_response",
+        "api_key_sha256"
+      ],
+      "episode_debug_value_types": {
+        "litellm_trace_id": "str",
+        "litellm_call_id": "str",
+        "input": "list",
+        "litellm_params": "dict",
+        "applied_guardrails": "list",
+        "model": "str",
+        "messages": "list",
+        "optional_params": "dict",
+        "start_time": "str",
+        "stream": "bool",
+        "user": "str",
+        "call_type": "str",
+        "completion_start_time": "str",
+        "standard_callback_dynamic_params": "dict",
+        "stream_options": "str",
+        "temperature": "float",
+        "extra_body": "dict",
+        "custom_llm_provider": "str",
+        "additional_args": "dict",
+        "log_event_type": "str",
+        "api_call_start_time": "str",
+        "llm_api_duration_ms": "float",
+        "response_headers": "dict",
+        "original_response": "str",
+        "api_key_sha256": "str"
+      },
+      "note": "Legacy episode logs require normalization; no code from archives executed."
+    },
+    {
+      "file": "tracebench-terminus-failure.tar.zst",
+      "selection": "first matching >=20-step Terminus2 run by outcome",
+      "archive_members": 397,
+      "has_atif_trajectory_json": false,
+      "episode_debug_keys": [
+        "litellm_trace_id",
+        "litellm_call_id",
+        "input",
+        "litellm_params",
+        "applied_guardrails",
+        "model",
+        "messages",
+        "optional_params",
+        "start_time",
+        "stream",
+        "user",
+        "call_type",
+        "completion_start_time",
+        "standard_callback_dynamic_params",
+        "stream_options",
+        "temperature",
+        "extra_body",
+        "custom_llm_provider",
+        "additional_args",
+        "log_event_type",
+        "api_call_start_time",
+        "llm_api_duration_ms",
+        "response_headers",
+        "original_response",
+        "api_key_sha256"
+      ],
+      "episode_debug_value_types": {
+        "litellm_trace_id": "str",
+        "litellm_call_id": "str",
+        "input": "list",
+        "litellm_params": "dict",
+        "applied_guardrails": "list",
+        "model": "str",
+        "messages": "list",
+        "optional_params": "dict",
+        "start_time": "str",
+        "stream": "bool",
+        "user": "str",
+        "call_type": "str",
+        "completion_start_time": "str",
+        "standard_callback_dynamic_params": "dict",
+        "stream_options": "str",
+        "temperature": "float",
+        "extra_body": "dict",
+        "custom_llm_provider": "str",
+        "additional_args": "dict",
+        "log_event_type": "str",
+        "api_call_start_time": "str",
+        "llm_api_duration_ms": "float",
+        "response_headers": "dict",
+        "original_response": "str",
+        "api_key_sha256": "str"
+      },
+      "note": "Legacy episode logs require normalization; no code from archives executed."
+    }
+  ],
+  "tracebench": {
+    "rows": 3316,
+    "agents": {
+      "mini-SWE-agent": 1024,
+      "OpenHands": 1242,
+      "Terminus2": 923,
+      "SWE-agent": 127
+    },
+    "models": {
+      "Anthropic/Claude-Sonnet-4-20250514-Thinking": 531,
+      "DeepSeek/DeepSeek-V3.2": 641,
+      "DeepSeek/DeepSeekChat": 102,
+      "Moonshot/Kimi-K2-250905": 546,
+      "OpenAI/GPT-5": 973,
+      "Qwen/Qwen3-Coder-480B-A35B-Instruct": 523
+    },
+    "missing_artifacts": 25,
+    "warning": "Full manifest still needs provenance/task-version and selection audit; verified split is selected on errors."
+  }
+}

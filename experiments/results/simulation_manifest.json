@@ -1,0 +1,15 @@
+{
+  "seed": 20261005,
+  "repetitions": 10000,
+  "numpy_version": "2.3.5",
+  "data": "synthetic; one fixed full-outcome bank per scenario",
+  "target": "finite realized bank mean; randomness in evaluation audit/sample selection",
+  "interval_scope": "fixed design, fixed horizon; normal is approximate; Hoeffding is conservative",
+  "cost": "normalized assumed equal full-run costs; baseline uses at most audit expected cost",
+  "not_established": [
+    "real-trace efficiency",
+    "online Harbor savings",
+    "anytime validity",
+    "generalization across task populations"
+  ]
+}

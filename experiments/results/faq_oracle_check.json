@@ -1,0 +1,43 @@
+{
+  "p": [
+    0.1,
+    0.8
+  ],
+  "N": 2,
+  "n_b": 2,
+  "scope": "exact enumeration; interpretation-sensitive check of oracle policy, not Theorem 3.1",
+  "results": [
+    {
+      "label_semantics": "fixed bank, reused on duplicate",
+      "policy": "constant sqrt(p(1-p))",
+      "total_probability": 1.0000000000000002,
+      "mean_estimate": 0.4500000000000001,
+      "variance_about_theta_star": 0.09250000000000001,
+      "cross_moment_of_corrections": 0.0625
+    },
+    {
+      "label_semantics": "fixed bank, reused on duplicate",
+      "policy": "adaptive posterior residual moment",
+      "total_probability": 1.0,
+      "mean_estimate": 0.45000000000000007,
+      "variance_about_theta_star": 0.08821428571428572,
+      "cross_moment_of_corrections": 0.0625
+    },
+    {
+      "label_semantics": "fresh per query",
+      "policy": "constant sqrt(p(1-p))",
+      "total_probability": 1.0,
+      "mean_estimate": 0.45000000000000007,
+      "variance_about_theta_star": 0.06125000000000001,
+      "cross_moment_of_corrections": 0.0
+    },
+    {
+      "label_semantics": "fresh per query",
+      "policy": "adaptive posterior residual moment",
+      "total_probability": 1.0,
+      "mean_estimate": 0.45000000000000007,
+      "variance_about_theta_star": 0.06767857142857142,
+      "cross_moment_of_corrections": -1.734723475976807e-18
+    }
+  ]
+}

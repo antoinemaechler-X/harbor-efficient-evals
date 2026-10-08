@@ -1,0 +1,162 @@
+[
+  {
+    "file": "faq-v3.html",
+    "url": "https://arxiv.org/html/2601.20251v3"
+  },
+  {
+    "file": "faq-v3.pdf",
+    "url": "https://arxiv.org/pdf/2601.20251v3"
+  },
+  {
+    "file": "cs329z-project.html",
+    "url": "https://cs329z.stanford.edu/project.html"
+  },
+  {
+    "file": "cs329z-logistics.html",
+    "url": "https://cs329z.stanford.edu/logistics.html"
+  },
+  {
+    "file": "harbor-doc-index.txt",
+    "url": "https://docs.harborframework.com/llms.txt"
+  },
+  {
+    "file": "harbor-issues.json",
+    "url": "https://api.github.com/repos/harbor-framework/harbor/issues?state=open&per_page=100"
+  },
+  {
+    "file": "earlyeval.pdf",
+    "url": "https://arxiv.org/pdf/2609.02783v1"
+  },
+  {
+    "file": "failfast.pdf",
+    "url": "https://arxiv.org/pdf/2608.03222v1"
+  },
+  {
+    "file": "collabeval.pdf",
+    "url": "https://arxiv.org/pdf/2607.05046"
+  },
+  {
+    "file": "optstop.pdf",
+    "url": "https://arxiv.org/pdf/2608.14425v1"
+  },
+  {
+    "file": "av-aivat.pdf",
+    "url": "https://arxiv.org/pdf/2608.06362v1"
+  },
+  {
+    "file": "aivat.pdf",
+    "url": "https://arxiv.org/pdf/1612.06915"
+  },
+  {
+    "file": "robust-active.pdf",
+    "url": "https://arxiv.org/pdf/2511.08991"
+  },
+  {
+    "file": "tinybenchmarks.pdf",
+    "url": "https://arxiv.org/pdf/2402.14992"
+  },
+  {
+    "file": "long-horizon-tb.pdf",
+    "url": "https://arxiv.org/pdf/2607.08964v1"
+  },
+  {
+    "file": "benchmarking-residual.pdf",
+    "url": "https://arxiv.org/pdf/2607.27283v1"
+  },
+  {
+    "file": "production-evals.pdf",
+    "url": "https://arxiv.org/pdf/2609.21267v1"
+  },
+  {
+    "file": "cs-wor.pdf",
+    "url": "https://arxiv.org/pdf/2006.04347"
+  },
+  {
+    "file": "confidence-sequences.pdf",
+    "url": "https://arxiv.org/pdf/1810.08240"
+  },
+  {
+    "file": "doubly-robust-rl.pdf",
+    "url": "https://arxiv.org/pdf/1511.03722"
+  },
+  {
+    "file": "terminal-bench.pdf",
+    "url": "https://arxiv.org/pdf/2601.11868"
+  },
+  {
+    "file": "active-inference.pdf",
+    "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zrnic24a/zrnic24a.pdf"
+  },
+  {
+    "file": "earlyeval.html",
+    "url": "https://arxiv.org/html/2609.02783v1"
+  },
+  {
+    "file": "tb-experiments-tree.json",
+    "url": "https://api.github.com/repos/laude-institute/terminal-bench-experiments/git/trees/main?recursive=1"
+  },
+  {
+    "file": "harbor-pulls.json",
+    "url": "https://api.github.com/repos/harbor-framework/harbor/pulls?state=open&per_page=100"
+  },
+  {
+    "file": "rhee-glynn.pdf",
+    "url": "https://web.stanford.edu/~glynn/papers/2015/RheeG15.pdf"
+  },
+  {
+    "file": "cs329z-index.html",
+    "url": "https://cs329z.stanford.edu/index.html"
+  },
+  {
+    "file": "marin.html",
+    "url": "https://openathena.ai/projects/marin/"
+  },
+  {
+    "file": "lhtb.html",
+    "url": "https://zli12321.github.io/LHTB/"
+  },
+  {
+    "file": "swe-run-0-details.json",
+    "url": "https://raw.githubusercontent.com/SWE-bench/experiments/main/evaluation/verified/20251124_mini-v1.16.0_claude-opus-4-5-20251101/per_instance_details.json"
+  },
+  {
+    "file": "swe-run-1-details.json",
+    "url": "https://raw.githubusercontent.com/SWE-bench/experiments/main/evaluation/verified/20251211_mini-v1.17.2_gpt-5.2-2025-12-11-high/per_instance_details.json"
+  },
+  {
+    "file": "swe-run-2-details.json",
+    "url": "https://raw.githubusercontent.com/SWE-bench/experiments/main/evaluation/verified/20251201_mini-v1.17.1_glm-4.6/per_instance_details.json"
+  },
+  {
+    "file": "swe-run-directory.json",
+    "url": "https://api.github.com/repos/SWE-bench/experiments/contents/evaluation/verified/20251124_mini-v1.16.0_claude-opus-4-5-20251101"
+  },
+  {
+    "file": "tracebench-readme.md",
+    "url": "https://huggingface.co/datasets/Contextbench/Tracebench/raw/main/README.md"
+  },
+  {
+    "file": "tracebench-manifest.jsonl",
+    "url": "https://huggingface.co/datasets/Contextbench/Tracebench/resolve/main/bench_manifest.full.jsonl"
+  },
+  {
+    "file": "swe-traces-readme.md",
+    "url": "https://huggingface.co/datasets/tarsur385/swebench-verified-trajectories/raw/main/README.md"
+  },
+  {
+    "file": "lhtb-readme.md",
+    "url": "https://raw.githubusercontent.com/zli12321/LHTB/main/README.md"
+  },
+  {
+    "file": "lhtb-harbor-readme.md",
+    "url": "https://raw.githubusercontent.com/zli12321/LHTB/main/harbor/README.md"
+  },
+  {
+    "file": "tracebench-terminus-success.tar.zst",
+    "url": "https://huggingface.co/datasets/Contextbench/Tracebench/resolve/main/bench_artifacts/full/terminus2-Anthropic__Claude-Sonnet-4-20250514-Thinking-amuse-install-ad1597ab.tar.zst"
+  },
+  {
+    "file": "tracebench-terminus-failure.tar.zst",
+    "url": "https://huggingface.co/datasets/Contextbench/Tracebench/resolve/main/bench_artifacts/full/terminus2-Anthropic__Claude-Sonnet-4-20250514-Thinking-3d-model-format-legacy-5eb709af.tar.zst"
+  }
+]

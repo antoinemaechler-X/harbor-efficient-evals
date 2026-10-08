@@ -1,0 +1,23 @@
+[
+  {
+    "name": "harbor",
+    "url": "https://github.com/harbor-framework/harbor",
+    "commit": "17d91f43ffad95d265ed0e32a35d93bc85083516",
+    "path": "vendor/harbor",
+    "role": "read-only research source"
+  },
+  {
+    "name": "efficiently-evaluating-llms",
+    "url": "https://github.com/skbwu/efficiently-evaluating-llms",
+    "commit": "10f05caa56ee553f2a3e31195a7313e13922a71b",
+    "path": "vendor/efficiently-evaluating-llms",
+    "role": "read-only research source"
+  },
+  {
+    "name": "earlyeval",
+    "url": "https://github.com/inphotoo/earlyeval",
+    "commit": "7fd1a8e5b755e1f7ab642bcae77473b53e2bf1d0",
+    "path": "vendor/earlyeval",
+    "role": "read-only research source"
+  }
+]

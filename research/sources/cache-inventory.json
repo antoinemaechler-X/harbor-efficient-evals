@@ -1,0 +1,412 @@
+[
+  {
+    "file": "faq-v3.html",
+    "url": "https://arxiv.org/html/2601.20251v3",
+    "retrieved_at": "2026-10-05T02:25:33.715099+00:00",
+    "sha256": "c1c011e8b9c585cfa443c717734970b4b8b7ca5a140c2820c1117f54ee800634",
+    "bytes": 589333,
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "faq-v3.pdf",
+    "url": "https://arxiv.org/pdf/2601.20251v3",
+    "retrieved_at": "2026-10-05T02:25:34.125181+00:00",
+    "sha256": "ee031072a6b7f8d21d766dc5ab99f28dc59a72ee8e7cede3b38c437ccdf5928c",
+    "bytes": 1794747,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "faq-v3.txt",
+      "sha256": "769eb79a9182749e405c764bd9a2c1a24d92685f43a595ab1514fd4c16cb9175",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "cs329z-project.html",
+    "url": "https://cs329z.stanford.edu/project.html",
+    "retrieved_at": "2026-10-05T02:25:33.722185+00:00",
+    "sha256": "3fc4b19383da090f9a4834a353b1a18318c7060ad70a3d1fefbc22ca3e271f2a",
+    "bytes": 13804,
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "cs329z-logistics.html",
+    "url": "https://cs329z.stanford.edu/logistics.html",
+    "retrieved_at": "2026-10-05T02:25:33.522183+00:00",
+    "sha256": "1e5e85e0d18d7959a38b25b920b5a224076ac60f24fe9987c241338b0e27fc12",
+    "bytes": 11568,
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "harbor-doc-index.txt",
+    "url": "https://docs.harborframework.com/llms.txt",
+    "retrieved_at": "2026-10-05T02:25:33.897249+00:00",
+    "sha256": "1ca0d1dbc5a09cb2f90c0de205817fc3c05f580b354a822c0d1292ccdc191d57",
+    "bytes": 9746,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "harbor-issues.json",
+    "url": "https://api.github.com/repos/harbor-framework/harbor/issues?state=open&per_page=100",
+    "retrieved_at": "2026-10-05T02:25:35.590464+00:00",
+    "sha256": "215e9e20a00945153053a3d94a104bc1093ec72cef650a07d190e36b42ecf585",
+    "bytes": 529457,
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "file": "earlyeval.pdf",
+    "url": "https://arxiv.org/pdf/2609.02783v1",
+    "retrieved_at": "2026-10-05T02:28:05.625707+00:00",
+    "sha256": "895d7ce514b6d9ba642dcc464fe355bc8dc7bb0ed8890420b7012832844cad78",
+    "bytes": 1318647,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "earlyeval.txt",
+      "sha256": "ac6ca267250ad7d86f89bd57f01a17ceed0fcef6d3ef6049d2d8d46b969a8c19",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "failfast.pdf",
+    "url": "https://arxiv.org/pdf/2608.03222v1",
+    "retrieved_at": "2026-10-05T02:28:06.131710+00:00",
+    "sha256": "68621138d62ee12998f703d371f755f80d1e1610307bc6bd7b132155ec066191",
+    "bytes": 357032,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "failfast.txt",
+      "sha256": "2e874fa7c905c15b2f4fa6f38380faffc00c5949153d0db0e67c0f073a08937a",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "collabeval.pdf",
+    "url": "https://arxiv.org/pdf/2607.05046",
+    "retrieved_at": "2026-10-05T02:31:59.134949+00:00",
+    "sha256": "09e138e0442a32dd1e2089b9dea5c25edf2f56fe350465c01d3739fb5b80e8c5",
+    "bytes": 1588999,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "collabeval.txt",
+      "sha256": "4a4fb1a6b877904f2f7b96353c80c30e84cf2c399394c223c7cbf74ced92da64",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "optstop.pdf",
+    "url": "https://arxiv.org/pdf/2608.14425v1",
+    "retrieved_at": "2026-10-05T02:28:06.027387+00:00",
+    "sha256": "ef769d0ee6d9361acd09cea568b16faf89d1f038460ef4cfc8e57b028d9db378",
+    "bytes": 1184313,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "optstop.txt",
+      "sha256": "199c45222417d667813585510f83d0c883e7da3b3b2dd784a9fc5b2e54ee0973",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "av-aivat.pdf",
+    "url": "https://arxiv.org/pdf/2608.06362v1",
+    "retrieved_at": "2026-10-05T02:28:05.908741+00:00",
+    "sha256": "a9b6cbd23a5eadafe6a5d62d43e447578fe7f1eb7fcf9ccdbda56c98befd097e",
+    "bytes": 539560,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "av-aivat.txt",
+      "sha256": "6040a9c29d4d3b10be653c0a72326952768647898c7c9dcbe4f874fbe7402b3e",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "aivat.pdf",
+    "url": "https://arxiv.org/pdf/1612.06915",
+    "retrieved_at": "2026-10-05T02:28:05.972707+00:00",
+    "sha256": "b40e9d02e86a5dfc00c9c713e73795adfa1073f04f8ee440fba7b3a0fd220e58",
+    "bytes": 268529,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "aivat.txt",
+      "sha256": "bae8f89a9f2eaf5399575e3292291e2aad12aa97e471a4e09846c2a19e6c0763",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "robust-active.pdf",
+    "url": "https://arxiv.org/pdf/2511.08991",
+    "retrieved_at": "2026-10-05T02:28:07.156062+00:00",
+    "sha256": "ff31225530f5e6d39287ca172b135c3f3d6d397d87a187f0d033a2599d5def2e",
+    "bytes": 802657,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "robust-active.txt",
+      "sha256": "692b10f2e036667a4fe80262e4c1b7868e2d25029c65c74e799d510ae8b6734c",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "tinybenchmarks.pdf",
+    "url": "https://arxiv.org/pdf/2402.14992",
+    "retrieved_at": "2026-10-05T02:28:12.963143+00:00",
+    "sha256": "f652b141ccc7250524585bfc9c9858ade0419f7f7b81e23997dd06032ea86190",
+    "bytes": 5430592,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "tinybenchmarks.txt",
+      "sha256": "c7239be09efb2862caaab49b63e1b9adc171bece01f974d265a75f712aa3d5fb",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "long-horizon-tb.pdf",
+    "url": "https://arxiv.org/pdf/2607.08964v1",
+    "retrieved_at": "2026-10-05T02:28:07.974054+00:00",
+    "sha256": "6a0c479ae5f89d8d7d0bcc9f50dcdd722f7829b281a3e00d23cf2e94f7675ff2",
+    "bytes": 2636950,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "long-horizon-tb.txt",
+      "sha256": "d3f60fa5fafb6ee7845b6f10465f5d541710a2dc571112774c58d0f2e39902e6",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "benchmarking-residual.pdf",
+    "url": "https://arxiv.org/pdf/2607.27283v1",
+    "retrieved_at": "2026-10-05T02:28:08.024580+00:00",
+    "sha256": "2002f9001cf3db4b3da6b07e63478a62728ef4dcb46b0f744e06f105d1fbad1a",
+    "bytes": 1309767,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "benchmarking-residual.txt",
+      "sha256": "f08c09d38b9bd26cdc0892d85d835cb57c66b1fabff3b9db5e097244cc05c35d",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "production-evals.pdf",
+    "url": "https://arxiv.org/pdf/2609.21267v1",
+    "retrieved_at": "2026-10-05T02:28:08.130482+00:00",
+    "sha256": "222d7be22e5a6f4666354e8d4ea9b8ba63150353aa7f6b647246f712469de6ee",
+    "bytes": 909465,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "production-evals.txt",
+      "sha256": "f492c1d0103319db10dd1dd9f47064b75040472d0e4d19b6a2b88b9306f365c6",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "cs-wor.pdf",
+    "url": "https://arxiv.org/pdf/2006.04347",
+    "retrieved_at": "2026-10-05T02:28:08.700832+00:00",
+    "sha256": "8b21c70721e7676b6c03787a36645cea12395b2fd828c3a012b3975207beaf20",
+    "bytes": 1823378,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "cs-wor.txt",
+      "sha256": "d22b4e142355ba1e67741b5f37c23e73137478276b0961eb5beb6acae207b53e",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "confidence-sequences.pdf",
+    "url": "https://arxiv.org/pdf/1810.08240",
+    "retrieved_at": "2026-10-05T02:28:09.316814+00:00",
+    "sha256": "eb3efd547349adfbff25514ae0854c142cd29b96b398be38c9000d69a2f64ca8",
+    "bytes": 1494142,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "confidence-sequences.txt",
+      "sha256": "6a2a5dced4ed47b087c6443a5fa9ccc42d94fa7bbc59f3118a36f96539401aeb",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "doubly-robust-rl.pdf",
+    "url": "https://arxiv.org/pdf/1511.03722",
+    "retrieved_at": "2026-10-05T02:28:09.046909+00:00",
+    "sha256": "df2a2a5c0e5eb6545413143ad44ea185bc97d7f08d56d2308263825791e459e9",
+    "bytes": 500519,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "doubly-robust-rl.txt",
+      "sha256": "39c7baf69119c34b30a49f72265df0bdd8c830245ec2597584c4368b51ea45ce",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "terminal-bench.pdf",
+    "url": "https://arxiv.org/pdf/2601.11868",
+    "retrieved_at": "2026-10-05T02:28:12.486406+00:00",
+    "sha256": "4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e",
+    "bytes": 2773926,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "terminal-bench.txt",
+      "sha256": "abdc02e4a4eb07931900b5d4800023427682056c84befdad0320228f4cacc2ee",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "active-inference.pdf",
+    "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zrnic24a/zrnic24a.pdf",
+    "retrieved_at": "2026-10-05T02:31:58.417836+00:00",
+    "sha256": "ace615b389c3104d77bc397b8d363346a696cff0a0b3924befae3b63d9fee0b1",
+    "bytes": 606215,
+    "content_type": "application/octet-stream",
+    "extracted_text": {
+      "file": "active-inference.txt",
+      "sha256": "c07238da142df8c2f98068a953333aa63e6eb18302b1300cd75299cd7b6e760b",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "earlyeval.html",
+    "url": "https://arxiv.org/html/2609.02783v1",
+    "retrieved_at": "2026-10-05T02:28:09.638506+00:00",
+    "sha256": "5aae9f9e19ab9301e9b103123dfda87075dd55deb792eefc1ec1b0447deb114f",
+    "bytes": 324553,
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "tb-experiments-tree.json",
+    "url": "https://api.github.com/repos/laude-institute/terminal-bench-experiments/git/trees/main?recursive=1",
+    "retrieved_at": "2026-10-05T02:28:09.701487+00:00",
+    "sha256": "f030f6731bd7b7a6f50e1e2709cce0901f07fdd28bdd8cda191f56aa8fae55df",
+    "bytes": 30749,
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "file": "harbor-pulls.json",
+    "url": "https://api.github.com/repos/harbor-framework/harbor/pulls?state=open&per_page=100",
+    "retrieved_at": "2026-10-05T02:28:13.722500+00:00",
+    "sha256": "90acbbfc90bc1dc64e56269f601d3152c247e169817c486fe88addba870d6a44",
+    "bytes": 1883159,
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "file": "rhee-glynn.pdf",
+    "url": "https://web.stanford.edu/~glynn/papers/2015/RheeG15.pdf",
+    "retrieved_at": "2026-10-05T02:31:58.164156+00:00",
+    "sha256": "f9b70b93a4158395e9a246a8d327987a540d830334ae9fe9ede2207d6ca4514f",
+    "bytes": 285401,
+    "content_type": "application/pdf",
+    "extracted_text": {
+      "file": "rhee-glynn.txt",
+      "sha256": "3dfdc140f5800974e8b35ed3ba368323cf98cdbedc27293986ac50c3dc84c834",
+      "method": "pdftotext -layout"
+    }
+  },
+  {
+    "file": "cs329z-index.html",
+    "url": "https://cs329z.stanford.edu/index.html",
+    "retrieved_at": "2026-10-05T02:31:57.348015+00:00",
+    "sha256": "a0ce71969983864fdb52d35e1aa10d55013924f128c314cdb2d2ea54927e3e08",
+    "bytes": 34521,
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "marin.html",
+    "url": "https://openathena.ai/projects/marin/",
+    "retrieved_at": "2026-10-05T02:31:57.635992+00:00",
+    "sha256": "361d2d8dd355becf4271e5484c7ac468586c3a0a37f667915900273afdc59e1e",
+    "bytes": 11623,
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "lhtb.html",
+    "url": "https://zli12321.github.io/LHTB/",
+    "retrieved_at": "2026-10-05T02:31:58.252981+00:00",
+    "sha256": "897fdedd6dfcff911585ad4cbb5afa5bd1b4cf53f1ed86d246414317e6f4c3d1",
+    "bytes": 37643,
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "swe-run-0-details.json",
+    "url": "https://raw.githubusercontent.com/SWE-bench/experiments/main/evaluation/verified/20251124_mini-v1.16.0_claude-opus-4-5-20251101/per_instance_details.json",
+    "retrieved_at": "2026-10-05T02:36:06.359143+00:00",
+    "sha256": "3d2381021e1f1288619084fb4196fd0077d8e6641cf6ba00e52d002d4bdecfc7",
+    "bytes": 52756,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "swe-run-1-details.json",
+    "url": "https://raw.githubusercontent.com/SWE-bench/experiments/main/evaluation/verified/20251211_mini-v1.17.2_gpt-5.2-2025-12-11-high/per_instance_details.json",
+    "retrieved_at": "2026-10-05T02:36:06.359191+00:00",
+    "sha256": "e5362fa944a5c52ee3dce7e4f38cf38ba4e797ccbe937d196d7f691a642a7674",
+    "bytes": 52317,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "swe-run-2-details.json",
+    "url": "https://raw.githubusercontent.com/SWE-bench/experiments/main/evaluation/verified/20251201_mini-v1.17.1_glm-4.6/per_instance_details.json",
+    "retrieved_at": "2026-10-05T02:36:06.350955+00:00",
+    "sha256": "3aef887fa492c8f5626e212469b614ea16e1439aae99d130f782e2917e61e418",
+    "bytes": 53255,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "swe-run-directory.json",
+    "url": "https://api.github.com/repos/SWE-bench/experiments/contents/evaluation/verified/20251124_mini-v1.16.0_claude-opus-4-5-20251101",
+    "retrieved_at": "2026-10-05T02:36:06.502964+00:00",
+    "sha256": "20057817e9f5ecbbd240def30fbe2095cc742d4a0074ef1292bb8d037fe0238f",
+    "bytes": 3611,
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "file": "tracebench-readme.md",
+    "url": "https://huggingface.co/datasets/Contextbench/Tracebench/raw/main/README.md",
+    "retrieved_at": "2026-10-05T02:38:09.506168+00:00",
+    "sha256": "b98f2a416b355c4433240f75fe4ff28de7b9017226afc27312c17580658542a9",
+    "bytes": 2556,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "tracebench-manifest.jsonl",
+    "url": "https://huggingface.co/datasets/Contextbench/Tracebench/resolve/main/bench_manifest.full.jsonl",
+    "retrieved_at": "2026-10-05T02:38:24.833521+00:00",
+    "sha256": "8f688bb147fb1840572887af10d137653b4b49523c5bbd3dc3ee9c333bbe082e",
+    "bytes": 75450201,
+    "content_type": "application/octet-stream"
+  },
+  {
+    "file": "swe-traces-readme.md",
+    "url": "https://huggingface.co/datasets/tarsur385/swebench-verified-trajectories/raw/main/README.md",
+    "retrieved_at": "2026-10-05T02:38:09.506337+00:00",
+    "sha256": "7b1f517c63912be99c9e6a01519aa6af33be6e2123ffd24d5717144daeece52b",
+    "bytes": 1317,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "lhtb-readme.md",
+    "url": "https://raw.githubusercontent.com/zli12321/LHTB/main/README.md",
+    "retrieved_at": "2026-10-05T02:38:09.506429+00:00",
+    "sha256": "7190a6bf21ebfe405db24933dcaa82b670b653beb7be0e7887a7aec287f2ebea",
+    "bytes": 17726,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "lhtb-harbor-readme.md",
+    "url": "https://raw.githubusercontent.com/zli12321/LHTB/main/harbor/README.md",
+    "retrieved_at": "2026-10-05T02:38:09.711809+00:00",
+    "sha256": "abcddb61f00a8ee5108868e02fff9fc0fa906639a0849a04d598e15c0fe795a0",
+    "bytes": 8358,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "tracebench-terminus-success.tar.zst",
+    "url": "https://huggingface.co/datasets/Contextbench/Tracebench/resolve/main/bench_artifacts/full/terminus2-Anthropic__Claude-Sonnet-4-20250514-Thinking-amuse-install-ad1597ab.tar.zst",
+    "retrieved_at": "2026-10-05T02:39:32.855165+00:00",
+    "sha256": "9ab489a18d8dee0476367cbe835a0c7163d862c45a319c4e2e7c66d0cb05ba3b",
+    "bytes": 379208,
+    "content_type": "application/octet-stream"
+  },
+  {
+    "file": "tracebench-terminus-failure.tar.zst",
+    "url": "https://huggingface.co/datasets/Contextbench/Tracebench/resolve/main/bench_artifacts/full/terminus2-Anthropic__Claude-Sonnet-4-20250514-Thinking-3d-model-format-legacy-5eb709af.tar.zst",
+    "retrieved_at": "2026-10-05T02:39:32.732201+00:00",
+    "sha256": "cfb033308f0a3e41713bbe6636ef96071a9ab24b172850321a2be5e272a25ffb",
+    "bytes": 187089,
+    "content_type": "application/octet-stream"
+  }
+]
