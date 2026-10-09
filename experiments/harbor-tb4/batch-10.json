@@ -1,0 +1,22 @@
+{
+  "dataset": "terminal-bench/terminal-bench@4.0.0",
+  "tasks": [
+    "session-window-debug",
+    "wal-recovery-ordering",
+    "bun-sourcemap-leak",
+    "embedding-drift-monitor",
+    "vllm-deepseek-streaming",
+    "react-lead-form",
+    "nextjs-performance",
+    "risk-scorer-replay",
+    "production-planning",
+    "rs-archive-clone"
+  ],
+  "limit_usd": 4,
+  "target_usd": 2,
+  "model": "openrouter/qwen/qwen3-coder",
+  "agent": "terminus-2",
+  "n_attempts": 1,
+  "n_concurrent_trials": 1,
+  "selection": "No exact overlaps with the TB2 pilot. CPU-only software, security and data tasks with 4 GiB agent/verifier memory; thematic comparison only."
+}

@@ -1,4 +1,5 @@
 vendor/
+experiments/harbor-tb4/results/
 research/cache/
 __pycache__/
 .venv/
