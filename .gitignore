@@ -6,4 +6,8 @@ __pycache__/
 .env
 .env.*
 !.env.example
-experiments/harbor-pilot/results/
+experiments/harbor-pilot/results/*
+!experiments/harbor-pilot/results/jobs/
+experiments/harbor-pilot/results/jobs/*
+!experiments/harbor-pilot/results/jobs/qwen-fix-git/
+!experiments/harbor-pilot/results/jobs/qwen-nginx-request-logging/

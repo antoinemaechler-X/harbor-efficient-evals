@@ -1,0 +1,95 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 8,
+            "passed": 7,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1791505805.3872578,
+            "stop": 1791505807.7259967
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_nginx_installed",
+                "status": "passed",
+                "duration": 0.016223040999932437,
+                "start": 1791505805.5770547,
+                "stop": 1791505805.5943506,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_nginx_running",
+                "status": "passed",
+                "duration": 0.016846584000063558,
+                "start": 1791505805.594814,
+                "stop": 1791505805.61202,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_index_page_content",
+                "status": "passed",
+                "duration": 0.009305331999996724,
+                "start": 1791505805.61228,
+                "stop": 1791505805.6219096,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_custom_404_page",
+                "status": "passed",
+                "duration": 0.00785691499999075,
+                "start": 1791505805.62215,
+                "stop": 1791505805.630289,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_nginx_config_syntax",
+                "status": "passed",
+                "duration": 0.02806899900008375,
+                "start": 1791505805.630565,
+                "stop": 1791505805.6593232,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_nginx_config_settings",
+                "status": "passed",
+                "duration": 0.001027040999986184,
+                "start": 1791505805.6597195,
+                "stop": 1791505805.6610017,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_log_file_creation",
+                "status": "passed",
+                "duration": 1.0109776249999527,
+                "start": 1791505805.6612117,
+                "stop": 1791505806.6736202,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_log_file_format",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 1.0253073350000363,
+                "start": 1791505806.6751137,
+                "stop": 1791505807.7255998,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_log_file_format():\n        \"\"\"Test that the log files have the correct format with all required fields.\"\"\"\n        # Make a unique request to identify in logs\n        unique_path = f\"/test-{int(time.time())}\"\n        requests.get(f\"http://localhost:8080{unique_path}\")\n    \n        # Wait a moment for logs to be written\n        time.sleep(1)\n    \n        log_files = [\n            \"/var/log/nginx/benchmark-access.log\",\n        ]\n    \n        log_content = \"\"\n        for log_file in log_files:\n            if Path(log_file).exists():\n                log_content = Path(log_file).read_text()\n                if unique_path in log_content:\n                    break\n    \n        # Check for timestamp format [DD/MMM/YYYY:HH:MM:SS +ZZZZ]\n        timestamp_pattern = r\"\\d{2}/\\w{3}/\\d{4}:\\d{2}:\\d{2}:\\d{2}\\s[+-]\\d{4}\"\n        assert re.search(timestamp_pattern, log_content), \"Timestamp format missing in logs\"\n    \n        # Check for request method (GET, POST, etc.)\n        method_pattern = r\"(GET|POST|PUT|DELETE|HEAD)\"\n        assert re.search(method_pattern, log_content), \"Request method missing in logs\"\n    \n        # Check for status code (e.g., 200, 404, etc.)\n        status_pattern = r\"\\s(\\d{3})\\s\"\n>       assert re.search(status_pattern, log_content), \"Status code missing in logs\"\nE       AssertionError: Status code missing in logs\nE       assert None\nE        +  where None = <function search at 0x7ffffebfd800>('\\\\s(\\\\d{3})\\\\s', '\\\\09/Oct/2026:00:29:45 +0000 \\\\GET \\\\200 \"\\\\curl/7.88.1\"\\n\\\\09/Oct/2026:00:30:05 +0000 \\\\GET \\\\200 \"\\\\python-requests/2.32.4\"\\n\\\\09/Oct/2026:00:30:05 +0000 \\\\GET \\\\200 \"\\\\python-requests/2.32.4\"\\n\\\\09/Oct/2026:00:30:05 +0000 \\\\GET \\\\404 \"\\\\python-requests/2.32.4\"\\n\\\\09/Oct/2026:00:30:05 +0000 \\\\GET \\\\200 \"\\\\python-requests/2.32.4\"\\n\\\\09/Oct/2026:00:30:06 +0000 \\\\GET \\\\404 \"\\\\python-requests/2.32.4\"\\n')\nE        +    where <function search at 0x7ffffebfd800> = re.search\n\n/tests/test_outputs.py:174: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}

@@ -36,5 +36,6 @@
     "Nginx: 7/8 checks passed; binary reward 0 because log format contained backslashes before field values.",
     "Exploratory selected tasks, one attempt each; not a representative benchmark score."
   ],
-  "openrouter_usage_delta_usd": 0.10637186
+  "openrouter_usage_delta_usd": 0.10959016,
+  "billing_note": "OpenRouter usage was rechecked after the runs and matched Harbor exactly; the initial lower counter reflected reporting delay."
 }

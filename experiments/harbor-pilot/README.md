@@ -28,12 +28,13 @@ Usage reporting delays and requests already in flight can cause overshoot.
 Other simultaneous use of the same key counts conservatively toward the cap.
 This watchdog does not modify Harbor or its model/agent implementation.
 
-Local outputs (ignored by Git):
+Outputs:
 
-- `results/monitor.json`: current task, spending, and watchdog status.
-- `results/*.log`: Harbor console output.
+- `results/monitor.json`: current task, spending, and watchdog status (local only).
+- `results/*.log`: Harbor console output (local only).
 - `results/jobs/`: native Harbor job/trial configs, locks, results, agent
-  trajectories, terminal recordings, and verifier logs.
+  trajectories, terminal recordings, and verifier logs. The two completed Qwen
+  jobs are committed as examples; other job directories remain ignored by default.
 
 These are exploratory single-attempt results, not a representative benchmark
 score. Inspect the trace alongside the reward: for example, the upstream
@@ -56,12 +57,21 @@ the generated log lines contained literal backslashes before the status code
 and other values. We preserved the failed result without intervention or rerun.
 See `summary.json` for tokens, timings, and local trace paths.
 
-To inspect the native trajectories and terminal recordings:
+The complete example traces are included in this repository:
+
+- [Successful Git recovery trajectory](results/jobs/qwen-fix-git/fix-git__U4sdXTR/agent/trajectory.json)
+- [Failed Nginx trajectory](results/jobs/qwen-nginx-request-logging/nginx-request-logging__jHGcsqo/agent/trajectory.json)
+- [Nginx verifier output](results/jobs/qwen-nginx-request-logging/nginx-request-logging__jHGcsqo/verifier/test-stdout.txt)
+
+After cloning the repository and installing Harbor, run this from the repository
+root to inspect the examples in Harbor's native viewer. Viewing saved traces
+requires no API keys, Docker containers, or paid model calls:
 
 ```bash
 harbor view experiments/harbor-pilot/results/jobs --host 127.0.0.1 --port 8088
 ```
 
 The task containers were removed by Harbor after completion. Downloaded Docker
-images remain cached for subsequent experiments. Raw traces stay local; only
-the configs, runner, frozen registry, and result summary are versioned.
+images remain cached for subsequent experiments. Both example job directories
+were checked for credentials before being committed. Their original Harbor
+metadata includes paths from the machine that ran them.
