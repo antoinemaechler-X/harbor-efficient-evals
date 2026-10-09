@@ -1,0 +1,159 @@
+{
+    "id": "631e860d-23f9-47d3-b90f-5e3bcb880e07",
+    "task_name": "log-summary-date-ranges",
+    "trial_name": "log-summary-date-ranges__6LcLXjC",
+    "trial_uri": "file:///Users/antoinemaechler/Documents/ChatGPT/Agents%20evaluation%20-%20Harbor%20open-source%20contribution/experiments/harbor-pilot/results/jobs/qwen-log-summary-date-ranges/log-summary-date-ranges__6LcLXjC",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "log-summary-date-ranges"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "fe600befce59ff43dd85cb1db864652d4e6fa4706c6dd8a1d82118c1a76561ae",
+    "config": {
+        "task": {
+            "path": "log-summary-date-ranges",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "log-summary-date-ranges__6LcLXjC",
+        "trials_dir": "experiments/harbor-pilot/results/jobs/qwen-log-summary-date-ranges",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openrouter/qwen/qwen3-coder",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "llm_call_kwargs": {
+                    "extra_body": {
+                        "provider": {
+                            "sort": "price",
+                            "max_price": {
+                                "prompt": 0.3,
+                                "completion": 2.0
+                            }
+                        }
+                    }
+                }
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "8a91dce4-781c-4a33-945c-7ebaeb5411e5",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "qwen/qwen3-coder",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 134180,
+        "n_cache_tokens": 114817,
+        "n_output_tokens": 3253,
+        "cost_usd": 0.035375000000000004,
+        "model_usage": {
+            "qwen/qwen3-coder": {
+                "n_input_tokens": 134180,
+                "n_cache_tokens": 114817,
+                "n_output_tokens": 3253,
+                "cost_usd": 0.035375000000000004
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 14,
+            "api_request_times_msec": [
+                6248.399972915649,
+                1584.4478607177734,
+                1008.5551738739014,
+                6568.400859832764,
+                12784.260988235474,
+                3864.07208442688,
+                864.8731708526611,
+                10069.223165512085,
+                10174.427032470703,
+                1388.1890773773193,
+                1592.8430557250977,
+                724.6918678283691,
+                1655.562162399292,
+                1409.656047821045
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-10-09T00:38:38.299103Z",
+    "finished_at": "2026-10-09T00:40:35.858017Z",
+    "environment_setup": {
+        "started_at": "2026-10-09T00:38:38.317906Z",
+        "finished_at": "2026-10-09T00:38:42.632985Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-09T00:38:42.633157Z",
+        "finished_at": "2026-10-09T00:38:53.859065Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-09T00:38:53.860042Z",
+        "finished_at": "2026-10-09T00:40:22.490764Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-09T00:40:23.343831Z",
+        "finished_at": "2026-10-09T00:40:32.157917Z"
+    },
+    "step_results": null
+}

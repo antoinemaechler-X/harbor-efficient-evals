@@ -11,3 +11,11 @@ experiments/harbor-pilot/results/*
 experiments/harbor-pilot/results/jobs/*
 !experiments/harbor-pilot/results/jobs/qwen-fix-git/
 !experiments/harbor-pilot/results/jobs/qwen-nginx-request-logging/
+!experiments/harbor-pilot/results/jobs/qwen-log-summary-date-ranges/
+!experiments/harbor-pilot/results/jobs/qwen-cancel-async-tasks/
+!experiments/harbor-pilot/results/jobs/qwen-db-wal-recovery/
+!experiments/harbor-pilot/results/jobs/qwen-fix-code-vulnerability/
+!experiments/harbor-pilot/results/jobs/qwen-openssl-selfsigned-cert/
+!experiments/harbor-pilot/results/jobs/qwen-build-cython-ext/
+!experiments/harbor-pilot/results/jobs/qwen-query-optimize/
+!experiments/harbor-pilot/results/jobs/qwen-polyglot-c-py/

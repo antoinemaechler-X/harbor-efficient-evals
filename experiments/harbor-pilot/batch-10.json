@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    "fix-git",
+    "nginx-request-logging",
+    "log-summary-date-ranges",
+    "cancel-async-tasks",
+    "db-wal-recovery",
+    "fix-code-vulnerability",
+    "openssl-selfsigned-cert",
+    "build-cython-ext",
+    "query-optimize",
+    "polyglot-c-py"
+  ],
+  "additional_tasks": [
+    "log-summary-date-ranges",
+    "cancel-async-tasks",
+    "db-wal-recovery",
+    "fix-code-vulnerability",
+    "openssl-selfsigned-cert",
+    "build-cython-ext",
+    "query-optimize",
+    "polyglot-c-py"
+  ],
+  "limit_usd": 4,
+  "prior_cost_usd": 0.10959016,
+  "dataset_commit": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+  "hard_tasks": [
+    "cancel-async-tasks",
+    "fix-code-vulnerability"
+  ]
+}

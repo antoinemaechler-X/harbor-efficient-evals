@@ -1,0 +1,176 @@
+{
+    "id": "b41d73f9-9771-4aba-b2cc-70a5097c4333",
+    "task_name": "build-cython-ext",
+    "trial_name": "build-cython-ext__y6soyy6",
+    "trial_uri": "file:///Users/antoinemaechler/Documents/ChatGPT/Agents%20evaluation%20-%20Harbor%20open-source%20contribution/experiments/harbor-pilot/results/jobs/qwen-build-cython-ext/build-cython-ext__y6soyy6",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "build-cython-ext"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "2ee06f290911251b296fa2e57db2da0c2c399e326585f3ed47531bb43887d4dd",
+    "config": {
+        "task": {
+            "path": "build-cython-ext",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "build-cython-ext__y6soyy6",
+        "trials_dir": "experiments/harbor-pilot/results/jobs/qwen-build-cython-ext",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openrouter/qwen/qwen3-coder",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "llm_call_kwargs": {
+                    "extra_body": {
+                        "provider": {
+                            "sort": "price",
+                            "max_price": {
+                                "prompt": 0.3,
+                                "completion": 2.0
+                            }
+                        }
+                    }
+                }
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "778a0937-ee5a-4894-ad3a-795904f4e792",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "qwen/qwen3-coder",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 442258,
+        "n_cache_tokens": 387072,
+        "n_output_tokens": 5482,
+        "cost_usd": 0.06074499999999999,
+        "model_usage": {
+            "qwen/qwen3-coder": {
+                "n_input_tokens": 442258,
+                "n_cache_tokens": 387072,
+                "n_output_tokens": 5482,
+                "cost_usd": 0.06074499999999999
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 31,
+            "api_request_times_msec": [
+                2156.3241481781006,
+                1994.2102432250977,
+                1662.5750064849854,
+                3297.83296585083,
+                3800.7538318634033,
+                2193.2621002197266,
+                1556.1859607696533,
+                4267.517328262329,
+                894.6788311004639,
+                2506.2708854675293,
+                3406.0137271881104,
+                2919.128894805908,
+                3589.1880989074707,
+                14050.981760025024,
+                4930.577039718628,
+                3471.5871810913086,
+                1862.621784210205,
+                2017.37380027771,
+                2853.5900115966797,
+                3258.2037448883057,
+                3853.532314300537,
+                2330.2390575408936,
+                4635.8208656311035,
+                5524.652719497681,
+                4671.969175338745,
+                3764.846086502075,
+                5185.312032699585,
+                1238.1820678710938,
+                2541.814088821411,
+                7677.1240234375,
+                3235.567808151245
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-10-09T00:55:21.297955Z",
+    "finished_at": "2026-10-09T01:01:07.110302Z",
+    "environment_setup": {
+        "started_at": "2026-10-09T00:55:21.317759Z",
+        "finished_at": "2026-10-09T00:55:34.192370Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-09T00:55:34.192869Z",
+        "finished_at": "2026-10-09T00:55:47.763737Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-09T00:55:47.766257Z",
+        "finished_at": "2026-10-09T01:00:55.916350Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-09T01:00:56.923259Z",
+        "finished_at": "2026-10-09T01:01:03.333536Z"
+    },
+    "step_results": null
+}

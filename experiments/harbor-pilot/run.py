@@ -1,9 +1,10 @@
 """Run native Harbor jobs sequentially with a separate OpenRouter cost watchdog.
 
 No task, agent, or verifier modifications. Stops when key usage since startup
-exceeds $5, including any concurrent use of this key. Reporting latency and an
+exceeds the selected limit, including any concurrent use of this key. Reporting latency and an
 in-flight request can cause overshoot. Raw provider responses are never logged.
 """
+import argparse
 import json
 import os
 from pathlib import Path
@@ -43,6 +44,18 @@ def stop(process):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--limit', type=float, default=4.0)
+    parser.add_argument('--prior-cost', type=float, default=0.0)
+    parser.add_argument('tasks', nargs='*', default=['fix-git', 'nginx-request-logging'])
+    args = parser.parse_args()
+    if args.limit <= 0 or args.prior_cost < 0:
+        parser.error('Limit must be positive and prior cost nonnegative.')
+    for task in args.tasks:
+        if not (BASE / 'configs' / (task + '.json')).is_file():
+            parser.error('Missing task config: ' + task)
+        if (RESULTS / 'jobs' / ('qwen-' + task)).exists():
+            parser.error('Job already exists; refusing to rerun: ' + task)
     env = os.environ.copy()
     for line in (ROOT / ".env").read_text().splitlines():
         parts = shlex.split(line, comments=True)
@@ -51,9 +64,10 @@ def main():
             if key == "OPENROUTER_API_KEY":
                 env[key] = value
     key = env["OPENROUTER_API_KEY"]
-    baseline = usage(key)
-    state = {"baseline_usage_usd": baseline, "spend_usd": 0, "target_usd": 2,
-             "stop_threshold_usd": 5, "started_at": time.time(), "completed": []}
+    baseline = usage(key) - args.prior_cost
+    state = {"baseline_usage_usd": baseline, "spend_usd": args.prior_cost, "target_usd": 2,
+             "stop_threshold_usd": args.limit, "started_at": time.time(),
+             "tasks": args.tasks, "prior_cost_usd": args.prior_cost, "completed": []}
     RESULTS.mkdir(parents=True, exist_ok=True)
 
     def save():
@@ -62,10 +76,25 @@ def main():
         temp.write_text(json.dumps(state, indent=2) + "\n")
         temp.replace(RESULTS / "monitor.json")
 
+    def update_spend():
+        state['provider_spend_usd'] = usage(key) - baseline
+        # Count only this batch plus its explicit prior cost. Trajectory metrics
+        # update before the provider's key usage counter and reduce reporting lag.
+        total = args.prior_cost
+        for task in args.tasks:
+            for path in (RESULTS / 'jobs' / ('qwen-' + task)).glob('*/agent/trajectory.json'):
+                try:
+                    data = json.loads(path.read_text())
+                    total += float(data.get('final_metrics', {}).get('total_cost_usd', 0) or 0)
+                except (OSError, ValueError):
+                    pass  # The agent may be in the middle of writing this file.
+        state['harbor_cost_usd'] = total
+        state['spend_usd'] = max(state['provider_spend_usd'], total)
+
     save()
-    for task in ("fix-git", "nginx-request-logging"):
-        state["spend_usd"] = usage(key) - baseline
-        if state["spend_usd"] > 5:
+    for task in args.tasks:
+        update_spend()
+        if state["spend_usd"] > args.limit:
             state["status"] = "budget_stopped"
             save()
             return
@@ -80,13 +109,13 @@ def main():
             try:
                 while process.poll() is None:
                     try:
-                        state["spend_usd"] = usage(key) - baseline
+                        update_spend()
                         failures = 0
                         state.pop("usage_error", None)
                     except Exception as error:
                         failures += 1
                         state["usage_error"] = type(error).__name__
-                    if state["spend_usd"] > 5 or failures >= 3:
+                    if state["spend_usd"] > args.limit or failures >= 3:
                         state["status"] = "budget_stopped" if failures < 3 else "billing_unavailable_stopped"
                         stop(process)
                         save()
@@ -101,7 +130,7 @@ def main():
             state["status"] = "failed"
             save()
             return
-    state["spend_usd"] = usage(key) - baseline
+    update_spend()
     state["status"] = "completed"
     save()
     print(json.dumps(state))

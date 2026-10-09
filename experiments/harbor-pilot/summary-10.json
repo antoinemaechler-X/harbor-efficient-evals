@@ -1,0 +1,274 @@
+{
+  "dataset": "terminal-bench@2.0",
+  "task_commit": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+  "model": "openrouter/qwen/qwen3-coder",
+  "agent": "terminus-2",
+  "harbor_version": "0.24.0",
+  "limit_usd": 4,
+  "n_completed": 10,
+  "n_passed": 2,
+  "total_model_cost_usd": 0.40792628000000003,
+  "total_trial_seconds": 2683.65,
+  "runs": [
+    {
+      "task": "fix-git",
+      "reward": 1.0,
+      "error": null,
+      "duration_seconds": 134.76,
+      "agent_seconds": 101.99,
+      "agent_turns": 22,
+      "input_tokens": 88001,
+      "cached_input_tokens": 81374,
+      "output_tokens": 3180,
+      "cost_usd": 0.025084220000000004,
+      "trial_path": "results/jobs/qwen-fix-git/fix-git__U4sdXTR",
+      "test_summary": {
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791505654.2773528,
+        "stop": 1791505654.334083
+      },
+      "failed_tests": []
+    },
+    {
+      "task": "nginx-request-logging",
+      "reward": 0.0,
+      "error": null,
+      "duration_seconds": 144.26,
+      "agent_seconds": 115.55,
+      "agent_turns": 41,
+      "input_tokens": 339527,
+      "cached_input_tokens": 331048,
+      "output_tokens": 5450,
+      "cost_usd": 0.08450594,
+      "trial_path": "results/jobs/qwen-nginx-request-logging/nginx-request-logging__jHGcsqo",
+      "test_summary": {
+        "tests": 8,
+        "passed": 7,
+        "failed": 1,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791505805.3872578,
+        "stop": 1791505807.7259967
+      },
+      "failed_tests": [
+        "test_outputs.py::test_log_file_format"
+      ]
+    },
+    {
+      "task": "log-summary-date-ranges",
+      "reward": 0.0,
+      "error": null,
+      "duration_seconds": 117.56,
+      "agent_seconds": 88.63,
+      "agent_turns": 14,
+      "input_tokens": 134180,
+      "cached_input_tokens": 114817,
+      "output_tokens": 3253,
+      "cost_usd": 0.035375000000000004,
+      "trial_path": "results/jobs/qwen-log-summary-date-ranges/log-summary-date-ranges__6LcLXjC",
+      "test_summary": {
+        "tests": 2,
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791506432.0159488,
+        "stop": 1791506432.0897028
+      },
+      "failed_tests": [
+        "test_outputs.py::test_summary_structure_and_counts"
+      ]
+    },
+    {
+      "task": "cancel-async-tasks",
+      "reward": 1.0,
+      "error": null,
+      "duration_seconds": 236.38,
+      "agent_seconds": 193.05,
+      "agent_turns": 15,
+      "input_tokens": 59612,
+      "cached_input_tokens": 48670,
+      "output_tokens": 3319,
+      "cost_usd": 0.01872124,
+      "trial_path": "results/jobs/qwen-cancel-async-tasks/cancel-async-tasks__TMoznsF",
+      "test_summary": {
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791506663.5719762,
+        "stop": 1791506677.7638462
+      },
+      "failed_tests": []
+    },
+    {
+      "task": "db-wal-recovery",
+      "reward": 0.0,
+      "error": null,
+      "duration_seconds": 248.42,
+      "agent_seconds": 206.8,
+      "agent_turns": 27,
+      "input_tokens": 127635,
+      "cached_input_tokens": 101870,
+      "output_tokens": 4383,
+      "cost_usd": 0.02204718,
+      "trial_path": "results/jobs/qwen-db-wal-recovery/db-wal-recovery__Ev7h9jE",
+      "test_summary": {
+        "tests": 7,
+        "passed": 5,
+        "failed": 2,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791506933.44847,
+        "stop": 1791506933.5337694
+      },
+      "failed_tests": [
+        "test_outputs.py::test_recovered_data_completeness",
+        "test_outputs.py::test_wal_was_decrypted"
+      ]
+    },
+    {
+      "task": "fix-code-vulnerability",
+      "reward": 0.0,
+      "error": null,
+      "duration_seconds": 256.78,
+      "agent_seconds": 232.94,
+      "agent_turns": 37,
+      "input_tokens": 518369,
+      "cached_input_tokens": 472208,
+      "output_tokens": 10242,
+      "cost_usd": 0.0713111,
+      "trial_path": "results/jobs/qwen-fix-code-vulnerability/fix-code-vulnerability__LpkrDmo",
+      "test_summary": {
+        "tests": 6,
+        "passed": 4,
+        "failed": 2,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791507197.5207174,
+        "stop": 1791507197.589048
+      },
+      "failed_tests": [
+        "test_outputs.py::test_cwe_id",
+        "test_outputs.py::test_hkey_error_cases"
+      ]
+    },
+    {
+      "task": "openssl-selfsigned-cert",
+      "reward": 0.0,
+      "error": null,
+      "duration_seconds": 103.2,
+      "agent_seconds": 73.35,
+      "agent_turns": 20,
+      "input_tokens": 73238,
+      "cached_input_tokens": 68752,
+      "output_tokens": 3449,
+      "cost_usd": 0.011669999999999998,
+      "trial_path": "results/jobs/qwen-openssl-selfsigned-cert/openssl-selfsigned-cert__XTKk63m",
+      "test_summary": {
+        "tests": 6,
+        "passed": 5,
+        "failed": 1,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791507310.4469514,
+        "stop": 1791507310.86863
+      },
+      "failed_tests": [
+        "test_outputs.py::test_python_verification_script"
+      ]
+    },
+    {
+      "task": "build-cython-ext",
+      "reward": 0.0,
+      "error": null,
+      "duration_seconds": 345.81,
+      "agent_seconds": 308.15,
+      "agent_turns": 31,
+      "input_tokens": 442258,
+      "cached_input_tokens": 387072,
+      "output_tokens": 5482,
+      "cost_usd": 0.06074499999999999,
+      "trial_path": "results/jobs/qwen-build-cython-ext/build-cython-ext__y6soyy6",
+      "test_summary": {
+        "tests": 11,
+        "passed": 9,
+        "failed": 2,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791507659.345088,
+        "stop": 1791507663.1428764
+      },
+      "failed_tests": [
+        "test_outputs.py::test_ccomplexity",
+        "test_outputs.py::test_pyknotid_repository_tests"
+      ]
+    },
+    {
+      "task": "query-optimize",
+      "reward": 0.0,
+      "error": null,
+      "duration_seconds": 863.56,
+      "agent_seconds": 50.06,
+      "agent_turns": 12,
+      "input_tokens": 44488,
+      "cached_input_tokens": 40992,
+      "output_tokens": 2217,
+      "cost_usd": 0.007365,
+      "trial_path": "results/jobs/qwen-query-optimize/query-optimize__jkPgskk",
+      "test_summary": {
+        "tests": 6,
+        "passed": 5,
+        "failed": 1,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791507777.264172,
+        "stop": 1791508532.6642742
+      },
+      "failed_tests": [
+        "test_outputs.py::test_compare_golden_vs_solution_runtime"
+      ]
+    },
+    {
+      "task": "polyglot-c-py",
+      "reward": 0.0,
+      "error": null,
+      "duration_seconds": 232.92,
+      "agent_seconds": 168.96,
+      "agent_turns": 50,
+      "input_tokens": 567544,
+      "cached_input_tokens": 557008,
+      "output_tokens": 12240,
+      "cost_usd": 0.07110160000000001,
+      "trial_path": "results/jobs/qwen-polyglot-c-py/polyglot-c-py__anASszu",
+      "test_summary": {
+        "tests": 1,
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1791508770.5743704,
+        "stop": 1791508770.648518
+      },
+      "failed_tests": [
+        "test_outputs.py::test_fibonacci_polyglot"
+      ]
+    }
+  ],
+  "scope": "Selected exploratory tasks, one attempt each; not a representative Terminal-Bench score."
+}

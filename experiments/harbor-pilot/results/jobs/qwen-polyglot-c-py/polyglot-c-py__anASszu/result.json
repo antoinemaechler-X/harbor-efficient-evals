@@ -1,0 +1,195 @@
+{
+    "id": "22142b77-e24e-43b3-8d04-8d4ecb2864d7",
+    "task_name": "polyglot-c-py",
+    "trial_name": "polyglot-c-py__anASszu",
+    "trial_uri": "file:///Users/antoinemaechler/Documents/ChatGPT/Agents%20evaluation%20-%20Harbor%20open-source%20contribution/experiments/harbor-pilot/results/jobs/qwen-polyglot-c-py/polyglot-c-py__anASszu",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "polyglot-c-py"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "c900ff5db07ad231170f95c658891924a779b0866a4eabfeaa87c932bbce7d9f",
+    "config": {
+        "task": {
+            "path": "polyglot-c-py",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "polyglot-c-py__anASszu",
+        "trials_dir": "experiments/harbor-pilot/results/jobs/qwen-polyglot-c-py",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openrouter/qwen/qwen3-coder",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "llm_call_kwargs": {
+                    "extra_body": {
+                        "provider": {
+                            "sort": "price",
+                            "max_price": {
+                                "prompt": 0.3,
+                                "completion": 2.0
+                            }
+                        }
+                    }
+                }
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "1435ef36-2ab7-4b48-bc17-6d3d6b3d00f5",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "qwen/qwen3-coder",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 567544,
+        "n_cache_tokens": 557008,
+        "n_output_tokens": 12240,
+        "cost_usd": 0.07110160000000001,
+        "model_usage": {
+            "qwen/qwen3-coder": {
+                "n_input_tokens": 567544,
+                "n_cache_tokens": 557008,
+                "n_output_tokens": 12240,
+                "cost_usd": 0.07110160000000001
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 50,
+            "api_request_times_msec": [
+                1264.0912532806396,
+                879.8508644104004,
+                728.7380695343018,
+                3275.1870155334473,
+                764.6942138671875,
+                591.9182300567627,
+                1502.2408962249756,
+                2013.3318901062012,
+                762.7542018890381,
+                2601.6199588775635,
+                2495.3908920288086,
+                1156.106948852539,
+                2587.541103363037,
+                1648.2329368591309,
+                1639.93501663208,
+                2801.274061203003,
+                1340.3818607330322,
+                1438.3091926574707,
+                2283.501148223877,
+                571.397066116333,
+                777.029275894165,
+                3328.9060592651367,
+                2541.407823562622,
+                1781.620979309082,
+                6715.808868408203,
+                1845.6590175628662,
+                13813.026905059814,
+                1346.6088771820068,
+                1195.6260204315186,
+                2768.779993057251,
+                1282.217264175415,
+                1421.2579727172852,
+                3333.0376148223877,
+                2923.27880859375,
+                3137.0489597320557,
+                1182.0778846740723,
+                2571.2180137634277,
+                1329.667091369629,
+                2581.7830562591553,
+                1365.346908569336,
+                3577.5420665740967,
+                2597.970962524414,
+                1102.2717952728271,
+                4135.679006576538,
+                1587.5439643859863,
+                1659.4009399414062,
+                5956.921815872192,
+                4537.20498085022,
+                4492.924213409424,
+                3307.543992996216
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-10-09T01:15:41.779529Z",
+    "finished_at": "2026-10-09T01:19:34.694927Z",
+    "environment_setup": {
+        "started_at": "2026-10-09T01:15:41.796418Z",
+        "finished_at": "2026-10-09T01:15:48.647680Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-09T01:15:48.647886Z",
+        "finished_at": "2026-10-09T01:16:26.759874Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-09T01:16:26.760680Z",
+        "finished_at": "2026-10-09T01:19:15.721439Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-09T01:19:16.721828Z",
+        "finished_at": "2026-10-09T01:19:30.769549Z"
+    },
+    "step_results": null
+}

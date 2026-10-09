@@ -1,0 +1,28 @@
+{
+    "task": {
+        "path": "query-optimize",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "source": "terminal-bench"
+    },
+    "trial_name": "query-optimize__jkPgskk",
+    "trials_dir": "experiments/harbor-pilot/results/jobs/qwen-query-optimize",
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "openrouter/qwen/qwen3-coder",
+        "kwargs": {
+            "llm_call_kwargs": {
+                "extra_body": {
+                    "provider": {
+                        "sort": "price",
+                        "max_price": {
+                            "prompt": 0.3,
+                            "completion": 2.0
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "job_id": "67e48eb0-6f5c-4edb-bf6d-90c80b0f9154"
+}

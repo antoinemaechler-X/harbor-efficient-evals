@@ -1,0 +1,488 @@
+[?2004hroot@b49165b73591:/app# asciinema rec --stdin /logs/agent/recording.cast
+[?2004l[0;32masciinema: recording asciicast to /logs/agent/recording.cast[0m
+[0;32masciinema: press <ctrl-d> or type "exit" when you're done[0m
+[?2004hroot@b49165b73591:/app# clear
+[?2004l[H[J[3J[?2004hroot@b49165b73591:/app# ls -la
+[?2004ltotal 20
+drwxr-xr-x 1 root root  4096 Sep 13  2025 .
+drwxr-xr-x 1 root root  4096 Oct  9 00:38 ..
+drwxr-xr-x 2 root root 12288 Sep 13  2025 logs
+[?2004hroot@b49165b73591:/app# cd logs
+[?2004l[?2004hroot@b49165b73591:/app/logs# ls -la
+[?2004ltotal 6132
+drwxr-xr-x 2 root root 12288 Sep 13  2025 .
+drwxr-xr-x 1 root root  4096 Sep 13  2025 ..
+-rw-r--r-- 1 root root 39171 Sep 13  2025 2025-07-03_api.log
+-rw-r--r-- 1 root root 19494 Sep 13  2025 2025-07-03_app.log
+-rw-r--r-- 1 root root 39495 Sep 13  2025 2025-07-03_auth.log
+-rw-r--r-- 1 root root 33616 Sep 13  2025 2025-07-03_db.log
+-rw-r--r-- 1 root root 37149 Sep 13  2025 2025-07-04_api.log
+-rw-r--r-- 1 root root 39495 Sep 13  2025 2025-07-04_app.log
+-rw-r--r-- 1 root root 39171 Sep 13  2025 2025-07-04_auth.log
+-rw-r--r-- 1 root root 19494 Sep 13  2025 2025-07-04_db.log
+-rw-r--r-- 1 root root 42580 Sep 13  2025 2025-07-05_api.log
+-rw-r--r-- 1 root root 39171 Sep 13  2025 2025-07-05_app.log
+-rw-r--r-- 1 root root 37149 Sep 13  2025 2025-07-05_auth.log
+-rw-r--r-- 1 root root 39495 Sep 13  2025 2025-07-05_db.log
+-rw-r--r-- 1 root root 38074 Sep 13  2025 2025-07-06_api.log
+-rw-r--r-- 1 root root 37149 Sep 13  2025 2025-07-06_app.log
+-rw-r--r-- 1 root root 42580 Sep 13  2025 2025-07-06_auth.log
+-rw-r--r-- 1 root root 39171 Sep 13  2025 2025-07-06_db.log
+-rw-r--r-- 1 root root 58725 Sep 13  2025 2025-07-07_api.log
+-rw-r--r-- 1 root root 42580 Sep 13  2025 2025-07-07_app.log
+-rw-r--r-- 1 root root 38074 Sep 13  2025 2025-07-07_auth.log
+-rw-r--r-- 1 root root 37149 Sep 13  2025 2025-07-07_db.log
+-rw-r--r-- 1 root root 58039 Sep 13  2025 2025-07-08_api.log
+-rw-r--r-- 1 root root 38074 Sep 13  2025 2025-07-08_app.log
+-rw-r--r-- 1 root root 58725 Sep 13  2025 2025-07-08_auth.log
+-rw-r--r-- 1 root root 42580 Sep 13  2025 2025-07-08_db.log
+-rw-r--r-- 1 root root 48372 Sep 13  2025 2025-07-09_api.log
+-rw-r--r-- 1 root root 58725 Sep 13  2025 2025-07-09_app.log
+-rw-r--r-- 1 root root 58039 Sep 13  2025 2025-07-09_auth.log
+-rw-r--r-- 1 root root 38074 Sep 13  2025 2025-07-09_db.log
+-rw-r--r-- 1 root root 58521 Sep 13  2025 2025-07-10_api.log
+-rw-r--r-- 1 root root 58039 Sep 13  2025 2025-07-10_app.log
+-rw-r--r-- 1 root root 48372 Sep 13  2025 2025-07-10_auth.log
+-rw-r--r-- 1 root root 58725 Sep 13  2025 2025-07-10_db.log
+-rw-r--r-- 1 root root 18235 Sep 13  2025 2025-07-11_api.log
+-rw-r--r-- 1 root root 48372 Sep 13  2025 2025-07-11_app.log
+-rw-r--r-- 1 root root 58521 Sep 13  2025 2025-07-11_auth.log
+-rw-r--r-- 1 root root 58039 Sep 13  2025 2025-07-11_db.log
+-rw-r--r-- 1 root root 44763 Sep 13  2025 2025-07-12_api.log
+-rw-r--r-- 1 root root 58521 Sep 13  2025 2025-07-12_app.log
+-rw-r--r-- 1 root root 18235 Sep 13  2025 2025-07-12_auth.log
+-rw-r--r-- 1 root root 48372 Sep 13  2025 2025-07-12_db.log
+-rw-r--r-- 1 root root 20592 Sep 13  2025 2025-07-13_api.log
+-rw-r--r-- 1 root root 18235 Sep 13  2025 2025-07-13_app.log
+-rw-r--r-- 1 root root 44763 Sep 13  2025 2025-07-13_auth.log
+-rw-r--r-- 1 root root 58521 Sep 13  2025 2025-07-13_db.log
+-rw-r--r-- 1 root root 19498 Sep 13  2025 2025-07-14_api.log
+-rw-r--r-- 1 root root 44763 Sep 13  2025 2025-07-14_app.log
+-rw-r--r-- 1 root root 20592 Sep 13  2025 2025-07-14_auth.log
+-rw-r--r-- 1 root root 18235 Sep 13  2025 2025-07-14_db.log
+-rw-r--r-- 1 root root 35684 Sep 13  2025 2025-07-15_api.log
+-rw-r--r-- 1 root root 20592 Sep 13  2025 2025-07-15_app.log
+-rw-r--r-- 1 root root 19498 Sep 13  2025 2025-07-15_auth.log
+-rw-r--r-- 1 root root 44763 Sep 13  2025 2025-07-15_db.log
+-rw-r--r-- 1 root root 14496 Sep 13  2025 2025-07-16_api.log
+-rw-r--r-- 1 root root 19498 Sep 13  2025 2025-07-16_app.log
+-rw-r--r-- 1 root root 35684 Sep 13  2025 2025-07-16_auth.log
+-rw-r--r-- 1 root root 20592 Sep 13  2025 2025-07-16_db.log
+-rw-r--r-- 1 root root 36980 Sep 13  2025 2025-07-17_api.log
+-rw-r--r-- 1 root root 35684 Sep 13  2025 2025-07-17_app.log
+-rw-r--r-- 1 root root 14496 Sep 13  2025 2025-07-17_auth.log
+-rw-r--r-- 1 root root 19498 Sep 13  2025 2025-07-17_db.log
+-rw-r--r-- 1 root root 47497 Sep 13  2025 2025-07-18_api.log
+-rw-r--r-- 1 root root 14496 Sep 13  2025 2025-07-18_app.log
+-rw-r--r-- 1 root root 36980 Sep 13  2025 2025-07-18_auth.log
+-rw-r--r-- 1 root root 35684 Sep 13  2025 2025-07-18_db.log
+-rw-r--r-- 1 root root 15682 Sep 13  2025 2025-07-19_api.log
+-rw-r--r-- 1 root root 36980 Sep 13  2025 2025-07-19_app.log
+-rw-r--r-- 1 root root 47497 Sep 13  2025 2025-07-19_auth.log
+-rw-r--r-- 1 root root 14496 Sep 13  2025 2025-07-19_db.log
+-rw-r--r-- 1 root root 16747 Sep 13  2025 2025-07-20_api.log
+-rw-r--r-- 1 root root 47497 Sep 13  2025 2025-07-20_app.log
+-rw-r--r-- 1 root root 15682 Sep 13  2025 2025-07-20_auth.log
+-rw-r--r-- 1 root root 36980 Sep 13  2025 2025-07-20_db.log
+-rw-r--r-- 1 root root 20343 Sep 13  2025 2025-07-21_api.log
+-rw-r--r-- 1 root root 15682 Sep 13  2025 2025-07-21_app.log
+-rw-r--r-- 1 root root 16747 Sep 13  2025 2025-07-21_auth.log
+-rw-r--r-- 1 root root 47497 Sep 13  2025 2025-07-21_db.log
+-rw-r--r-- 1 root root 54841 Sep 13  2025 2025-07-22_api.log
+-rw-r--r-- 1 root root 16747 Sep 13  2025 2025-07-22_app.log
+-rw-r--r-- 1 root root 20343 Sep 13  2025 2025-07-22_auth.log
+-rw-r--r-- 1 root root 15682 Sep 13  2025 2025-07-22_db.log
+-rw-r--r-- 1 root root 23674 Sep 13  2025 2025-07-23_api.log
+-rw-r--r-- 1 root root 20343 Sep 13  2025 2025-07-23_app.log
+-rw-r--r-- 1 root root 54841 Sep 13  2025 2025-07-23_auth.log
+-rw-r--r-- 1 root root 16747 Sep 13  2025 2025-07-23_db.log
+-rw-r--r-- 1 root root 19610 Sep 13  2025 2025-07-24_api.log
+-rw-r--r-- 1 root root 54841 Sep 13  2025 2025-07-24_app.log
+-rw-r--r-- 1 root root 23674 Sep 13  2025 2025-07-24_auth.log
+-rw-r--r-- 1 root root 20343 Sep 13  2025 2025-07-24_db.log
+-rw-r--r-- 1 root root 35388 Sep 13  2025 2025-07-25_api.log
+-rw-r--r-- 1 root root 23674 Sep 13  2025 2025-07-25_app.log
+-rw-r--r-- 1 root root 19610 Sep 13  2025 2025-07-25_auth.log
+-rw-r--r-- 1 root root 54841 Sep 13  2025 2025-07-25_db.log
+-rw-r--r-- 1 root root 40404 Sep 13  2025 2025-07-26_api.log
+-rw-r--r-- 1 root root 19610 Sep 13  2025 2025-07-26_app.log
+-rw-r--r-- 1 root root 35388 Sep 13  2025 2025-07-26_auth.log
+-rw-r--r-- 1 root root 23674 Sep 13  2025 2025-07-26_db.log
+-rw-r--r-- 1 root root 35195 Sep 13  2025 2025-07-27_api.log
+-rw-r--r-- 1 root root 35388 Sep 13  2025 2025-07-27_app.log
+-rw-r--r-- 1 root root 40404 Sep 13  2025 2025-07-27_auth.log
+-rw-r--r-- 1 root root 19610 Sep 13  2025 2025-07-27_db.log
+-rw-r--r-- 1 root root 14433 Sep 13  2025 2025-07-28_api.log
+-rw-r--r-- 1 root root 40404 Sep 13  2025 2025-07-28_app.log
+-rw-r--r-- 1 root root 35195 Sep 13  2025 2025-07-28_auth.log
+-rw-r--r-- 1 root root 35388 Sep 13  2025 2025-07-28_db.log
+-rw-r--r-- 1 root root 17715 Sep 13  2025 2025-07-29_api.log
+-rw-r--r-- 1 root root 35195 Sep 13  2025 2025-07-29_app.log
+-rw-r--r-- 1 root root 14433 Sep 13  2025 2025-07-29_auth.log
+-rw-r--r-- 1 root root 40404 Sep 13  2025 2025-07-29_db.log
+-rw-r--r-- 1 root root 13720 Sep 13  2025 2025-07-30_api.log
+-rw-r--r-- 1 root root 14433 Sep 13  2025 2025-07-30_app.log
+-rw-r--r-- 1 root root 17715 Sep 13  2025 2025-07-30_auth.log
+-rw-r--r-- 1 root root 35195 Sep 13  2025 2025-07-30_db.log
+-rw-r--r-- 1 root root 57568 Sep 13  2025 2025-07-31_api.log
+-rw-r--r-- 1 root root 17715 Sep 13  2025 2025-07-31_app.log
+-rw-r--r-- 1 root root 13720 Sep 13  2025 2025-07-31_auth.log
+-rw-r--r-- 1 root root 14433 Sep 13  2025 2025-07-31_db.log
+-rw-r--r-- 1 root root 22557 Sep 13  2025 2025-08-01_api.log
+-rw-r--r-- 1 root root 13555 Sep 13  2025 2025-08-01_app.log
+-rw-r--r-- 1 root root 55357 Sep 13  2025 2025-08-01_auth.log
+-rw-r--r-- 1 root root 53023 Sep 13  2025 2025-08-01_db.log
+-rw-r--r-- 1 root root 43173 Sep 13  2025 2025-08-02_api.log
+-rw-r--r-- 1 root root 55357 Sep 13  2025 2025-08-02_app.log
+-rw-r--r-- 1 root root 22557 Sep 13  2025 2025-08-02_auth.log
+-rw-r--r-- 1 root root 13555 Sep 13  2025 2025-08-02_db.log
+-rw-r--r-- 1 root root 33121 Sep 13  2025 2025-08-03_api.log
+-rw-r--r-- 1 root root 22557 Sep 13  2025 2025-08-03_app.log
+-rw-r--r-- 1 root root 43173 Sep 13  2025 2025-08-03_auth.log
+-rw-r--r-- 1 root root 55357 Sep 13  2025 2025-08-03_db.log
+-rw-r--r-- 1 root root 45524 Sep 13  2025 2025-08-04_api.log
+-rw-r--r-- 1 root root 43173 Sep 13  2025 2025-08-04_app.log
+-rw-r--r-- 1 root root 33121 Sep 13  2025 2025-08-04_auth.log
+-rw-r--r-- 1 root root 22557 Sep 13  2025 2025-08-04_db.log
+-rw-r--r-- 1 root root 40349 Sep 13  2025 2025-08-05_api.log
+-rw-r--r-- 1 root root 33121 Sep 13  2025 2025-08-05_app.log
+-rw-r--r-- 1 root root 45524 Sep 13  2025 2025-08-05_auth.log
+-rw-r--r-- 1 root root 43173 Sep 13  2025 2025-08-05_db.log
+-rw-r--r-- 1 root root 61638 Sep 13  2025 2025-08-06_api.log
+-rw-r--r-- 1 root root 45524 Sep 13  2025 2025-08-06_app.log
+-rw-r--r-- 1 root root 40349 Sep 13  2025 2025-08-06_auth.log
+-rw-r--r-- 1 root root 33121 Sep 13  2025 2025-08-06_db.log
+-rw-r--r-- 1 root root 61186 Sep 13  2025 2025-08-07_api.log
+-rw-r--r-- 1 root root 40349 Sep 13  2025 2025-08-07_app.log
+-rw-r--r-- 1 root root 61638 Sep 13  2025 2025-08-07_auth.log
+-rw-r--r-- 1 root root 45524 Sep 13  2025 2025-08-07_db.log
+-rw-r--r-- 1 root root 46577 Sep 13  2025 2025-08-08_api.log
+-rw-r--r-- 1 root root 61638 Sep 13  2025 2025-08-08_app.log
+-rw-r--r-- 1 root root 61186 Sep 13  2025 2025-08-08_auth.log
+-rw-r--r-- 1 root root 40349 Sep 13  2025 2025-08-08_db.log
+-rw-r--r-- 1 root root 33131 Sep 13  2025 2025-08-09_api.log
+-rw-r--r-- 1 root root 61186 Sep 13  2025 2025-08-09_app.log
+-rw-r--r-- 1 root root 46577 Sep 13  2025 2025-08-09_auth.log
+-rw-r--r-- 1 root root 61638 Sep 13  2025 2025-08-09_db.log
+-rw-r--r-- 1 root root 30313 Sep 13  2025 2025-08-10_api.log
+-rw-r--r-- 1 root root 46577 Sep 13  2025 2025-08-10_app.log
+-rw-r--r-- 1 root root 33131 Sep 13  2025 2025-08-10_auth.log
+-rw-r--r-- 1 root root 61186 Sep 13  2025 2025-08-10_db.log
+-rw-r--r-- 1 root root 34678 Sep 13  2025 2025-08-11_api.log
+-rw-r--r-- 1 root root 33131 Sep 13  2025 2025-08-11_app.log
+-rw-r--r-- 1 root root 30313 Sep 13  2025 2025-08-11_auth.log
+-rw-r--r-- 1 root root 46577 Sep 13  2025 2025-08-11_db.log
+-rw-r--r-- 1 root root 50268 Sep 13  2025 2025-08-12_api.log
+-rw-r--r-- 1 root root 30313 Sep 13  2025 2025-08-12_app.log
+-rw-r--r-- 1 root root 34678 Sep 13  2025 2025-08-12_auth.log
+-rw-r--r-- 1 root root 33131 Sep 13  2025 2025-08-12_db.log
+[?2004hroot@b49165b73591:/app/logs# cd ..
+[?2004l[?2004hroot@b49165b73591:/app# cat > process_logs.sh << 'EOF'
+[?2004lng date command
+today_files=()
+last_7_files=()
+last_30_files=()
+month_to_date_files=()
+
+# Process each file
+for file in "${all_files[@]}"; do
+    # Extract date from filename (format: YYYY-MM-DD_source.log)
+    filename=$(basename "$file")
+    file_date=${filename:0:10}
+    
+    # Check if valid date format
+    if ! date -d "$file_date" >/dev/null 2>&1; then
+        continue
+    fi
+    
+    # Today
+    if [ "$file_date" = "$CURRENT_DATE" ]; then
+        today_files+=("$file")
+    fi
+    
+    # Last 7 days (including today)
+    if [[ "$file_date" > "$(date -d "$CURRENT_DATE - 6 days" +%Y-%m-%d)" ]] && [[ "$file_date" <= "$CURRENT_DATE" ]]; then
+        last_7_files+=("$file")
+    fi
+    
+    # Last 30 days (including today)
+    if [[ "$file_date" > "$(date -d "$CURRENT_DATE - 29 days" +%Y-%m-%d)" ]] && [[ "$file_date" <= "$CURRENT_DATE" ]]; then
+        last_30_files+=("$file")
+    fi
+    
+    # Month to date (from 1st of current month to today)
+    first_of_month=$(date -d "$CURRENT_DATE" +%Y-%m-01)
+    if [[ "$file_date" >= "$first_of_month" ]] && [[ "$file_date" <= "$CURRENT_DATE" ]]; then
+        month_to_date_files+=("$file")
+    fi
+done
+
+# Write CSV header
+echo "period,severity,count" > "$OUTPUT_FILE"
+
+# Count severities for each period
+count_severities "today" "${today_files[@]}"
+count_severities "last_7_days" "${last_7_files[@]}"
+count_severities "last_30_days" "${last_30_files[@]}"
+count_severities "month_to_date" "${month_to_date_files[@]}"
+count_severities "total" "${all_files[@]}"
+
+EOF
+[?2004h> #!/bin/bash
+[?2004l[?2004h> 
+[?2004l[?2004h> # Define current date
+[?2004l[?2004h> CURRENT_DATE="2025-08-12"
+[?2004l[?2004h> 
+[?2004l[?2004h> # Define output file
+[?2004l[?2004h> OUTPUT_FILE="/app/summary.csv"
+[?2004l[?2004h> 
+[?2004l[?2004h> # Function to count severities in given files
+[?2004l[?2004h> # Parameters: period name, list of files
+[?2004l[?2004h> count_severities() {
+[?2004l[?2004h>     local period=$1
+[?2004l[?2004h>     shift
+[?2004l[?2004h>     local files=($@)
+[?2004l[?2004h>     
+[?2004l[?2004h>     if [ ${#files[@]} -eq 0 ]; then
+[?2004l[?2004h>         # No files for this period
+[?2004l[?2004h>         echo "$period,ERROR,0" >> "$OUTPUT_FILE"
+[?2004l[?2004h>         echo "$period,WARNING,0" >> "$OUTPUT_FILE"
+[?2004l[?2004h>         echo "$period,INFO,0" >> "$OUTPUT_FILE"
+[?2004l[?2004h>         return
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Count severities
+[?2004l[?2004h>     local error_count=$(grep -h "ERROR" "${files[@]}" | wc -l)
+[?2004l[?2004h>     local warning_count=$(grep -h "WARNING" "${files[@]}" | wc -l)
+[?2004l[?2004h>     local info_count=$(grep -h "INFO" "${files[@]}" | wc -l)
+[?2004l[?2004h>     
+[?2004l[?2004h>     echo "$period,ERROR,$error_count" >> "$OUTPUT_FILE"
+[?2004l[?2004h>     echo "$period,WARNING,$warning_count" >> "$OUTPUT_FILE"
+[?2004l[?2004h>     echo "$period,INFO,$info_count" >> "$OUTPUT_FILE"
+[?2004l[?2004h> }
+[?2004l[?2004h> 
+[?2004l[?2004h> # Get all log files
+[?2004l[?2004h> all_files=(/app/logs/*.log)
+[?2004l[?2004h> 
+[?2004l[?2004h> # Calculate date ranges using date command
+[?2004l[?2004h> today_files=()
+[?2004l[?2004h> last_7_files=()
+[?2004l[?2004h> last_30_files=()
+[?2004l[?2004h> month_to_date_files=()
+[?2004l[?2004h> 
+[?2004l[?2004h> # Process each file
+[?2004l[?2004h> for file in "${all_files[@]}"; do
+[?2004l[?2004h>     # Extract date from filename (format: YYYY-MM-DD_source.log)
+[?2004l[?2004h>     filename=$(basename "$file")
+[?2004l[?2004h>     file_date=${filename:0:10}
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Check if valid date format
+[?2004l[?2004h>     if ! date -d "$file_date" >/dev/null 2>&1; then
+[?2004l[?2004h>         continue
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Today
+[?2004l[?2004h>     if [ "$file_date" = "$CURRENT_DATE" ]; then
+[?2004l[?2004h>         today_files+=("$file")
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Last 7 days (including today)
+[?2004l[?2004h>     if [[ "$file_date" > "$(date -d "$CURRENT_DATE - 6 days" +%Y-%m-%d)" ]] && [[ "$file_date" <= "$CURRENT_DATE" ]]; then
+[?2004l[?2004h>         last_7_files+=("$file")
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Last 30 days (including today)
+[?2004l[?2004h>     if [[ "$file_date" > "$(date -d "$CURRENT_DATE - 29 days" +%Y-%m-%d)" ]] && [[ "$file_date" <= "$CURRENT_DATE" ]]; then
+[?2004l[?2004h>         last_30_files+=("$file")
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Month to date (from 1st of current month to today)
+[?2004l[?2004h>     first_of_month=$(date -d "$CURRENT_DATE" +%Y-%m-01)
+[?2004l[?2004h>     if [[ "$file_date" >= "$first_of_month" ]] && [[ "$file_date" <= "$CURRENT_DATE" ]]; then
+[?2004l[?2004h>         month_to_date_files+=("$file")
+[?2004l[?2004h>     fi
+[?2004l[?2004h> done
+[?2004l[?2004h> 
+[?2004l[?2004h> # Write CSV header
+[?2004l[?2004h> echo "period,severity,count" > "$OUTPUT_FILE"
+[?2004l[?2004h> 
+[?2004l[?2004h> # Count severities for each period
+[?2004l[?2004h> count_severities "today" "${today_files[@]}"
+[?2004l[?2004h> count_severities "last_7_days" "${last_7_files[@]}"
+[?2004l[?2004h> count_severities "last_30_days" "${last_30_files[@]}"
+[?2004l[?2004h> count_severities "month_to_date" "${month_to_date_files[@]}"
+[?2004l[?2004h> count_severities "total" "${all_files[@]}"
+[?2004l[?2004h> 
+[?2004l[?2004h> EOF
+[?2004l[?2004hroot@b49165b73591:/app# ls -la process_logs.sh
+[?2004l-rw-r--r-- 1 root root 2511 Oct  9 00:39 process_logs.sh
+[?2004hroot@b49165b73591:/app# chmod +x process_logs.sh
+[?2004l[?2004hroot@b49165b73591:/app# ./process_logs.sh
+[?2004l./process_logs.sh: line 60: syntax error in conditional expression
+[?2004hroot@b49165b73591:/app# cat > process_logs.sh << 'EOF'
+[?2004l[?2004h> #!/bin/bash
+[?2004l[?2004h> 
+[?2004l[?2004h> # Define current date
+[?2004l[?2004h> CURRENT_DATE="2025-08-12"
+[?2004l[?2004h> 
+[?2004l[?2004h> # Define output file
+[?2004lng date command
+today_files=()
+last_7_files=()
+last_30_files=()
+month_to_date_files=()
+
+# Get first day of current month
+first_of_month=$(date -d "$CURRENT_DATE" +%Y-%m-01)
+
+# Calculate date boundaries
+last_7_start=$(date -d "$CURRENT_DATE - 6 days" +%Y-%m-%d)
+last_30_start=$(date -d "$CURRENT_DATE - 29 days" +%Y-%m-%d)
+
+# Process each file
+for file in "${all_files[@]}"; do
+    # Extract date from filename (format: YYYY-MM-DD_source.log)
+    filename=$(basename "$file")
+    file_date=${filename:0:10}
+    
+    # Check if valid date format
+    if ! date -d "$file_date" >/dev/null 2>&1; then
+        continue
+    fi
+    
+    # Today
+    if [ "$file_date" = "$CURRENT_DATE" ]; then
+        today_files+=("$file")
+    fi
+    
+    # Last 7 days (including today)
+    if [[ "$file_date" > "$last_7_start" || "$file_date" = "$last_7_start" ]] && [[ "$file_date" < "$CURRENT_DATE" || "$file_date" = "$CURRENT_DATE" ]]; then
+        last_7_files+=("$file")
+    fi
+    
+    # Last 30 days (including today)
+    if [[ "$file_date" > "$last_30_start" || "$file_date" = "$last_30_start" ]] && [[ "$file_date" < "$CURRENT_DATE" || "$file_date" = "$CURRENT_DATE" ]]; then
+        last_30_files+=("$file")
+    fi
+    
+    # Month to date (from 1st of current month to today)
+    if [[ "$file_date" > "$first_of_month" || "$file_date" = "$first_of_month" ]] && [[ "$file_date" < "$CURRENT_DATE" || "$file_date" = "$CURRENT_DATE" ]]; then
+        month_to_date_files+=("$file")
+    fi
+done
+
+# Write CSV header
+echo "period,severity,count" > "$OUTPUT_FILE"
+
+# Count severities for each period
+count_severities "today" "${today_files[@]}"
+count_severities "last_7_days" "${last_7_files[@]}"
+count_severities "last_30_days" "${last_30_files[@]}"
+count_severities "month_to_date" "${month_to_date_files[@]}"
+count_severities "total" "${all_files[@]}"
+EOF
+[?2004h> OUTPUT_FILE="/app/summary.csv"
+[?2004l[?2004h> 
+[?2004l[?2004h> # Function to count severities in given files
+[?2004l[?2004h> # Parameters: period name, list of files
+[?2004l[?2004h> count_severities() {
+[?2004l[?2004h>     local period=$1
+[?2004l[?2004h>     shift
+[?2004l[?2004h>     local files=($@)
+[?2004l[?2004h>     
+[?2004l[?2004h>     if [ ${#files[@]} -eq 0 ]; then
+[?2004l[?2004h>         # No files for this period
+[?2004l[?2004h>         echo "$period,ERROR,0" >> "$OUTPUT_FILE"
+[?2004l[?2004h>         echo "$period,WARNING,0" >> "$OUTPUT_FILE"
+[?2004l[?2004h>         echo "$period,INFO,0" >> "$OUTPUT_FILE"
+[?2004l[?2004h>         return
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Count severities
+[?2004l[?2004h>     local error_count=$(grep -h "ERROR" "${files[@]}" | wc -l)
+[?2004l[?2004h>     local warning_count=$(grep -h "WARNING" "${files[@]}" | wc -l)
+[?2004l[?2004h>     local info_count=$(grep -h "INFO" "${files[@]}" | wc -l)
+[?2004l[?2004h>     
+[?2004l[?2004h>     echo "$period,ERROR,$error_count" >> "$OUTPUT_FILE"
+[?2004l[?2004h>     echo "$period,WARNING,$warning_count" >> "$OUTPUT_FILE"
+[?2004l[?2004h>     echo "$period,INFO,$info_count" >> "$OUTPUT_FILE"
+[?2004l[?2004h> }
+[?2004l[?2004h> 
+[?2004l[?2004h> # Get all log files
+[?2004l[?2004h> all_files=(/app/logs/*.log)
+[?2004l[?2004h> 
+[?2004l[?2004h> # Calculate date ranges using date command
+[?2004l[?2004h> today_files=()
+[?2004l[?2004h> last_7_files=()
+[?2004l[?2004h> last_30_files=()
+[?2004l[?2004h> month_to_date_files=()
+[?2004l[?2004h> 
+[?2004l[?2004h> # Get first day of current month
+[?2004l[?2004h> first_of_month=$(date -d "$CURRENT_DATE" +%Y-%m-01)
+[?2004l[?2004h> 
+[?2004l[?2004h> # Calculate date boundaries
+[?2004l[?2004h> last_7_start=$(date -d "$CURRENT_DATE - 6 days" +%Y-%m-%d)
+[?2004l[?2004h> last_30_start=$(date -d "$CURRENT_DATE - 29 days" +%Y-%m-%d)
+[?2004l[?2004h> 
+[?2004l[?2004h> # Process each file
+[?2004l[?2004h> for file in "${all_files[@]}"; do
+[?2004l[?2004h>     # Extract date from filename (format: YYYY-MM-DD_source.log)
+[?2004l[?2004h>     filename=$(basename "$file")
+[?2004l[?2004h>     file_date=${filename:0:10}
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Check if valid date format
+[?2004l[?2004h>     if ! date -d "$file_date" >/dev/null 2>&1; then
+[?2004l[?2004h>         continue
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Today
+[?2004l[?2004h>     if [ "$file_date" = "$CURRENT_DATE" ]; then
+[?2004l[?2004h>         today_files+=("$file")
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Last 7 days (including today)
+[?2004l[?2004h>     if [[ "$file_date" > "$last_7_start" || "$file_date" = "$last_7_start" ]] && [[ "$file_date" < "$CURRENT_DATE" || "$file_date" = "$CURRENT_DATE" ]]; then
+[?2004l[?2004h>         last_7_files+=("$file")
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Last 30 days (including today)
+[?2004l[?2004h>     if [[ "$file_date" > "$last_30_start" || "$file_date" = "$last_30_start" ]] && [[ "$file_date" < "$CURRENT_DATE" || "$file_date" = "$CURRENT_DATE" ]]; then
+[?2004l[?2004h>         last_30_files+=("$file")
+[?2004l[?2004h>     fi
+[?2004l[?2004h>     
+[?2004l[?2004h>     # Month to date (from 1st of current month to today)
+[?2004l[?2004h>     if [[ "$file_date" > "$first_of_month" || "$file_date" = "$first_of_month" ]] && [[ "$file_date" < "$CURRENT_DATE" || "$file_date" = "$CURRENT_DATE" ]]; then
+[?2004l[?2004h>         month_to_date_files+=("$file")
+[?2004l[?2004h>     fi
+[?2004l[?2004h> done
+[?2004l[?2004h> 
+[?2004l[?2004h> # Write CSV header
+[?2004l[?2004h> echo "period,severity,count" > "$OUTPUT_FILE"
+[?2004l[?2004h> 
+[?2004l[?2004h> # Count severities for each period
+[?2004l[?2004h> count_severities "today" "${today_files[@]}"
+[?2004l[?2004h> count_severities "last_7_days" "${last_7_files[@]}"
+[?2004l[?2004h> count_severities "last_30_days" "${last_30_files[@]}"
+[?2004l[?2004h> count_severities "month_to_date" "${month_to_date_files[@]}"
+[?2004l[?2004h> count_severities "total" "${all_files[@]}"
+[?2004l[?2004h> EOF
+[?2004l[?2004hroot@b49165b73591:/app# chmod +x process_logs.sh
+[?2004l[?2004hroot@b49165b73591:/app# ./process_logs.sh
+[?2004l[?2004hroot@b49165b73591:/app# cat summary.csv
+[?2004lperiod,severity,count
+today,ERROR,414
+today,WARNING,463
+today,INFO,1433
+last_7_days,ERROR,3559
+last_7_days,WARNING,4020
+last_7_days,INFO,12203
+last_30_days,ERROR,11432
+last_30_days,WARNING,12847
+last_30_days,INFO,38702
+month_to_date,ERROR,5594
+month_to_date,WARNING,6327
+month_to_date,INFO,19420
+total,ERROR,16774
+total,WARNING,18772
+total,INFO,56621
+[?2004hroot@b49165b73591:/app# 

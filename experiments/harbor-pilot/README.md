@@ -21,19 +21,61 @@ Requires Harbor on PATH, a running Docker engine, and `OPENROUTER_API_KEY`
 in the root `.env`. The runner loads only the OpenRouter key into Harbor.
 Use fresh job names before rerunning: existing jobs are not overwritten.
 
-The external watchdog checks OpenRouter key usage every five seconds. The
-target is $2 across both tasks; exceeding $5 stops the active job and prevents
+The external watchdog checks OpenRouter key usage and live Harbor trajectory
+costs every five seconds, using the higher total. The original two-task run had
+a $5 threshold; the expanded ten-task pilot uses a $4 cumulative threshold and
+a $2 target. Exceeding the selected threshold stops the active job and prevents
 the next one. Three consecutive billing-check failures also stop execution.
 Usage reporting delays and requests already in flight can cause overshoot.
 Other simultaneous use of the same key counts conservatively toward the cap.
 This watchdog does not modify Harbor or its model/agent implementation.
+
+## Expanded ten-task pilot
+
+The initial two trials are reused, with eight new single-attempt tasks from the
+same frozen benchmark revision. All eight use one CPU, 2 GB memory, and the
+original 900-second agent timeout. Tasks are run sequentially in this order:
+
+| Additional task | Upstream difficulty | Focus |
+| --- | --- | --- |
+| log-summary-date-ranges | medium | Log aggregation and date arithmetic |
+| cancel-async-tasks | hard | Python concurrency and cancellation cleanup |
+| db-wal-recovery | medium | SQLite write-ahead-log recovery |
+| fix-code-vulnerability | hard | Find and repair a vulnerability in Bottle |
+| openssl-selfsigned-cert | medium | Certificate generation and verification |
+| build-cython-ext | medium | Cython compilation and NumPy compatibility |
+| query-optimize | medium | SQL query performance with identical output |
+| polyglot-c-py | medium | One program accepted by both C and Python |
+
+The selected task list and budget are in `batch-10.json`. Launch command used:
+
+```bash
+python3 experiments/harbor-pilot/run.py --limit 4 --prior-cost 0.10959016 \
+  log-summary-date-ranges cancel-async-tasks db-wal-recovery \
+  fix-code-vulnerability openssl-selfsigned-cert build-cython-ext \
+  query-optimize polyglot-c-py
+```
+
+The runner refuses existing job directories to prevent accidental paid reruns.
+Use `python3 experiments/harbor-pilot/status.py` for a read-only local snapshot.
+Budget-stop behavior was checked with simulated usage above $4: no job launched.
+
+The host and Docker engine are ARM64; the upstream prebuilt SQL task image is
+AMD64 and runs under emulation. Preserve this caveat when interpreting timing
+or verifier timeouts; these are local exploratory runs, not standardized
+performance measurements on native x86 hardware.
+
+The certificate task's certificate checks passed, but its verification script
+failed under the grader's Python with `ModuleNotFoundError: cryptography`.
+This is a dependency/environment interaction requiring separate diagnosis;
+the binary reward alone should not be described as invalid certificate creation.
 
 Outputs:
 
 - `results/monitor.json`: current task, spending, and watchdog status (local only).
 - `results/*.log`: Harbor console output (local only).
 - `results/jobs/`: native Harbor job/trial configs, locks, results, agent
-  trajectories, terminal recordings, and verifier logs. The two completed Qwen
+  trajectories, terminal recordings, and verifier logs. The ten completed Qwen
   jobs are committed as examples; other job directories remain ignored by default.
 
 These are exploratory single-attempt results, not a representative benchmark
@@ -72,6 +114,50 @@ harbor view experiments/harbor-pilot/results/jobs --host 127.0.0.1 --port 8088
 ```
 
 The task containers were removed by Harbor after completion. Downloaded Docker
-images remain cached for subsequent experiments. Both example job directories
+images remain cached for subsequent experiments. All ten example job directories
 were checked for credentials before being committed. Their original Harbor
 metadata includes paths from the machine that ran them.
+
+## Ten-task results
+
+All ten selected tasks finished with no agent or verifier timeout and no Harbor
+execution exception. Two passed the native binary grader. Total model cost was
+**$0.40792628**, confirmed by both Harbor and OpenRouter. The eight additional
+tasks cost $0.29833612. Total trial time across both batches was 44 minutes
+44 seconds; the SQL verifier alone took 12 minutes 35 seconds.
+
+| Task | Reward | Checks passed | Trial time | Cost |
+| --- | --- | --- | --- | --- |
+| fix-git | 1 | 2/2 | 2m 15s | $0.0251 |
+| nginx-request-logging | 0 | 7/8 | 2m 24s | $0.0845 |
+| log-summary-date-ranges | 0 | 1/2 | 1m 58s | $0.0354 |
+| cancel-async-tasks (hard) | 1 | 6/6 | 3m 56s | $0.0187 |
+| db-wal-recovery | 0 | 5/7 | 4m 8s | $0.0220 |
+| fix-code-vulnerability (hard) | 0 | 4/6 | 4m 17s | $0.0713 |
+| openssl-selfsigned-cert | 0 | 5/6 | 1m 43s | $0.0117 |
+| build-cython-ext | 0 | 9/11 | 5m 46s | $0.0607 |
+| query-optimize | 0 | 5/6 | 14m 24s | $0.0074 |
+| polyglot-c-py | 0 | 0/1 | 3m 53s | $0.0711 |
+
+Failure observations (the original rewards have not been changed):
+
+- Nginx: literal backslashes in the log fields caused the format check to fail.
+- Log aggregation: counts differed from the verifier, including today's ERROR
+  count (414 produced versus 370 expected). Root cause has not been independently audited.
+- Database recovery: missing records and WAL recovery checks failed; the trace
+  shows the agent resorting to guessed values after unsuccessful recovery.
+- Vulnerability repair: the agent changed expression loading, while the verifier
+  expected CWE-93 reporting and rejection of invalid HTTP header names.
+- Certificate: five certificate/file checks passed; the script depended on
+  `cryptography`, unavailable in the verifier's Python environment. This deserves
+  a separate environment/dependency diagnosis before attributing the failure.
+- Cython: the example worked, but a remaining NumPy compatibility error and one
+  repository test failed.
+- SQL: outputs matched, but median runtime was 1.459s versus the reference's
+  1.051s (required at most 1.05 times reference). These are local emulated timings.
+- Polyglot: after repeated attempts, the agent submitted C code that did not
+  also execute correctly as Python.
+
+See [summary-10.json](summary-10.json) for exact metrics and trace paths. Regenerate
+it with `python3 experiments/harbor-pilot/summarize.py`. These ten selected tasks
+are a diagnostic pilot, not a representative overall Terminal-Bench score.
