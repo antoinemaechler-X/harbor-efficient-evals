@@ -6,7 +6,7 @@ Local code has run only synthetic statistical experiments, exact finite enumerat
 
 ### Synthetic audit experiments
 
-Code: [simulate_audits.py](../../experiments/simulate_audits.py), [randomized_audit.py](../../experiments/randomized_audit.py), [exact_binary_audit.py](../../experiments/exact_binary_audit.py). Results: [synthetic_audits.csv](../../experiments/results/synthetic_audits.csv), [break_even.csv](../../experiments/results/break_even.csv), [manifest](../../experiments/results/simulation_manifest.json).
+Code: [simulate_audits.py](../../experiments/statistical-audits/simulate_audits.py), [randomized_audit.py](../../experiments/statistical-audits/randomized_audit.py), [exact_binary_audit.py](../../experiments/statistical-audits/exact_binary_audit.py). Results: [synthetic_audits.csv](../../experiments/statistical-audits/results/synthetic_audits.csv), [break_even.csv](../../experiments/statistical-audits/results/break_even.csv), [manifest](../../experiments/statistical-audits/results/simulation_manifest.json).
 
 Seed 20261005; NumPy 2.3.5; 10,000 repetitions per setting. Bank sizes 89 and 500. For each scenario/bank size, one fixed binary outcome bank is generated, then audit randomness is repeated. This measures conditional finite-bank behavior, not empirical coverage over new agent families or independent random task populations.
 
@@ -82,7 +82,7 @@ Manifest `stages`, `incorrect_stages`, final `solved`, total `step_count`, and f
 - [Marin](https://openathena.ai/projects/marin/) may help with open models or experiments, but a suitable Harbor trace bank was not established from the supplied page.
 - Long-Horizon-Terminal-Bench is a possible live testbed only after pinning its modified continuation protocol. Dense grading components are not automatically valid prefix measurements.
 
-All machine-readable audit outputs are in [public_data_audit.json](../../experiments/results/public_data_audit.json). The two sampled trace identifiers are preserved in `research/sources/`.
+All machine-readable audit outputs are in [public_data_audit.json](../../experiments/data-audits/results/public_data_audit.json). The two sampled trace identifiers are preserved in `research/sources/`.
 
 ## Proposed empirical protocol
 

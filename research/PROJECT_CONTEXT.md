@@ -1,4 +1,6 @@
-# Persistent project context
+# Project context
+
+Stable background; see [STATUS.md](STATUS.md) for current findings and run state.
 
 ## User's intent and constraints
 
@@ -10,7 +12,7 @@
 - User worked with Skyler Wu on a **sampling-without-replacement extension** of FAQ. Skyler is potentially open to coauthoring new work. We have not seen that extension; do not assume its exact theorem, implementation, or experimental results.
 - No existing trace bank supplied. A modest Stanford cluster may be available; hardware and model/API budget remain unspecified. Marin is a possible resource, not a confirmed source of compatible evaluation traces.
 - User explicitly authorizes local files, literature caching, code, and in-depth exploration. Preserve evidence and avoid repeatedly refetching sources.
-- No external communication, spending, cluster job submission, or publication has been performed.
+- Paid local and Google Cloud Harbor pilots have since been run; their protocols and results are in the [experiment index](../experiments/README.md).
 
 ## Course facts checked on 4 October 2026
 
@@ -34,6 +36,6 @@ Use Pacific time for planning; recheck deadlines before submitting. Every writte
 5. Novelty and practical gain are hypotheses, not established findings. A valid, informative negative result is possible.
 6. Before expensive experiments: determine usable task/model/scaffold coverage, prefix cost fidelity, exact resources, and maintainer interest. None of these prevents the present research work.
 
-## Work actually completed
+## Initial research baseline (4 October 2026)
 
 Inspected pinned Harbor, FAQ, and EarlyEval source trees; read and cached core papers and related literature; audited public dataset metadata and two raw trace archives; ran 10,000 synthetic audit repetitions per scenario/bank size; implemented an exact stratified binary interval baseline; ran five mathematical tests; exactly enumerated a small interpretation-sensitive FAQ oracle-policy example. No real agent savings have yet been measured.

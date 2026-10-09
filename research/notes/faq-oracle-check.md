@@ -32,7 +32,7 @@ This adaptive rule uses only known p and the observed past label, has positive s
 
 Variances are about the oracle target \(\theta^*=.45\), integrating both label and sampling randomness. Under the fixed-bank interpretation, the cross moment of the two normalized residual corrections is .0625 rather than zero. Subtracting the bank-mean variance .0625 from the total variances also shows the improvement in expected conditional sampling variance.
 
-Reproduction: [faq_oracle_check.py](../../experiments/faq_oracle_check.py), with [JSON results](../../experiments/results/faq_oracle_check.json). This enumerates all labels and both sampled indices; it is not a Monte Carlo fluctuation. The script also verifies probability mass and expected estimates numerically.
+Reproduction: [faq_oracle_check.py](../../experiments/statistical-audits/faq_oracle_check.py), with [JSON results](../../experiments/statistical-audits/results/faq_oracle_check.json). This enumerates all labels and both sampled indices; it is not a Monte Carlo fluctuation. The script also verifies probability mass and expected estimates numerically.
 
 ## Interpretation and next step
 

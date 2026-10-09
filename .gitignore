@@ -1,5 +1,5 @@
+# Local dependencies, source caches, and credentials
 vendor/
-experiments/harbor-tb4/results/
 research/cache/
 __pycache__/
 .venv/
@@ -7,16 +7,12 @@ __pycache__/
 .env
 .env.*
 !.env.example
-experiments/harbor-pilot/results/*
-!experiments/harbor-pilot/results/jobs/
-experiments/harbor-pilot/results/jobs/*
-!experiments/harbor-pilot/results/jobs/qwen-fix-git/
-!experiments/harbor-pilot/results/jobs/qwen-nginx-request-logging/
-!experiments/harbor-pilot/results/jobs/qwen-log-summary-date-ranges/
-!experiments/harbor-pilot/results/jobs/qwen-cancel-async-tasks/
-!experiments/harbor-pilot/results/jobs/qwen-db-wal-recovery/
-!experiments/harbor-pilot/results/jobs/qwen-fix-code-vulnerability/
-!experiments/harbor-pilot/results/jobs/qwen-openssl-selfsigned-cert/
-!experiments/harbor-pilot/results/jobs/qwen-build-cython-ext/
-!experiments/harbor-pilot/results/jobs/qwen-query-optimize/
-!experiments/harbor-pilot/results/jobs/qwen-polyglot-c-py/
+
+# Raw Harbor outputs; compact summaries outside these directories are tracked.
+experiments/harbor-pilot/results/
+experiments/harbor-tb4/results/
+
+# Copied runtime code and raw traces within the dated audit.
+experiments/harbor-tb4/audit-*/integration/sources/
+experiments/harbor-tb4/audit-*/official/react-success/
+experiments/harbor-tb4/audit-*/official/*-trajectory.json

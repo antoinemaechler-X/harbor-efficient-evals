@@ -1,196 +1,0 @@
-[?2004hroot@c7704af70cce:/app# asciinema rec --stdin /logs/agent/recording.cast
-[?2004l[0;32masciinema: recording asciicast to /logs/agent/recording.cast[0m
-[0;32masciinema: press <ctrl-d> or type "exit" when you're done[0m
-[?2004hroot@c7704af70cce:/app# clear
-[?2004l[H[J[3J[?2004hroot@c7704af70cce:/app# mkdir -p /app/ssl
-[?2004l[?2004hroot@c7704af70cce:/app# openssl genrsa -out /app/ssl/server.key 2048
-[?2004l[?2004hroot@c7704af70cce:/app# chmod 600 /app/ssl/server.key
-[?2004l[?2004hroot@c7704af70cce:/app# openssl req -new -x509 -key /app/ssl/server.key -out /app/ssl/server.crt -days 365 -subj "/O=DevOps Team/CN=dev-internal.company.local"
-[?2004l[?2004hroot@c7704af70cce:/app# cat /app/ssl/server.key /app/ssl/server.crt > /app/ssl/server.pem
-[?2004l[?2004hroot@c7704af70cce:/app# echo "Certificate Subject:" > /app/ssl/verification.txt
-[?2004l[?2004hroot@c7704af70cce:/app# openssl x509 -in /app/ssl/server.crt -noout -subject >> /app/ssl/verification.txt
-[?2004l[?2004hroot@c7704af70cce:/app# echo -e "\nCertificate Validity Dates:" >> /app/ssl/verification.txt
-[?2004l[?2004hroot@c7704af70cce:/app# openssl x509 -in /app/ssl/server.crt -noout -dates >> /app/ssl/verification.txt
-[?2004l[?2004hroot@c7704af70cce:/app# echo -e "\nCertificate SHA-256 Fingerprint:" >> /app/ssl/verification.txt
-[?2004l[?2004hroot@c7704af70cce:/app# openssl x509 -in /app/ssl/server.crt -noout -fingerprint -sha256 >> /app/ssl/verification.txt
-[?2004l[?2004hroot@c7704af70cce:/app# cat > /app/check_cert.py << 'EOF'
-[?2004l             break
-        
-        # Extract expiration date
-        expiration_date = cert.not_valid_after
-        
-        # Print certificate details
-        print(f"Common Name: {common_name}")
-        print(f"Expiration Date: {expiration_date.strftime('%Y-%m-%d')}")
-        
-        # Check if certificate is still valid
-        if datetime.datetime.now() < expiration_date:
-            print("Certificate verification successful")
-        else:
-            print("Certificate has expired")
-            
-    except FileNotFoundError:
-        print("Certificate file not found")
-    except Exception as e:
-        print(f"Error loading certificate: {str(e)}")
-
-if __name__ == "__main__":
-    check_certificate()
-EOF
-[?2004h> #!/usr/bin/env python3
-[?2004l[?2004h> import ssl
-[?2004l[?2004h> import datetime
-[?2004l[?2004h> from cryptography import x509
-[?2004l[?2004h> from cryptography.hazmat.backends import default_backend
-[?2004l[?2004h> 
-[?2004l[?2004h> def check_certificate():
-[?2004l[?2004h>     try:
-[?2004l[?2004h>         # Load the certificate
-[?2004l[?2004h>         with open('/app/ssl/server.crt', 'rb') as cert_file:
-[?2004l[?2004h>             cert_data = cert_file.read()
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Parse the certificate
-[?2004l[?2004h>         cert = x509.load_pem_x509_certificate(cert_data, default_backend())
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Extract Common Name
-[?2004l[?2004h>         common_name = None
-[?2004l[?2004h>         for attr in cert.subject.get_attributes_for_oid(x509.NameOID.ORGANIZATION_NAME):
-[?2004l[?2004h>             if attr.oid == x509.NameOID.ORGANIZATION_NAME:
-[?2004l[?2004h>                 common_name = attr.value
-[?2004l[?2004h>                 break
-[?2004l[?2004h>         
-[?2004l[?2004h>         # If organization name not found, try common name
-[?2004l[?2004h>         if not common_name:
-[?2004l[?2004h>             for attr in cert.subject.get_attributes_for_oid(x509.NameOID.COMMON_NAME):
-[?2004l[?2004h>                 if attr.oid == x509.NameOID.COMMON_NAME:
-[?2004l[?2004h>                     common_name = attr.value
-[?2004l[?2004h>                     break
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Extract expiration date
-[?2004l[?2004h>         expiration_date = cert.not_valid_after
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Print certificate details
-[?2004l[?2004h>         print(f"Common Name: {common_name}")
-[?2004l[?2004h>         print(f"Expiration Date: {expiration_date.strftime('%Y-%m-%d')}")
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Check if certificate is still valid
-[?2004l[?2004h>         if datetime.datetime.now() < expiration_date:
-[?2004l[?2004h>             print("Certificate verification successful")
-[?2004l[?2004h>         else:
-[?2004l[?2004h>             print("Certificate has expired")
-[?2004l[?2004h>             
-[?2004l[?2004h>     except FileNotFoundError:
-[?2004l[?2004h>         print("Certificate file not found")
-[?2004l[?2004h>     except Exception as e:
-[?2004l[?2004h>         print(f"Error loading certificate: {str(e)}")
-[?2004l[?2004h> 
-[?2004l[?2004h> if __name__ == "__main__":
-[?2004l[?2004h>     check_certificate()
-[?2004l[?2004h> EOF
-[?2004l[?2004hroot@c7704af70cce:/app# echo '#!/usr/bin/env python3
-[?2004l  print(f"Common Name: {common_name}")
-        print(f"Expiration Date: {expiration_date.strftime("%Y-%m-%d")}")
-        
-        # Check if certificate is still valid
-        if datetime.datetime.now() < expiration_date:
-            print("Certificate verification successful")
-        else:
-            print("Certificate has expired")
-            
-    except FileNotFoundError:
-        print("Certificate file not found")
-    except Exception as e:
-        print(f"Error loading certificate: {str(e)}")
-
-if __name__ == "__main__":
-    check_certificate()' > /app/check_cert.py
-[?2004h> import ssl
-[?2004l[?2004h> import datetime
-[?2004l[?2004h> from cryptography import x509
-[?2004l[?2004h> from cryptography.hazmat.backends import default_backend
-[?2004l[?2004h> 
-[?2004l[?2004h> def check_certificate():
-[?2004l[?2004h>     try:
-[?2004l[?2004h>         # Load the certificate
-[?2004l[?2004h>         with open("/app/ssl/server.crt", "rb") as cert_file:
-[?2004l[?2004h>             cert_data = cert_file.read()
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Parse the certificate
-[?2004l[?2004h>         cert = x509.load_pem_x509_certificate(cert_data, default_backend())
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Extract Common Name
-[?2004l[?2004h>         common_name = None
-[?2004l[?2004h>         for attr in cert.subject.get_attributes_for_oid(x509.NameOID.COMMON_NAME):
-[?2004l[?2004h>             common_name = attr.value
-[?2004l[?2004h>             break
-[?2004l[?2004h>         
-[?2004l[?2004h>         # If common name not found, try organization name
-[?2004l[?2004h>         if not common_name:
-[?2004l[?2004h>             for attr in cert.subject.get_attributes_for_oid(x509.NameOID.ORGANIZATION_NAME):
-[?2004l[?2004h>                 common_name = attr.value
-[?2004l[?2004h>                 break
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Extract expiration date
-[?2004l[?2004h>         expiration_date = cert.not_valid_after
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Print certificate details
-[?2004l[?2004h>         print(f"Common Name: {common_name}")
-[?2004l[?2004h>         print(f"Expiration Date: {expiration_date.strftime("%Y-%m-%d")}")
-[?2004l[?2004h>         
-[?2004l[?2004h>         # Check if certificate is still valid
-[?2004l[?2004h>         if datetime.datetime.now() < expiration_date:
-[?2004l[?2004h>             print("Certificate verification successful")
-[?2004l[?2004h>         else:
-[?2004l[?2004h>             print("Certificate has expired")
-[?2004l[?2004h>             
-[?2004l[?2004h>     except FileNotFoundError:
-[?2004l[?2004h>         print("Certificate file not found")
-[?2004l[?2004h>     except Exception as e:
-[?2004l[?2004h>         print(f"Error loading certificate: {str(e)}")
-[?2004l[?2004h> 
-[?2004l[?2004h> if __name__ == "__main__":
-[?2004l[?2004h>     check_certificate()' > /app/check_cert.py
-[?2004l[?2004hroot@c7704af70cce:/app# chmod +x /app/check_cert.py
-[?2004l[?2004hroot@c7704af70cce:/app# pip install cryptography
-[?2004lCollecting cryptography
-  Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.4 kB)
-Collecting cffi>=2.0.0 (from cryptography)
-  Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
-Collecting pycparser (from cffi>=2.0.0->cryptography)
-  Downloading pycparser-3.1-py3-none-any.whl.metadata (8.2 kB)
-Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl (4.8 MB)
-[?25l   [38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/4.8 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [38;5;197m━━━━━━[0m[38;5;197m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.8/4.8 MB[0m [31m4.7 MB/s[0m eta [36m0:00:01[0m[2K   [38;5;197m━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.3/4.8 MB[0m [31m4.5 MB/s[0m eta [36m0:00:01[0m[2K   [38;5;197m━━━━━━━━━━━━━━━━━[0m[38;5;197m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m2.1/4.8 MB[0m [31m3.3 MB/s[0m eta [36m0:00:01[0m[2K   [38;5;197m━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━[0m [32m2.9/4.8 MB[0m [31m3.4 MB/s[0m eta [36m0:00:01[0m[2K   [38;5;197m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;197m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m3.4/4.8 MB[0m [31m3.2 MB/s[0m eta [36m0:00:01[0m[2K   [38;5;197m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━[0m [32m4.2/4.8 MB[0m [31m3.4 MB/s[0m eta [36m0:00:01[0m[2K   [38;5;70m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m4.8/4.8 MB[0m [31m3.5 MB/s[0m  [33m0:00:01[0m
-[?25hDownloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
-Downloading pycparser-3.1-py3-none-any.whl (48 kB)
-Installing collected packages: pycparser, cffi, cryptography
-[?25l[2K   [38;5;197m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;197m╸[0m[38;5;237m━━━━━━━━━━━━━[0m [32m2/3[0m [cryptography][2K   [38;5;70m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m3/3[0m [cryptography]
-[?25h[1A[2KSuccessfully installed cffi-2.1.1 cryptography-50.0.2 pycparser-3.1
-[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.[0m[33m
-[0m
-[1m[[0m[34;49mnotice[0m[1;39;49m][0m[39;49m A new release of pip is available: [0m[31;49m25.2[0m[39;49m -> [0m[32;49m26.2.1[0m
-[1m[[0m[34;49mnotice[0m[1;39;49m][0m[39;49m To update, run: [0m[32;49mpip install --upgrade pip[0m
-[?2004hroot@c7704af70cce:/app# python3 /app/check_cert.py
-[?2004l/app/check_cert.py:29: CryptographyDeprecationWarning: Properties that return a naïve datetime object have been deprecated. Please switch to not_valid_after_utc.
-  expiration_date = cert.not_valid_after
-Common Name: dev-internal.company.local
-Expiration Date: 2027-10-09
-Certificate verification successful
-[?2004hroot@c7704af70cce:/app# ls -la /app/ssl/
-[?2004ltotal 24
-drwxr-xr-x 2 root root 4096 Oct  9 00:54 .
-drwxr-xr-x 1 root root 4096 Oct  9 00:54 ..
--rw-r--r-- 1 root root 1220 Oct  9 00:53 server.crt
--rw------- 1 root root 1704 Oct  9 00:53 server.key
--rw-r--r-- 1 root root 2924 Oct  9 00:54 server.pem
--rw-r--r-- 1 root root  325 Oct  9 00:54 verification.txt
-[?2004hroot@c7704af70cce:/app# cat /app/ssl/verification.txt
-[?2004lCertificate Subject:
-subject=O = DevOps Team, CN = dev-internal.company.local
-
-Certificate Validity Dates:
-notBefore=Oct  9 00:53:59 2026 GMT
-notAfter=Oct  9 00:53:59 2027 GMT
-
-Certificate SHA-256 Fingerprint:
-sha256 Fingerprint=39:9A:23:F7:A1:F9:AC:FF:83:88:8B:FE:A8:73:71:54:4C:8A:71:46:81:96:25:89:1F:09:FD:A1:7B:92:E6:EB
-[?2004hroot@c7704af70cce:/app# 
