@@ -1,0 +1,40 @@
+{
+  "job_name": "qwen-fix-git",
+  "jobs_dir": "experiments/harbor-pilot/results/jobs",
+  "n_attempts": 1,
+  "n_concurrent_trials": 1,
+  "timeout_multiplier": 1.0,
+  "environment": {
+    "type": "docker",
+    "delete": true
+  },
+  "agents": [
+    {
+      "name": "terminus-2",
+      "model_name": "openrouter/qwen/qwen3-coder",
+      "kwargs": {
+        "llm_call_kwargs": {
+          "extra_body": {
+            "provider": {
+              "sort": "price",
+              "max_price": {
+                "prompt": 0.3,
+                "completion": 2.0
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "name": "terminal-bench",
+      "version": "2.0",
+      "registry_path": "experiments/harbor-pilot/registry.json",
+      "task_names": [
+        "fix-git"
+      ]
+    }
+  ]
+}

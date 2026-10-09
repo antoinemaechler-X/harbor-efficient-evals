@@ -13,7 +13,7 @@ source .env
 set +a
 ```
 
-Credentials are configured locally; provider authentication and paid Harbor runs have not yet been tested. Model and benchmark selection are pending.
+Credentials are configured locally and authentication has been verified for Tinker and OpenRouter. The first [native Harbor pilot](experiments/harbor-pilot/README.md) evaluates Qwen3 Coder through Terminus-2 on two original Terminal-Bench 2.0 tasks.
 
 ## Research background
 
