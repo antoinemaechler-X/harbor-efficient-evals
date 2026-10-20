@@ -1,0 +1,19 @@
+{
+  "date_local": "2026-10-11",
+  "created_utc": "2026-10-12",
+  "seed": 20261011,
+  "repetitions": 2000,
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "elapsed_seconds": 4.013087208848447,
+  "estimand": "Mean of each fixed, already-observed per-task outcome column",
+  "selection": "Uniform/stratified fixed-budget sampling without replacement",
+  "labels": "Observed official resolved boolean; Marin GSM8K flexible-extract exact match",
+  "interval_note": "Normal intervals approximate; fixed-budget Serfling intervals conservative",
+  "costs": "Historical reported model USD for SWE; counts for Marin. No paid execution or measured deployment savings.",
+  "sources": {
+    "experiments/historical-replay/replay.py": "668801be8645eabe7847f8d389514e80634c14699581a20ddd6b8368a6935c92",
+    "experiments/historical-replay/results/swe_download_manifest.json": "42099156183b2b5957781c0eb08e35e6d2ddee6a824eaeb21bcdcaa42d6b2e54",
+    "experiments/data-audits/results/marin_delphi_gsm8k_flexible.csv": "45225eff7608883e99354004c50b1d2ecbe95ffa9c759722416e8167ec033e0f"
+  }
+}

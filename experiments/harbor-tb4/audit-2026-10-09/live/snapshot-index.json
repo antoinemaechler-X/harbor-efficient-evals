@@ -1,0 +1,1603 @@
+{
+  "generated_at": "2026-10-09T19:10:35.390109+00:00",
+  "live_snapshot_not_atomic": true,
+  "jobs": [
+    {
+      "job": "luna-easy-tb4",
+      "job_result": {
+        "id": "49eed5fa-3851-4894-a30d-28c1b7b252fe",
+        "started_at": "2026-10-09T15:53:41.530490",
+        "updated_at": "2026-10-09T18:23:19.274280",
+        "finished_at": "2026-10-09T18:23:19.274280",
+        "n_total_trials": 5,
+        "stats": {
+          "n_completed_trials": 5,
+          "n_errored_trials": 0,
+          "n_running_trials": 0,
+          "n_pending_trials": 0,
+          "n_cancelled_trials": 0,
+          "n_retries": 0,
+          "evals": {
+            "codex__gpt-6-luna__terminal-bench/terminal-bench": {
+              "n_trials": 5,
+              "n_errors": 0,
+              "metrics": [
+                {
+                  "mean": 0.6
+                }
+              ],
+              "pass_at_k": {},
+              "reward_stats": {
+                "reward": {
+                  "1.0": [
+                    "layout-config-recreation2__9rJytTy",
+                    "mp-checkpoint-consolidation__qm4eK8i",
+                    "coq-block-bound__7wrqs4o"
+                  ],
+                  "0.0": [
+                    "fin-saccr-rwa__jZaz7Ey",
+                    "freecad-platform-drawing__7X6stfS"
+                  ]
+                }
+              },
+              "exception_stats": {}
+            }
+          },
+          "n_input_tokens": 101007430,
+          "n_cache_tokens": 98042169,
+          "n_output_tokens": 1396948,
+          "cost_usd": 2.04949624
+        }
+      },
+      "planned_task_counts": {
+        "terminal-bench/layout-config-recreation2": 1,
+        "terminal-bench/mp-checkpoint-consolidation": 1,
+        "terminal-bench/fin-saccr-rwa": 1,
+        "terminal-bench/coq-block-bound": 1,
+        "terminal-bench/freecad-platform-drawing": 1
+      },
+      "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+          "AgentAuthenticationError",
+          "RewardFileNotFoundError",
+          "AgentTimeoutError",
+          "ApiUsageLimitError",
+          "RewardFileEmptyError",
+          "AgentSafetyRefusalError",
+          "VerifierTimeoutError",
+          "VerifierOutputParseError",
+          "ModelNotFoundError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+      },
+      "existing_trial_directories": [
+        "coq-block-bound__7wrqs4o",
+        "mp-checkpoint-consolidation__qm4eK8i",
+        "freecad-platform-drawing__7X6stfS",
+        "fin-saccr-rwa__jZaz7Ey",
+        "layout-config-recreation2__9rJytTy"
+      ]
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "job_result": {
+        "id": "b66372ad-a830-4663-8ced-d2c87506f074",
+        "started_at": "2026-10-09T18:23:24.958245",
+        "updated_at": "2026-10-09T18:57:32.920868Z",
+        "finished_at": null,
+        "n_total_trials": 15,
+        "stats": {
+          "n_completed_trials": 2,
+          "n_errored_trials": 0,
+          "n_running_trials": 3,
+          "n_pending_trials": 10,
+          "n_cancelled_trials": 0,
+          "n_retries": 0,
+          "evals": {
+            "codex__gpt-6-luna__terminal-bench/terminal-bench": {
+              "n_trials": 2,
+              "n_errors": 0,
+              "metrics": [
+                {
+                  "mean": 0.0
+                }
+              ],
+              "pass_at_k": {},
+              "reward_stats": {
+                "reward": {
+                  "0.0": [
+                    "react-lead-form__JzjyFtN",
+                    "react-lead-form__pjGVMe6"
+                  ]
+                }
+              },
+              "exception_stats": {}
+            }
+          },
+          "n_input_tokens": 8298126,
+          "n_cache_tokens": 8053500,
+          "n_output_tokens": 190886,
+          "cost_usd": 0.206548225
+        }
+      },
+      "planned_task_counts": {
+        "terminal-bench/react-lead-form": 5,
+        "terminal-bench/risk-scorer-replay": 5,
+        "terminal-bench/rs-archive-clone": 5
+      },
+      "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+          "VerifierTimeoutError",
+          "RewardFileEmptyError",
+          "AgentTimeoutError",
+          "AgentSafetyRefusalError",
+          "ApiUsageLimitError",
+          "AgentAuthenticationError",
+          "VerifierOutputParseError",
+          "ModelNotFoundError",
+          "RewardFileNotFoundError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+      },
+      "existing_trial_directories": [
+        "rs-archive-clone__E4pioxz",
+        "react-lead-form__pjGVMe6",
+        "risk-scorer-replay__MbGDdUY",
+        "react-lead-form__JzjyFtN",
+        "risk-scorer-replay__gpUDfjt"
+      ]
+    }
+  ],
+  "completed_trials": [
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/result.json",
+      "id": "02d01873-6327-4e82-ac94-31ebedce2306",
+      "trial_name": "coq-block-bound__7wrqs4o",
+      "task_name": "terminal-bench/coq-block-bound",
+      "started_at": "2026-10-09T16:09:39.181970Z",
+      "finished_at": "2026-10-09T18:23:19.252265Z",
+      "reward": {
+        "rewards": {
+          "reward": 1.0
+        }
+      },
+      "exception": null,
+      "sessions": [
+        {
+          "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/agent/sessions/2026/10/09/rollout-2026-10-09T16-12-19-01a1216f-d52e-7551-ba44-e14fd897717c.jsonl",
+          "id": "01a1216f-d52e-7551-ba44-e14fd897717c",
+          "provider": "openrouter",
+          "compacted_lines": [
+            1099,
+            2239,
+            5077
+          ],
+          "sha256": "1f34cbea6f697adc1f066e8880422ee49e3d5a62ac81968c308bfa36dbd65007",
+          "event_counts": {
+            "session_meta": 1,
+            "event_msg": 2547,
+            "response_item": 2541,
+            "world_state": 4,
+            "turn_context": 4,
+            "token_usage_record": 451,
+            "compacted": 3
+          }
+        }
+      ]
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/result.json",
+      "id": "d3feb8fb-31e8-4b4a-884d-acc50968382c",
+      "trial_name": "fin-saccr-rwa__jZaz7Ey",
+      "task_name": "terminal-bench/fin-saccr-rwa",
+      "started_at": "2026-10-09T15:53:41.668724Z",
+      "finished_at": "2026-10-09T16:09:39.172261Z",
+      "reward": {
+        "rewards": {
+          "reward": 0.0
+        }
+      },
+      "exception": null,
+      "sessions": [
+        {
+          "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-36-01a12161-6f73-74e3-9215-afa623cd8034.jsonl",
+          "id": "01a12161-6f73-74e3-9215-afa623cd8034",
+          "provider": "openrouter",
+          "compacted_lines": [],
+          "sha256": "af21eda883621fa4cf114c8624c4b1e9304076f4a4dd538b57c76cd2f20a7aa9",
+          "event_counts": {
+            "session_meta": 1,
+            "event_msg": 186,
+            "response_item": 186,
+            "world_state": 1,
+            "turn_context": 1,
+            "token_usage_record": 20
+          }
+        }
+      ]
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/result.json",
+      "id": "2ff8e8e3-f6cd-48cd-9f65-23934fa817ec",
+      "trial_name": "freecad-platform-drawing__7X6stfS",
+      "task_name": "terminal-bench/freecad-platform-drawing",
+      "started_at": "2026-10-09T16:47:38.606013Z",
+      "finished_at": "2026-10-09T16:57:45.452400Z",
+      "reward": {
+        "rewards": {
+          "reward": 0.0
+        }
+      },
+      "exception": null,
+      "sessions": [
+        {
+          "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/sessions/2026/10/09/rollout-2026-10-09T16-49-29-01a12191-da90-7110-b701-859bfb1fc6db.jsonl",
+          "id": "01a12191-da90-7110-b701-859bfb1fc6db",
+          "provider": "openrouter",
+          "compacted_lines": [],
+          "sha256": "b1220397bfe5b7cd7801dfc90c65918fec193ad753d45eefc7d158b40183b094",
+          "event_counts": {
+            "session_meta": 1,
+            "event_msg": 129,
+            "response_item": 121,
+            "world_state": 1,
+            "turn_context": 1,
+            "token_usage_record": 18
+          }
+        }
+      ]
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/result.json",
+      "id": "73219b5f-5de3-4b26-a742-980a00098016",
+      "trial_name": "layout-config-recreation2__9rJytTy",
+      "task_name": "terminal-bench/layout-config-recreation2",
+      "started_at": "2026-10-09T15:53:41.584592Z",
+      "finished_at": "2026-10-09T17:13:22.849283Z",
+      "reward": {
+        "rewards": {
+          "reward": 1.0
+        }
+      },
+      "exception": null,
+      "sessions": [
+        {
+          "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-22-01a12161-39b1-7093-92f4-1c67c6cb100b.jsonl",
+          "id": "01a12161-39b1-7093-92f4-1c67c6cb100b",
+          "provider": "openrouter",
+          "compacted_lines": [
+            1165
+          ],
+          "sha256": "84ed7b37a5ffd693171d97786534ff38d348dde2c13bd67f17839d1927ebc334",
+          "event_counts": {
+            "session_meta": 1,
+            "event_msg": 1095,
+            "response_item": 1007,
+            "world_state": 2,
+            "turn_context": 2,
+            "token_usage_record": 167,
+            "compacted": 1
+          }
+        }
+      ]
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/result.json",
+      "id": "99042ee7-27c7-4def-8952-2aea31cce988",
+      "trial_name": "mp-checkpoint-consolidation__qm4eK8i",
+      "task_name": "terminal-bench/mp-checkpoint-consolidation",
+      "started_at": "2026-10-09T15:53:41.659285Z",
+      "finished_at": "2026-10-09T16:47:38.556624Z",
+      "reward": {
+        "rewards": {
+          "reward": 1.0
+        }
+      },
+      "exception": null,
+      "sessions": [
+        {
+          "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-04-01a12160-f23d-7ce3-a417-07456c4304c3.jsonl",
+          "id": "01a12160-f23d-7ce3-a417-07456c4304c3",
+          "provider": "openrouter",
+          "compacted_lines": [
+            983
+          ],
+          "sha256": "c6f6b4b70c7ebc1b859e6ad1c26362521d8f2fb2c97f6180fa3cc2d84d60bf1b",
+          "event_counts": {
+            "session_meta": 1,
+            "event_msg": 715,
+            "response_item": 700,
+            "world_state": 2,
+            "turn_context": 2,
+            "token_usage_record": 105,
+            "compacted": 1
+          }
+        }
+      ]
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/result.json",
+      "id": "649c2740-492f-41c7-9c0c-185eded6e1a4",
+      "trial_name": "react-lead-form__JzjyFtN",
+      "task_name": "terminal-bench/react-lead-form",
+      "started_at": "2026-10-09T18:23:25.167533Z",
+      "finished_at": "2026-10-09T18:41:19.765929Z",
+      "reward": {
+        "rewards": {
+          "reward": 0.0
+        }
+      },
+      "exception": null,
+      "sessions": [
+        {
+          "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/agent/sessions/2026/10/09/rollout-2026-10-09T18-24-06-01a121e8-79e1-7bf1-8c84-85818fa53a57.jsonl",
+          "id": "01a121e8-79e1-7bf1-8c84-85818fa53a57",
+          "provider": "openrouter",
+          "compacted_lines": [],
+          "sha256": "00ae3b0631dbe62002fefbfeba60d6e50227841b3f8e13615f1abb72ed989bb2",
+          "event_counts": {
+            "session_meta": 1,
+            "event_msg": 322,
+            "response_item": 288,
+            "world_state": 1,
+            "turn_context": 1,
+            "token_usage_record": 48
+          }
+        }
+      ]
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/result.json",
+      "id": "af8e94e8-dd1d-4c00-b5c6-4a9b70bd0058",
+      "trial_name": "react-lead-form__pjGVMe6",
+      "task_name": "terminal-bench/react-lead-form",
+      "started_at": "2026-10-09T18:41:19.800636Z",
+      "finished_at": "2026-10-09T18:57:32.885862Z",
+      "reward": {
+        "rewards": {
+          "reward": 0.0
+        }
+      },
+      "exception": null,
+      "sessions": [
+        {
+          "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/agent/sessions/2026/10/09/rollout-2026-10-09T18-41-52-01a121f8-c094-7711-a431-66d20010bd94.jsonl",
+          "id": "01a121f8-c094-7711-a431-66d20010bd94",
+          "provider": "openrouter",
+          "compacted_lines": [],
+          "sha256": "8e4fbafc055b3666f80154b9b19782a290821c8e2131523e9c1531f94f0cd2b3",
+          "event_counts": {
+            "session_meta": 1,
+            "event_msg": 315,
+            "response_item": 297,
+            "world_state": 1,
+            "turn_context": 1,
+            "token_usage_record": 59
+          }
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/console.log",
+      "size": 1104,
+      "sha256": "491464d0787ebc6c9b5192a78acadbfdff0f3c8f710055f138527fc3242a09fa"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/config.json",
+      "size": 1419,
+      "sha256": "8d7f8e48d701a61b44b0451a4a9f9bf74b23cf6cd53cc17afce35db0900fde0e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/agent/codex.txt",
+      "size": 419574,
+      "sha256": "2b635e639f099c888403763a044215c3d3fa6f076ba4ba6a876f180f8be7d052"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/agent/sessions/2026/10/09/rollout-2026-10-09T16-12-19-01a1216f-d52e-7551-ba44-e14fd897717c.jsonl",
+      "size": 9213710,
+      "sha256": "1f34cbea6f697adc1f066e8880422ee49e3d5a62ac81968c308bfa36dbd65007"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/agent/trajectory.json",
+      "size": 1149420,
+      "sha256": "cdc2f79aac1fb029f13cbfac26c5c4e306a09ae2e8877a6048da7f7a9322b90f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/.Main.aux",
+      "size": 11050,
+      "sha256": "88649711b4e2de2712640a2e3d046fd6714046220d51136760331f4d137539eb"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/.Scratch.aux",
+      "size": 11057,
+      "sha256": "9b03770aad9e2836371a4271997811f51010f94f39b766c4fde418fdbe4dae36"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/.lia.cache",
+      "size": 76310,
+      "sha256": "8f811c4365a607901c3661e35d3957e2060c6f2c801244cb108a74fa977e7ec1"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/.nia.cache",
+      "size": 6720,
+      "sha256": "29e22fb5a070a0007b1832b24c2b40d4054048a6bdc757492c3e7c05c920ab6e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Main.glob",
+      "size": 174360,
+      "sha256": "9ce49d77d81a9d974f732c2bbc037bb92773ec9c5f4e92768491154317d8f5d7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Main.v",
+      "size": 41578,
+      "sha256": "04255055cf767baffd6e64b52485f33a9b38c7da46261110842e298d908de728"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Main.vo",
+      "size": 307346,
+      "sha256": "67ce2677c98dc1f42401c87a0f839120e0958779131ca5bd953e5fc01470f413"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Main.vok",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Main.vos",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Scratch.glob",
+      "size": 178626,
+      "sha256": "0b06d69d595a0c6aa4c144c38d481fa291a646e5ca73fbd6e4f277a93bd385fa"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Scratch.v",
+      "size": 41454,
+      "sha256": "a3e5a426cd3478ffbc7a30afc4b6cf697b491aa40c28ddf926ab00f48a270dd7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Scratch.vo",
+      "size": 307478,
+      "sha256": "c6527506e4aee47bca61c079518e58d4c985cc229a4d713f1753762e76b0f483"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Scratch.vok",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/Scratch.vos",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/app/_CoqProject",
+      "size": 16,
+      "sha256": "e76ac036d4e920f3917b0a50c40842172e261d85c8b40d4dbbc73a9e3f89ed70"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/artifacts/manifest.json",
+      "size": 329,
+      "sha256": "df02d8764058d8ef2090c58a218a33f4fff8f236bf0f06c8a1df200fad1245fe"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/config.json",
+      "size": 1046,
+      "sha256": "5fcdb72ef1e073cead60b8cb1a4c3d8092f7b60d37eba2ed784636f04cd7a87f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/lock.json",
+      "size": 1552,
+      "sha256": "2ae0243479fbc5c14c424f9bfb36f759e7fc2e6d233985aba28de964e844b5d9"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/result.json",
+      "size": 4957,
+      "sha256": "021be02c10dc0035e521b290f68a7857acb648cf16afe84af4ea1154df901582"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/trial.log",
+      "size": 3182,
+      "sha256": "109d82de23eb04a3376c35479add1dbd2b34c53080a9168442b3e72519d24a72"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/verifier/ctrf.json",
+      "size": 1954,
+      "sha256": "650374f572e9e28c255acbe1e696031b5da392beb281eac2bc073458d5b5524e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/verifier/reward.txt",
+      "size": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/verifier/test-stdout.txt",
+      "size": 740,
+      "sha256": "edd94c8a22e4ba4706a344822711e4932c54b03ac4b5a379ca6fec1ce26188a8"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/agent/codex.txt",
+      "size": 140373,
+      "sha256": "2867f5db60ce4774be506c5a3255153f07140c991d5c00bee2cd0ed8cbcd7a29"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-36-01a12161-6f73-74e3-9215-afa623cd8034.jsonl",
+      "size": 993051,
+      "sha256": "af21eda883621fa4cf114c8624c4b1e9304076f4a4dd538b57c76cd2f20a7aa9"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/agent/trajectory.json",
+      "size": 176582,
+      "sha256": "e5ebba5ce5ab12e738bb8d9e9d508a8ba4b52c884dc266fb72bb59ff5bd49d8b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/artifacts/app/inputs/portfolio.csv",
+      "size": 1529,
+      "sha256": "16f7a43fef472f75bd7d1f7ac293bcfad6418783d7f1e068aefe7364d830343a"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/artifacts/app/output/sa_ccr_results.csv",
+      "size": 456,
+      "sha256": "78bccb65bf6d20cd7e6d19b5dd79cfa17b3ffc9457992246806da0ae63a39cf0"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/artifacts/app/output/sa_ccr_workings.xlsx",
+      "size": 19072,
+      "sha256": "9bd03664046df64358f12dac4c334762067eccab1370e654b992da73a686262d"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/artifacts/manifest.json",
+      "size": 766,
+      "sha256": "498e3cb45ffa9fae7b9f48af57a54db6c6c1d588abdfda68fa916054d59244d5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/config.json",
+      "size": 1042,
+      "sha256": "43d146e33d6a9a2e901c6d87f7efb020df74a1fc624aec07cbac5378eb03df18"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/lock.json",
+      "size": 1550,
+      "sha256": "130eaf742f3ceedf482d9416e67ca4ff66e808f346097ab7da7f2dad1318e392"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/result.json",
+      "size": 4941,
+      "sha256": "1a6cae5fc1886bcdc1dfbdbfd4878d0d0175199d9962d1cbbe6e95d6e8dcd582"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/trial.log",
+      "size": 5825,
+      "sha256": "207fa9e085b8900d9870be5b40464c55c9b1bb0d9237af58cbbb8845a82b6f9c"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/verifier/ctrf.json",
+      "size": 13600,
+      "sha256": "ed4b71c22886114a7a0c0239530ee3a6d7d604a386a03becc0ebd74c9c0180e1"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/verifier/reward.txt",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/verifier/test-stdout.txt",
+      "size": 6798,
+      "sha256": "6a6503e6f5151ce5f9cc84d1030c096ecf2c38e49f990a59c0da9a3c334a6c64"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/codex.txt",
+      "size": 29544,
+      "sha256": "f9beb81ed9c2186fef509c39653083bb251e198bf42990397011b2ec6e5786e3"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/images/codex_51b9da9c17a09b25.png",
+      "size": 1089613,
+      "sha256": "51b9da9c17a09b25fc00b7b38f290fb729cb6d67c8b0f643d0c02fe80debe360"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/images/codex_9d996ea05b5ca619.png",
+      "size": 599785,
+      "sha256": "9d996ea05b5ca6197111c5399be00403a8f4eaed870e2fd8443857c2fa2c032e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/images/codex_b30095961293ae50.png",
+      "size": 471596,
+      "sha256": "b30095961293ae50aea10138817bf29a7cdab7b5bc4650ca0878352db27b072f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/images/codex_e68bfe5966d648ce.png",
+      "size": 371707,
+      "sha256": "e68bfe5966d648cecd06a440a2d17866b6421c973568440a1bfd50457f5c0cd6"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/images/codex_f75045010dcc3f23.png",
+      "size": 334905,
+      "sha256": "f75045010dcc3f23e29f6e3f372d7105fb1d4357215f72cefa172e920d174aa5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/sessions/2026/10/09/rollout-2026-10-09T16-49-29-01a12191-da90-7110-b701-859bfb1fc6db.jsonl",
+      "size": 4386544,
+      "sha256": "b1220397bfe5b7cd7801dfc90c65918fec193ad753d45eefc7d158b40183b094"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/trajectory.json",
+      "size": 84513,
+      "sha256": "ae373cedd63a4aba8f8389e8b2f764b8f8dd05b3541a2a157db99702e089a58b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/artifacts/app/build_part.py",
+      "size": 10002,
+      "sha256": "f313b946cb36693e05f2028ca74312ea7f05f9728956d5d9f9a87d330cf41a8b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/artifacts/app/part.FCStd",
+      "size": 71937,
+      "sha256": "45ad8b039d42c178dfb3c6c57518e49a07bde08fee837a3947998d2e22cbb968"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/artifacts/manifest.json",
+      "size": 520,
+      "sha256": "f5dc936232edfb41ecab5ef008ef68c0a87018c5e3486397a1fe848b531e8a97"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/config.json",
+      "size": 1064,
+      "sha256": "1ba015b9d5c91ec417f73421c98651a0868ac7d1cb87dc3f20cdbcc2feedc8c4"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/lock.json",
+      "size": 1561,
+      "sha256": "8a36f8708988a13e815a4e0c834b7aafd1c148f5cba7f4de8e434e8db9631ed9"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/result.json",
+      "size": 5021,
+      "sha256": "ed2693f7662b29972297815855e6c07a17d4a4075efc2bc1b593c47f5f7baeb8"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/trial.log",
+      "size": 3034,
+      "sha256": "e342f3eb1cd728d785e60d10f3cfdde2e45829a544513ae95ffb41f1050396cc"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/verifier/part.png",
+      "size": 28482,
+      "sha256": "f2aedabc0666afe261e59adbf95265f52f8455010b00f0d50aa8e594a7a88ef3"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/verifier/reward.json",
+      "size": 20,
+      "sha256": "5c73d718100b1b99b632b6c9956dae409fe1fe6b58474aca8d2ea5823bf0c6e4"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/verifier/reward.txt",
+      "size": 4,
+      "sha256": "51ff0d2f0d3a5d61edec31785532ea0d570f8c348d58b15b94ff9c2ca6e926a4"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/verifier/reward_details.json",
+      "size": 585,
+      "sha256": "f6f6a02acc2143b85d4ac64b47aa09bf27340b61da0b92c6e04bfc814ca8ba38"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/verifier/test-stdout.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/job.log",
+      "size": 20301,
+      "sha256": "9230c4dd0699d96dbdd1de4d00c29a143c1013c53cf67ce7ffc405379a84a30b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/codex.txt",
+      "size": 578304,
+      "sha256": "385939597fb7de92ac4b31be7ab77c6b9b1d9d2856b4531fcc21ae51564c30e6"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_033f39cf71192e6f.png",
+      "size": 241571,
+      "sha256": "033f39cf71192e6f64e5eb888f1814b2afab02d70a723053d14ef130b85a3006"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_0637336258a3db9c.png",
+      "size": 246400,
+      "sha256": "0637336258a3db9c5a254ae752ca1f691a2add078a9aab1bc37611f86d656a29"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_076e1630a1742de0.png",
+      "size": 20689,
+      "sha256": "076e1630a1742de0669ff65d5d8ab60c15875ae3bfce4404d88f68cfa6f0ca85"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_08ebc7f88ae5f62e.png",
+      "size": 401581,
+      "sha256": "08ebc7f88ae5f62e685fef9d5277019bed01f047caa73c7ff107714423de6c44"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_0a233f82c2e16729.png",
+      "size": 283728,
+      "sha256": "0a233f82c2e1672949ab23984fbbbe5ca297fc705a163feaa233185208b632d9"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_0a41a6929fe79a7b.png",
+      "size": 201879,
+      "sha256": "0a41a6929fe79a7b21b713a18187e10febe6a5ee9033f8081b6dfaec0020a53e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_0c3c0c19f9b9e2c1.png",
+      "size": 132692,
+      "sha256": "0c3c0c19f9b9e2c194e99ecb85f726423b848fb22c24055e56c74043b87827c2"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_0ccf6293f97002cc.png",
+      "size": 210734,
+      "sha256": "0ccf6293f97002cc35d4b3f476cfe0f7dc01bba90a43f16eecf03a2982bc90e9"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_0ebe48a68f296be9.png",
+      "size": 268631,
+      "sha256": "0ebe48a68f296be9267b32996d2df67858fb518dc4a541410951ace7facdced7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_1350c483154816e1.png",
+      "size": 218173,
+      "sha256": "1350c483154816e17aa9ab5e782855bcc6d97db49570184b085f75f7ca09bbb7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_14e5c7d223d4ce81.png",
+      "size": 191506,
+      "sha256": "14e5c7d223d4ce8157c372152a33bf067ab70dc6ea1aa4492adde365dfd1e18f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_157bbae95aedcbdf.png",
+      "size": 190365,
+      "sha256": "157bbae95aedcbdfe8763bfb83c5d075dd42ca31768c1495984e593d2bdb81d1"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_162ed5dd3e9ddbf8.png",
+      "size": 96174,
+      "sha256": "162ed5dd3e9ddbf8da1c4fc812aed1365d9bd0e7c5f07c145eb609b6d9a541dd"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_18c900d7fbebd26c.png",
+      "size": 220086,
+      "sha256": "18c900d7fbebd26c75c2160ff6aa4e3012a14314c00ee60adbad6b028afe99d2"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_1a605a157ef01d88.webp",
+      "size": 1700,
+      "sha256": "1a605a157ef01d88df38cdd4c6573b05fe55fecb04c8fdfb30581e71e8b508b5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_1a852f2b554d5e4d.png",
+      "size": 4798,
+      "sha256": "1a852f2b554d5e4d6080c0000cda21d9288d2585ab6b8ca8ad4f6c589a8fe694"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_1bf65ef7110f1956.png",
+      "size": 182589,
+      "sha256": "1bf65ef7110f19568b072c41e5a5e5a6e255594afcb591bc68f1d6591d9caa74"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_1f6a8dcbfbb66606.webp",
+      "size": 4440,
+      "sha256": "1f6a8dcbfbb66606e238a1c619ff5513b919ae8587829c2c7c75c259375a5a4f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_1fd19e53b508eaeb.png",
+      "size": 171311,
+      "sha256": "1fd19e53b508eaebd14686e397323d51b9f6909635ae57da08ba320fc6b606dd"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_28eb339506fcda36.png",
+      "size": 112348,
+      "sha256": "28eb339506fcda36e2e2914c5bdb9d4164b043d56b1720547d25e87c8d7eabc4"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_28f4f5be6ec893f5.png",
+      "size": 279143,
+      "sha256": "28f4f5be6ec893f51694512ef264594fb4c19dc6e09725279d6883b1ce405d89"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_31ba4c8ea7101d03.png",
+      "size": 23146,
+      "sha256": "31ba4c8ea7101d0391acc922a6d384ee9b846633471204ae25b65208c2ddeb07"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_325ef6a603a6147b.png",
+      "size": 63035,
+      "sha256": "325ef6a603a6147bde3ae431729a510bc4a8946a614441926631cf138ddee8f4"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_35d58621e34f0acf.png",
+      "size": 38102,
+      "sha256": "35d58621e34f0acf8f0040f15f6482e025d8c304e2a10c0f2c71253bba76dbaa"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_3676a536b852a682.png",
+      "size": 10105,
+      "sha256": "3676a536b852a682a3fa2c03cc652d06da2aff1f4bf39260430307beafc46ba0"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_3692ac1c7e008bdf.png",
+      "size": 357557,
+      "sha256": "3692ac1c7e008bdfb6592cfd085c858dcc0eba8d0a1356b36d3b4e4412c47b9c"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_3cfa0da81ed64e23.png",
+      "size": 26338,
+      "sha256": "3cfa0da81ed64e23fc0ddf72feeaf8ae474dc43bd261448c97f878dffef0144b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_401715d2ba8da56a.png",
+      "size": 49110,
+      "sha256": "401715d2ba8da56a8f90e532ccec33bd4c3d2c11934a126fe9580cfc3da6c1e1"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_4402552973683a95.png",
+      "size": 398822,
+      "sha256": "4402552973683a95fb3c1709ad7a41e3058a099baaae1ab879b8d8a80203017e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_4a5f4cb8562dcdb2.png",
+      "size": 28092,
+      "sha256": "4a5f4cb8562dcdb200c71e31396dd7d81c6559e47a75bea15d35a126049903fb"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_4b6d59e66ca9809c.png",
+      "size": 361751,
+      "sha256": "4b6d59e66ca9809cf597428f36cdc013bb2a94d2cb57f090d7a65ce2e9dfb297"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_533d9aff63906914.png",
+      "size": 289091,
+      "sha256": "533d9aff6390691475546b7022c22019a12e937ac792fe11a1cf7c58ed5f4693"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_545358960788ed39.png",
+      "size": 401153,
+      "sha256": "545358960788ed3911f191d73fa3a98de56bae1755def1d29c9d6e9bc1c51c93"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_6028c4f89ffda805.png",
+      "size": 189713,
+      "sha256": "6028c4f89ffda805334cebe5a312ba7f586343b68ff6adb1f196a42f1af6da11"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_61329245a9245a48.png",
+      "size": 89361,
+      "sha256": "61329245a9245a48690ad7105140c57ee8449f4710e37b650d4b4113d08d063a"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_6b21404b38f19dd5.png",
+      "size": 2876,
+      "sha256": "6b21404b38f19dd56f7060dd9ba904a6ea76e12cb881180eb02fabb76bed12d3"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_7481422d4e14183c.png",
+      "size": 10191,
+      "sha256": "7481422d4e14183c37718c3313786b62d62c860b12ebe983dfb30db8a032fb08"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_750ef30ae57fed24.png",
+      "size": 85694,
+      "sha256": "750ef30ae57fed2456b703930953867efc0be82982306c906456f71669f3844c"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_75b042b28ebe2f6c.png",
+      "size": 384197,
+      "sha256": "75b042b28ebe2f6cc5d1cd001b7acb63982a197c4300a5b390d8a6bfb85e6def"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_75d455c65d41f479.png",
+      "size": 199877,
+      "sha256": "75d455c65d41f479f87a8def5e7a4a12f5f1b5e1ad6b296ecc69372383df825e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_7806a32f238fad2d.png",
+      "size": 196733,
+      "sha256": "7806a32f238fad2d42bfe1d14df0d35017a7b540b140c35f79f0e08d0756eec6"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_785cd193d0b877c3.png",
+      "size": 32746,
+      "sha256": "785cd193d0b877c3c820c537895f7c9ce30784d8e854eb0d6de96b24aa9d18dc"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_7b4d2be382a471d4.png",
+      "size": 613065,
+      "sha256": "7b4d2be382a471d44ca330744d051bed3e91e06bb88ecfbeb8c575255ec6f134"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_7b83ea1553a8daca.png",
+      "size": 94205,
+      "sha256": "7b83ea1553a8dacaa63a045415d8df74a3b438c15f3dceeb3bcfb42e82b1a1b4"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_7ce8ff4c1dbf1aeb.png",
+      "size": 56633,
+      "sha256": "7ce8ff4c1dbf1aeb4fe48b039b603c5b295d7713d9806fd2066e9fbd9d45074e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_7fdcfe67dee26f5e.png",
+      "size": 38343,
+      "sha256": "7fdcfe67dee26f5e3ae60d6d8917f9d69a8131bad427e40687d240bd114c2354"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_866d20daee689889.png",
+      "size": 768883,
+      "sha256": "866d20daee689889b54e7b72aac8a3cfb674f7a3bfa2075e4a47826083e7aa8e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_892eda14daaa8c8d.png",
+      "size": 15439,
+      "sha256": "892eda14daaa8c8d1ff66f8ca49efc7af2ff2fdb1642df660f86f37b8d1875cc"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_8ca615237aed1984.png",
+      "size": 69348,
+      "sha256": "8ca615237aed1984e33fa6da9c30454988d60f32c4a5b7cce8c3c3a2db769c31"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_8d6e0807b294f6d7.png",
+      "size": 36387,
+      "sha256": "8d6e0807b294f6d7c1d827dc5bd2d9b8709b6e25ae89a47c09051f4a78dbc938"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_8df82cbd40eaecf8.png",
+      "size": 220493,
+      "sha256": "8df82cbd40eaecf83d8d6ba6b4b6824c966023a4587ea6657abcd80b591b83ad"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_9031acd0f07362a0.png",
+      "size": 149288,
+      "sha256": "9031acd0f07362a0b54aa5980797ead3aa1b6c1d82ef95d56ca57a9c49a8cdae"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_90c2e46a1872e845.png",
+      "size": 57172,
+      "sha256": "90c2e46a1872e84527aab55a0bea83381f8eb5d470923cbd655fb6967a917b00"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_9a02594a3074eb45.png",
+      "size": 2847,
+      "sha256": "9a02594a3074eb45bd071425855371befa84467e0708726187133d35bd00c430"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_9c9bc07cc96b8584.png",
+      "size": 218774,
+      "sha256": "9c9bc07cc96b8584ee640215631dc21538b100c32cf433e1904500d1b8571feb"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_a281a4d5b7666ecc.png",
+      "size": 962692,
+      "sha256": "a281a4d5b7666ecc357c23d8891bd1caa5dbc1986445739096f0ba8baaf06357"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_a31e069171c5b55f.webp",
+      "size": 3962,
+      "sha256": "a31e069171c5b55fab982bd727c3aa2d4f699b6331e4b4a037b06047f7c35890"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_aecd0b27984ec791.png",
+      "size": 85195,
+      "sha256": "aecd0b27984ec7919188cbcb62535d6a0fd9be0fb819b6728b63dd40c627a6aa"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_b006196d0092bcd8.png",
+      "size": 178240,
+      "sha256": "b006196d0092bcd801a7f539acf8efe67576b7a25237906d93b98e790d4d5b7e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_b24c6d204bd16f8b.png",
+      "size": 37146,
+      "sha256": "b24c6d204bd16f8b3d55ac6e992b41e4be1dc550a96595b540ab1ffac3502b31"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_b3132483df165601.png",
+      "size": 276356,
+      "sha256": "b3132483df16560175d2c1c2c9f13c0bc56c3c694d1a60d93030b095be55c8f7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_bcaec2cf76b236bf.png",
+      "size": 93572,
+      "sha256": "bcaec2cf76b236bf81f553468b6c87afc6f5865ccfdefeac3d82505b61b01c1d"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_c19e4b80a0a9f428.png",
+      "size": 22980,
+      "sha256": "c19e4b80a0a9f42829ed6355b76572de42ffe5d2247d048ba2aeb9ce80d2c3ee"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_c2a9fb2940b0897e.png",
+      "size": 4102,
+      "sha256": "c2a9fb2940b0897ee626c72fd64f39402e03b92d577552e983979fdc51a7e179"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_c418838f40f6b525.png",
+      "size": 31745,
+      "sha256": "c418838f40f6b525f603c0dac8f4274f7a615154f8c729fe895433e1e4bbde2c"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_c5e48d716f50e83f.png",
+      "size": 23867,
+      "sha256": "c5e48d716f50e83fc5c3c904ba6075598cf4644dc8e77791288f238aa29baa1b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_c7831861edb922a8.png",
+      "size": 310692,
+      "sha256": "c7831861edb922a83abe74df2dfd28182b93e1eab43b8697ae2547416aae433d"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_ccbe7646d394d391.png",
+      "size": 5636,
+      "sha256": "ccbe7646d394d39166e9dc03e2d33b0ce9ee6afcb8948598e3d74d6f164b7fbb"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_cfbe35c4c771025b.png",
+      "size": 10875,
+      "sha256": "cfbe35c4c771025bf89f895c627791ff1a8b5ce970a73609c09ceca3d96a1be5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_d0ccd58e821f1d4f.png",
+      "size": 180096,
+      "sha256": "d0ccd58e821f1d4f4b30e80b9cbdca5f2714b7d661890af4883ed5200169551b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_dc84917a323b37d4.png",
+      "size": 34248,
+      "sha256": "dc84917a323b37d4a3f99f8b4daa09a8e670571c171abc80bc1fe5dc488afc1d"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_ed53cd4044baa362.png",
+      "size": 399251,
+      "sha256": "ed53cd4044baa3623efbfddb9919c0f77df3fae5ac510060e7507191ef66726c"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_edc6aa15a49e9f76.png",
+      "size": 34081,
+      "sha256": "edc6aa15a49e9f766e0664eb305fc81c1c250c7b0634f840139e5fe109118502"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_f1858d40e6aa2995.png",
+      "size": 538897,
+      "sha256": "f1858d40e6aa2995b42ca88b273dc9224c84753d9f1450742c959e1fd29d6dbc"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_f27e0203ed8120f4.png",
+      "size": 177781,
+      "sha256": "f27e0203ed8120f4b58add0a500a0bd43d0e25cfd0a7ce30a35193b15719ad39"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_f436a07e701c53dd.png",
+      "size": 37693,
+      "sha256": "f436a07e701c53dd0b57008c8c983dcf5db4b074f86ac9f2862d00b03b3eacc9"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_f7e2afd60bcaafa9.png",
+      "size": 25914,
+      "sha256": "f7e2afd60bcaafa93100866baea298f1f72d4077771ded288c98933843e84cb1"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_f9cbb5ed9940933e.png",
+      "size": 95281,
+      "sha256": "f9cbb5ed9940933eb892e7b63ddcdce8eedb28d33a2a6f980b6c3351ab1ee24f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_fa47cb7420fa4761.png",
+      "size": 3846,
+      "sha256": "fa47cb7420fa47619fd2452c5fa4d53c3342058e86dbedad8e6059fadb838074"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_fb572c508b7bf752.png",
+      "size": 48718,
+      "sha256": "fb572c508b7bf752810614a07dd78c451a6cad2cd04ff688c9a1647a04a40c9b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/images/codex_fed7116462e62959.png",
+      "size": 399274,
+      "sha256": "fed7116462e6295961055b7db3af60f708606d4c61efb054f94828151b5fb497"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-22-01a12161-39b1-7093-92f4-1c67c6cb100b.jsonl",
+      "size": 24320671,
+      "sha256": "84ed7b37a5ffd693171d97786534ff38d348dde2c13bd67f17839d1927ebc334"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/trajectory.json",
+      "size": 832242,
+      "sha256": "395301be0fb6ad2d0f828dc48d298e296f544254f89b3b684bd3e4b4ad795f71"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/artifacts/app/output/config.json",
+      "size": 5199,
+      "sha256": "b58ada676f46fee681a22d15f4a4e56e7f1a21f3ec7c4bd66181ed046b97cd44"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/artifacts/manifest.json",
+      "size": 362,
+      "sha256": "b38c01dd7a27175b91984bfc66c5ddb1a3fb832435e3ddf090bc764b0ff3fbf8"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/config.json",
+      "size": 1066,
+      "sha256": "62680e29b20e1548e03792bbd1c6932fbc4c09fb93c3b7acf998342243aa5fcf"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/lock.json",
+      "size": 1562,
+      "sha256": "9737661a383091735d883e1c73aa98b6aff2170785cbda96c2964a7dd99bb7b3"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/result.json",
+      "size": 5035,
+      "sha256": "b2626e41c8bd3c64a48a93b314dc838b8d0e8e45304f0d06f0b85062b1f4cd3d"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/trial.log",
+      "size": 4587,
+      "sha256": "c52e5cc007c355607786287caf085d4be11f3a629f11ae487ce5a8123de24530"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/verifier/ctrf.json",
+      "size": 3616,
+      "sha256": "e9fef2ba46abb08b158ba611ba192164b64315af9f4af93aae9f02e3ab4be300"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/verifier/reward.txt",
+      "size": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/verifier/test-stdout.txt",
+      "size": 1713,
+      "sha256": "bd2e7d3aa4875aca819ebefb78e3a51dba54ff6c28203e5d9ad63b6cb14b77a2"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/lock.json",
+      "size": 10599,
+      "sha256": "b00ac039b53c4bc1418ad4980ee6e0c2698c0a29f2b3a95ac593f32503f1c4a1"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/agent/codex.txt",
+      "size": 671581,
+      "sha256": "0963d1428f7983a51f565d17721bc2ec7e860f7b23cf2facf970f29e688f4346"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-04-01a12160-f23d-7ce3-a417-07456c4304c3.jsonl",
+      "size": 4671565,
+      "sha256": "c6f6b4b70c7ebc1b859e6ad1c26362521d8f2fb2c97f6180fa3cc2d84d60bf1b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/agent/trajectory.json",
+      "size": 865041,
+      "sha256": "bd68e7c1abe32d2348d1f7fa0c7e515e96800c8b63dc0c71058959dc6d99b619"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/artifacts/app/output/model.safetensors",
+      "size": 186721248,
+      "sha256": "a7e85d3e5b374854a0bbc1bd1dddb26511d467b9059d68ddd8acc5b65bee8ff7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/artifacts/manifest.json",
+      "size": 374,
+      "sha256": "6689b11cea5b1a2998de7debc6d46fa317c7115f3271f455e4dc41cb6d4cef5e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/config.json",
+      "size": 1070,
+      "sha256": "e2d1b23e7f2cf692a89b16bc7f704d0e9309cb06076c7c6bd12057558aadf6ea"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/lock.json",
+      "size": 1564,
+      "sha256": "befef2ca32b63715c39f4d4c0372c06c9fa1adb9f6829cf51cbf782f92377c97"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/result.json",
+      "size": 5045,
+      "sha256": "8343ffe78d5acd5d6a2dd54b22477f8b199a121eeaffabefe69ab44d83b9d0f5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/trial.log",
+      "size": 3673,
+      "sha256": "b09102b6f7809560ab1c1b8beee9f1159c4166321cff940ca7f7209e256c7ace"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/verifier/ctrf.json",
+      "size": 2108,
+      "sha256": "5992504a0cc8cb2f653e497b25232e3a011ee28d6c47d4850eb87d0f3f9b0f4f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/verifier/reward.txt",
+      "size": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/verifier/test-stdout.txt",
+      "size": 1214,
+      "sha256": "55d42ca5afa249d871940de965555987321d440697da44c22e51b361307c21e7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/result.json",
+      "size": 1471,
+      "sha256": "ff99c0fc99681e0e87aa7e8beaa86f19bd6ec5caeca95e7bd6996b6c4ec3f213"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/config.json",
+      "size": 1318,
+      "sha256": "3d2c5a39d634b1610f262cb52ca2efde0702f41485d8cd0a91d2b980a249e30e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/job.log",
+      "size": 21668,
+      "sha256": "bab33fbaa074fd7d3944ca356a43de0c98012bf8b8d6584ced467fef2c9105ca"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/lock.json",
+      "size": 30290,
+      "sha256": "5d8e991c8a75492ba624856654a500c0bc64d518ff8f2c0b1cacf1d2010e1834"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/agent/codex.txt",
+      "size": 163225,
+      "sha256": "8f2da64c664c48200530c1421ed489656af521a6804e05ac47e2f278bedaef04"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/agent/sessions/2026/10/09/rollout-2026-10-09T18-24-06-01a121e8-79e1-7bf1-8c84-85818fa53a57.jsonl",
+      "size": 1667125,
+      "sha256": "00ae3b0631dbe62002fefbfeba60d6e50227841b3f8e13615f1abb72ed989bb2"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/agent/trajectory.json",
+      "size": 342489,
+      "sha256": "5c562c05868019001293bb1a0deb59b172108d6c14116782232eab34c319a311"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/index.html",
+      "size": 368,
+      "sha256": "829542e81e6d36fd980d73973b7d4a173706f557e0ab00ee36dac9c65e173ffc"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/package-lock.json",
+      "size": 133576,
+      "sha256": "66340f1e802211c9152061e2206320a8bbe5a92edb96a66f405a5de520caa930"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/package.json",
+      "size": 663,
+      "sha256": "57432cb0e2b3940a313c0226fdfd36d0351279e454d4ab980da98f13815efd15"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/App.tsx",
+      "size": 168,
+      "sha256": "f377425996a178336b5fa542fb39f8fb2a137fba8422eb1e6b75affe7bdba657"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/components/LeadForm.tsx",
+      "size": 3495,
+      "sha256": "bac8edf4b2e0e87e5cd64a182c09db68db3136be1e513629461645680cf6a71f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/data/lead_input.json",
+      "size": 408,
+      "sha256": "9c00c3a6238836ae761d9939b6de038800f362bd084cd02e357b8d8014296616"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/lib/payload.ts",
+      "size": 981,
+      "sha256": "5727921ecb03a462ed95bf54ad11e6560a6c6f128b3895e1d0d8dd6acc8dfc6f"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/lib/submitLead.ts",
+      "size": 34077,
+      "sha256": "59a628571dba17ef7906b7c04d03bc0e904cc6bf23f9daaed6ceb7b303dcaa12"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/lib/tracking.ts",
+      "size": 332,
+      "sha256": "c64e4998b87691d4beb678460b7dda08863cb00756bc4b77c78299c3b0c18ea0"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/lib/validation.ts",
+      "size": 2349,
+      "sha256": "82fc333203c1b94e6cc6771e509dbb35aae6dd199e251ff5979ec5ed1e57ef5a"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/main.tsx",
+      "size": 214,
+      "sha256": "f96692b15fd17b25a79a925b563c5c360c02a3bda2d3ceb55792f7876c60c690"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/scripts/submit.ts",
+      "size": 1538,
+      "sha256": "9c6e5d140a19006fe58a01b25b7c2eb5377772a87251cc50e8bb49656c0d928e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/spec/business_calendar.json",
+      "size": 302,
+      "sha256": "8e85f0606d70bcaeac9b79122c1a5794ab5761085f785d5c928485c51ef19bc5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/spec/lead_policy.json",
+      "size": 800,
+      "sha256": "1328fc8690c637bfd244c8d6e908a70efcee4e23fa35fc215154e809683eaeb5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/src/spec/lead_schema.json",
+      "size": 8423,
+      "sha256": "d0a9aaf654f3d1c038cbb4cba61dc74669d738216e37a95917dca04042918049"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/tsconfig.json",
+      "size": 369,
+      "sha256": "377440b41b5b60dde9ca0775353e969348d804dab05a4a1a42a5ab5f16a56932"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/app/vite.config.ts",
+      "size": 275,
+      "sha256": "860d3c7d55c012e0284ceef6b23c94ca0721762230b80ede730d9b3c1c3663f1"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/artifacts/manifest.json",
+      "size": 1209,
+      "sha256": "9e3af49d69bb9a608c7e2632607214574cb16347f28024471f877fe128e021d5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/config.json",
+      "size": 1049,
+      "sha256": "c5c5e1ccaa244ea77f0a55a10f6d0df83bb7950a36b7a93cd3091bd3b86e7899"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/lock.json",
+      "size": 1552,
+      "sha256": "f181c874a2288c9c3ccb995c424ff29ba716496df28f4b26c455926a8012ee83"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/result.json",
+      "size": 4977,
+      "sha256": "7631bf9a63805da531c1d1a0f659cad4cab8464835c496e20f6eccd482f850cc"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/trial.log",
+      "size": 5315,
+      "sha256": "fac989172cb65dde4bbe2579bd20221c0b1375325795268a290affdb1b87a94e"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/verifier/reward.txt",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/verifier/test-stdout.txt",
+      "size": 3386,
+      "sha256": "d255e2ad29d850064d8a3c615f43a5dafb6168b1e1080d05743d6f207e805def"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/agent/codex.txt",
+      "size": 78445,
+      "sha256": "56090854971345f8c4bd12f35190f2f77ed6e9d666b2fa80b256f20fcae627af"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/agent/sessions/2026/10/09/rollout-2026-10-09T18-41-52-01a121f8-c094-7711-a431-66d20010bd94.jsonl",
+      "size": 1377436,
+      "sha256": "8e4fbafc055b3666f80154b9b19782a290821c8e2131523e9c1531f94f0cd2b3"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/agent/trajectory.json",
+      "size": 292959,
+      "sha256": "9c8b27ca5327b05041eff9c5a2eaf3ff8338d7e599bff45c3d89535a81871f84"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/index.html",
+      "size": 368,
+      "sha256": "829542e81e6d36fd980d73973b7d4a173706f557e0ab00ee36dac9c65e173ffc"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/package-lock.json",
+      "size": 133576,
+      "sha256": "66340f1e802211c9152061e2206320a8bbe5a92edb96a66f405a5de520caa930"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/package.json",
+      "size": 663,
+      "sha256": "57432cb0e2b3940a313c0226fdfd36d0351279e454d4ab980da98f13815efd15"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/App.tsx",
+      "size": 168,
+      "sha256": "f377425996a178336b5fa542fb39f8fb2a137fba8422eb1e6b75affe7bdba657"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/components/LeadForm.tsx",
+      "size": 2923,
+      "sha256": "c7fe5ffdde25b8ffae7d67294c72f22ec910f3fe380f7cf692b15353776324f5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/data/lead_input.json",
+      "size": 408,
+      "sha256": "9c00c3a6238836ae761d9939b6de038800f362bd084cd02e357b8d8014296616"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/lib/payload.ts",
+      "size": 962,
+      "sha256": "295faea1b9f0fbb68be74594f32a2ec6f5b5a4037e7a7a6f0b9c0663999db2d5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/lib/submitLead.ts",
+      "size": 28913,
+      "sha256": "1dc016207bd156a1a07255ebaa5b4bbae3be3c1d51f936c35d804b0f6ed6a007"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/lib/tracking.ts",
+      "size": 613,
+      "sha256": "ffa0cd8efee00fd54eaa569dbbfc9dd26bf84aed9c2d58855531b9b35567dd82"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/lib/validation.ts",
+      "size": 1927,
+      "sha256": "96bea0cef987f35be962c036ea69eba0446d063a17f9d0c8c0a97f4a916c0d3b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/main.tsx",
+      "size": 214,
+      "sha256": "f96692b15fd17b25a79a925b563c5c360c02a3bda2d3ceb55792f7876c60c690"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/scripts/submit.ts",
+      "size": 788,
+      "sha256": "73d60f4741423db8e727c9f16fd44ebe10c681f75e8e0a769c780e35b26031d0"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/spec/business_calendar.json",
+      "size": 302,
+      "sha256": "8e85f0606d70bcaeac9b79122c1a5794ab5761085f785d5c928485c51ef19bc5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/spec/lead_policy.json",
+      "size": 800,
+      "sha256": "1328fc8690c637bfd244c8d6e908a70efcee4e23fa35fc215154e809683eaeb5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/src/spec/lead_schema.json",
+      "size": 8423,
+      "sha256": "d0a9aaf654f3d1c038cbb4cba61dc74669d738216e37a95917dca04042918049"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/tsconfig.json",
+      "size": 369,
+      "sha256": "9fe9c2dc77592c59b218c16941197df264246bb3785bb45a95697ea82c1aafe7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/app/vite.config.ts",
+      "size": 284,
+      "sha256": "ba870947cf931d88d7af5d212d69225a5885978dc2aa71ed44c53200fbb1f57a"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/artifacts/manifest.json",
+      "size": 1209,
+      "sha256": "9e3af49d69bb9a608c7e2632607214574cb16347f28024471f877fe128e021d5"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/config.json",
+      "size": 1049,
+      "sha256": "b125d99943a229e246163312ff9eb298dd5bbade588e25ac8e2cdfcb1cf1cf78"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/lock.json",
+      "size": 1552,
+      "sha256": "f181c874a2288c9c3ccb995c424ff29ba716496df28f4b26c455926a8012ee83"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/result.json",
+      "size": 4975,
+      "sha256": "a570c41987e5406fb977e65fe402556202876090b56db9d7337aadd990392134"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/trial.log",
+      "size": 5315,
+      "sha256": "327fed80f661bde6035a5d0dd4537313ae4ad061ff9f7d22c5698c0db471db1c"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/verifier/reward.txt",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/verifier/test-stdout.txt",
+      "size": 1614,
+      "sha256": "44e716e706be24c30892a7956187752edf28cdf0c3c9d0b3bfa3a70503d4fdf6"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/result.json",
+      "size": 1191,
+      "sha256": "d13c2a888adbe2e88f49397563f76bb5732680565316b887bdf1f5d3f9280e87"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__MbGDdUY/agent/codex.txt",
+      "size": 94358,
+      "sha256": "b031a6de70413570d38e43772cb035ae842914d995dc403cbdf49610f0f1c943"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__MbGDdUY/config.json",
+      "size": 1055,
+      "sha256": "560620b1ec44c2d9843669433f37391307236632f70c352f2817d1e32be93ab7"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__MbGDdUY/lock.json",
+      "size": 1555,
+      "sha256": "738c033dcc280fff776f18d9b662fcc7f2ec9ed6e993e652394b516ee854f643"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__MbGDdUY/trial.log",
+      "size": 3667,
+      "sha256": "c274a268ea692c13c443002140139eb99f9d2d0d220297b52e6ea55d827f8e70"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__gpUDfjt/agent/codex.txt",
+      "size": 1085760,
+      "sha256": "fa922ddeb4aec56103e0c9444af720d07af72d41e1b1d1abd39f8ff75e06ef41"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__gpUDfjt/config.json",
+      "size": 1055,
+      "sha256": "a30375c42918b94403807295cab79546271380b715bc7f8cc05e291aaa0d294d"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__gpUDfjt/lock.json",
+      "size": 1555,
+      "sha256": "738c033dcc280fff776f18d9b662fcc7f2ec9ed6e993e652394b516ee854f643"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__gpUDfjt/trial.log",
+      "size": 3667,
+      "sha256": "c274a268ea692c13c443002140139eb99f9d2d0d220297b52e6ea55d827f8e70"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/rs-archive-clone__E4pioxz/agent/codex.txt",
+      "size": 433094,
+      "sha256": "438cf43d539f271326373161f3aaec0843a64b9d065a57b612ff5e555aab5e1b"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/rs-archive-clone__E4pioxz/config.json",
+      "size": 1051,
+      "sha256": "64f2518035bc2c6db68ed63f29ddf0b2f3b8f17e8d675429dd9247c161230773"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/rs-archive-clone__E4pioxz/lock.json",
+      "size": 1553,
+      "sha256": "de96b2b25176aeb618d18631320710729a0d6509a2dce2e2f186ef6612fa9e49"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/rs-archive-clone__E4pioxz/trial.log",
+      "size": 3704,
+      "sha256": "262e1b67a135cbd922312a48fd369ab4032b1eda9bf88c5790a42a23ea16e779"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/monitor.json",
+      "size": 362,
+      "sha256": "7bc3ff65f8bf6af922e48304d7ad03559a6f6900d49960b18416925976d918f2"
+    },
+    {
+      "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/runner.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "copy_observation_window_utc": [
+    "2026-10-09T19:06:35Z",
+    "2026-10-09T19:08:44Z"
+  ]
+}

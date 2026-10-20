@@ -1,0 +1,19 @@
+{
+  "date_local": "2026-10-11",
+  "date_utc": "2026-10-12",
+  "evaluation": "Exact sums over every possible joint count or SRS count under each fixed target bank; integer-combination PMFs converted to float",
+  "target_totals": "Used only to evaluate prespecified procedures; never for strata, sampling, intervaltable, or method tuning",
+  "randomization": "None: this supplement analytically evaluates the prior paired Monte Carlo designs",
+  "expected_cost": "Both SRS100of500 and50of250perstratum include each task with probability0.2; equal expected saved label and historical dollar costs, not equal realized costs",
+  "guarantee": "Same per-design fixed-budget finite binary bank guarantee as completed table; no optional stopping or simultaneous model comparison",
+  "sources": {
+    "experiments/historical-replay/joint_exact_expectations.py": "e8457ffe1a966bcfa3b7f2a3dbafa36f946469357e06a7689fe5f381ec748914",
+    "experiments/historical-replay/joint_exact_replay.py": "6564688cbb5511d3036c11077205f9c77e4c276405635d4c63cd7e24e9658ce9",
+    "experiments/historical-replay/exact_partition_replay.py": "e6083eabfd4f5dbc1aaf11fc78d63aab38cecc85da23681fa059ace657d89004",
+    "experiments/historical-replay/replay.py": "a3b603e637d46624456ddf94fcb42a58ad803c18e826938bf76884a934f9eea2",
+    "experiments/historical-replay/results/2026-10-11-joint-exact/interval_table.csv": "c9dad9ff75ddc33acccecc3d214a879dff209b8bbe32be62176ea602902dd9d3",
+    "experiments/historical-replay/results/2026-10-11-joint-exact/validation.json": "3112d210761f10167b3e705955e2952f0c262c671a122515a50bc6dbf7b644d3",
+    "experiments/historical-replay/results/swe_v2_outcomes.csv": "b6c7a26df9b681811f1de6a360a07292a5b11c99920f3cb2794e5fd25f72b947",
+    "experiments/statistical-audits/exact_binary_audit.py": "318f6a8f4f7f7bd49690e0bc0483002e2b74164e80ccc6078bf7f84c8a8c79a2"
+  }
+}

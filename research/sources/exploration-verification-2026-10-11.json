@@ -1,0 +1,96 @@
+{
+  "recorded_at_utc": "2026-10-12T01:37:14.194707+00:00",
+  "date_local": "2026-10-11",
+  "scope": "Independent end-of-exploration verification; previously saved development snapshots remain immutable.",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "unittest": [
+    {
+      "directory": "experiments/statistical-audits",
+      "passed": 5,
+      "command": "python3 -m unittest discover -s experiments/statistical-audits -p 'test_*.py'"
+    },
+    {
+      "directory": "experiments/small-bank-planning",
+      "passed": 5,
+      "command": "python3 -m unittest discover -s experiments/small-bank-planning -p 'test_*.py'"
+    },
+    {
+      "directory": "experiments/batched-faq-replay",
+      "passed": 7,
+      "command": "python3 -m unittest discover -s experiments/batched-faq-replay -p 'test_*.py'"
+    },
+    {
+      "directory": "experiments/harbor-selection-prototype",
+      "passed": 22,
+      "command": "python3 -m unittest discover -s experiments/harbor-selection-prototype -p 'test_*.py'"
+    },
+    {
+      "directory": "experiments/repeated-outcome-replay",
+      "passed": 3,
+      "command": "python3 -m unittest discover -s experiments/repeated-outcome-replay -p 'test_*.py'"
+    },
+    {
+      "directory": "experiments/historical-replay",
+      "passed": 12,
+      "command": "python3 -m unittest discover -s experiments/historical-replay -p 'test_*.py'"
+    }
+  ],
+  "total_unit_tests_passed": 54,
+  "additional_verification": {
+    "faq_exact_checks": "All result fields identical to saved v2; timestamp and Python version excluded.",
+    "two_stage_replay": "154-row metrics.csv and exact-tiny-bank.json byte-identical to saved v2.",
+    "joint_interval_full_grid": "Saved independent integer-combination audit covers all 63,001 null pairs; projected minimum coverage 0.9502167030351307.",
+    "runtime_schema_planner": "Actual pinned-source schemas and JobPlan construction checked by validate_runtime.py. Native export correctly rejected missing source commit; executor not run.",
+    "python_compileall": "Passed on all six new experiment directories.",
+    "git_diff_check": "Passed.",
+    "local_markdown_links": "21 relevant Markdown documents, zero missing local targets.",
+    "visualization": "Chrome desktop and 360px dark-mode screenshots inspected; controls and census endpoint verified."
+  },
+  "verified_current_input_manifests": [
+    "experiments/batched-faq-replay/results/2026-10-11-rank2-paired-schedule/manifest.json",
+    "experiments/batched-faq-replay/results/2026-10-11-rank4-paired-schedule/manifest.json"
+  ],
+  "current_python_source_sha256": {
+    "experiments/small-bank-planning/planning.py": "4442b148a3dc6101e3a82c7d5562ed6f68647d86d830e6a1857fc5df67292c71",
+    "experiments/small-bank-planning/test_planning.py": "a6cf326e5c33eebd2c71051e487c42f4c9bccfebeaa838391acb486f2f71095a",
+    "experiments/batched-faq-replay/batched_faq.py": "f1bb8935bd7631190042c9b34e2e91def5212fbda069c2f4d31679cf36a27206",
+    "experiments/batched-faq-replay/test_batched_faq.py": "11421eba02ff42c862139da0c6d93223fcd91ffbd518918c9e5c309e1e3c9bdc",
+    "experiments/harbor-selection-prototype/demo.py": "4e9dbac278617faaa35ba94bd0c240fbea225cc138436a4771f7d35c133ca0f2",
+    "experiments/harbor-selection-prototype/harbor_adapter.py": "d132a8c1d9056dca04a8c00b3b1e4f389836602ca59bb7ca82bf80a9fa98b67d",
+    "experiments/harbor-selection-prototype/selection.py": "33057b999557ccaeb0cadc3ae05cc0f7ec695e20a466d0490281bb10dd1db62b",
+    "experiments/harbor-selection-prototype/test_harbor_adapter.py": "d17a804ab818d544c995c474d787528713bca4df16b16c912c16973a133a5787",
+    "experiments/harbor-selection-prototype/test_selection.py": "8a1c839cb9d52402667065809d5f50223a90ff886891029f4b24054d5859d8c7",
+    "experiments/harbor-selection-prototype/validate_runtime.py": "e760381fe89c8f806a87f7755f4f3cb68f6c854ae3168c74bc49d7cb9fe16ece",
+    "experiments/repeated-outcome-replay/analyze.py": "b48050001fbb53862041228dcd8b353b71bd16a6201c9e0838e0c4c0252d213f",
+    "experiments/repeated-outcome-replay/test_two_stage_variance.py": "9cc46cd204d3ca0aa7cb22fd350571ba3298166b0625ad7320fd7fd683b2e539",
+    "experiments/historical-replay/audit_cached_candidates.py": "4cccc32e4770e021e9c16b0c015971c4170f87eb3c9389d09d623bdd0867f866",
+    "experiments/historical-replay/download_swe.py": "77c73e34980a4067e28b4a2c3dad89bb9e80c66dbbd5e76c842cfdf6ea0d6a03",
+    "experiments/historical-replay/exact_interval_replay.py": "f369d1fc03238dc48507b26990bd7cd2b1703d2321b7257b884a7bd41b790b6f",
+    "experiments/historical-replay/exact_partition_replay.py": "e6083eabfd4f5dbc1aaf11fc78d63aab38cecc85da23681fa059ace657d89004",
+    "experiments/historical-replay/joint_exact_expectations.py": "e8457ffe1a966bcfa3b7f2a3dbafa36f946469357e06a7689fe5f381ec748914",
+    "experiments/historical-replay/joint_exact_replay.py": "6564688cbb5511d3036c11077205f9c77e4c276405635d4c63cd7e24e9658ce9",
+    "experiments/historical-replay/pilot_power_replay.py": "8bcdb69d7915576f02db11a4f14006362e9e693f2c5e64dea25e389bb7f5869c",
+    "experiments/historical-replay/replay.py": "a3b603e637d46624456ddf94fcb42a58ad803c18e826938bf76884a934f9eea2",
+    "experiments/historical-replay/summarize.py": "c51cc064ba68204d66020c61aa89d3c974a073f5a0896932ba6187a381758d1c",
+    "experiments/historical-replay/test_exact_partitions.py": "e036839d4c63f66be76d37e14001295d8c2462410b2c1ba3799384434308ae49",
+    "experiments/historical-replay/test_joint_exact.py": "309d914d3577d8307dd880eb3aca2dbf7e77357d700d404eb713b95aeaed9755",
+    "experiments/historical-replay/test_pilot_power.py": "408f22af0d38352ead1eddb5efffaa4d65ecbe9875ef2bc1c0c180e945d72488",
+    "experiments/historical-replay/test_replay.py": "84f1858fb2dd04c3327623104c1028a75ced04acd713f8a4da5346e47a51a6c2",
+    "experiments/faq-math-audit/exact_checks.py": "feb0615024ea016153dd3bed7b7a1b9760387f8d4d2bfcf1f186747e98174ea3",
+    "experiments/faq-math-audit/two_stage_replay.py": "f11d65344d649f70a23ada33b5ed5830b881e44a8bd4d7297fb5970ac2fe8842"
+  },
+  "activity": {
+    "paid_evaluation_model_calls": 0,
+    "cloud_jobs_launched": 0,
+    "public_PRs_opened": 0,
+    "collaborator_messages_sent": 0
+  },
+  "limitations": [
+    "Conditional public-label replays are not live measured savings.",
+    "Runtime packaging identity remains unresolved for the native Harbor export.",
+    "Exact intervals assume frozen designs and fixed recorded binary banks; no optional-stopping guarantee."
+  ]
+}

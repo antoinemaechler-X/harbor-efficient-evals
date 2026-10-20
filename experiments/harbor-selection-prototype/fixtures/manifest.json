@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "target": "fixed_task_attempt_bank_mean",
+  "protocol": {
+    "fixture": true,
+    "benchmark": "synthetic-six-task-bank",
+    "harness": "none/offline-only",
+    "agent": "none/offline-only",
+    "target_model": "none/offline-only",
+    "task_revision": "synthetic-v1",
+    "verifier": "fixed-binary-fixture-v1",
+    "timeout_policy": "missing_target_outcome",
+    "attempt_semantics": "one preassigned frozen outcome per task; duplicates cache that outcome",
+    "cost_scope": "synthetic all-in units; not USD or wall time"
+  },
+  "history": {
+    "artifact_sha256": "1d8ea92d6dbe1262f3650653aab5edb8cde80df737c51031e96cacb1578c0799",
+    "predictor": "synthetic-handwritten-fixture-v1",
+    "target_labels_excluded": true
+  },
+  "cost_unit": "synthetic_units",
+  "units": [
+    {
+      "unit_id": "task-0",
+      "task_digest": "dac778b11a3f33f8f665c95825a35af76ac99e0a48c165bacb0b090409a8dcde",
+      "attempt_id": "fixture-fixed-attempt-1",
+      "prediction": 0.1,
+      "prior_cost": 1,
+      "harbor_task": {
+        "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-0"
+      }
+    },
+    {
+      "unit_id": "task-1",
+      "task_digest": "704301c67132dc8af03138c69c9545841978c4dbb382d39886495ae052bb3051",
+      "attempt_id": "fixture-fixed-attempt-1",
+      "prediction": 0.85,
+      "prior_cost": 4,
+      "harbor_task": {
+        "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-1"
+      }
+    },
+    {
+      "unit_id": "task-2",
+      "task_digest": "2bf9a66b4b9b334a20f3a27072bc39d37e4f7d501062d0d0191f68e904e9dbf9",
+      "attempt_id": "fixture-fixed-attempt-1",
+      "prediction": 0.4,
+      "prior_cost": 2,
+      "harbor_task": {
+        "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-2"
+      }
+    },
+    {
+      "unit_id": "task-3",
+      "task_digest": "dd8596849f928dce560d075bd6af83353dae15a026ce49ba5039c2f0764c2b50",
+      "attempt_id": "fixture-fixed-attempt-1",
+      "prediction": 0.2,
+      "prior_cost": 8,
+      "harbor_task": {
+        "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-3"
+      }
+    },
+    {
+      "unit_id": "task-4",
+      "task_digest": "a55edbdbf6c95ffa11420cc6d85e9e03620d9c801e972ab0dc09b4013be63539",
+      "attempt_id": "fixture-fixed-attempt-1",
+      "prediction": 0.65,
+      "prior_cost": 3,
+      "harbor_task": {
+        "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-4"
+      }
+    },
+    {
+      "unit_id": "task-5",
+      "task_digest": "ed3afd070f519aaccaef00675f1d106ea08eae14805b883a7951ba09e7636fbd",
+      "attempt_id": "fixture-fixed-attempt-1",
+      "prediction": 0.95,
+      "prior_cost": 6,
+      "harbor_task": {
+        "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-5"
+      }
+    }
+  ]
+}

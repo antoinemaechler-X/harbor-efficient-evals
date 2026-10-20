@@ -1,0 +1,48 @@
+{
+  "created_at_utc": "2026-10-12T02:35:56.490333+00:00",
+  "date_local": "2026-10-11",
+  "status": "completed_offline",
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "bank": {
+    "tasks": 2294,
+    "accepted_agent_conditions": 17,
+    "primary_declared_single_attempt": 15,
+    "training_checkpoints_verified": false,
+    "source_bytes": 14006642
+  },
+  "experiment": "experiments/swe-full-replay/README.md",
+  "results": "research/notes/experiments-and-data.md#full-swe-bench-agentic-replay-11-october",
+  "verification": {
+    "tests": {
+      "swe_full_source_and_design": 8,
+      "shared_batched_faq": 7,
+      "statistical_audits": 5
+    },
+    "total_relevant_tests_passed": 20,
+    "independently_recomputed_exact_variance_rows": 9288,
+    "maximum_exact_discrepancy": 0,
+    "faq_rows": 120,
+    "faq_macro_summaries_verified": 24,
+    "all_saved_input_output_hashes_verified": true,
+    "manifest_relative_path_smoke": "passed",
+    "initial_test_environment": "System Python3.14 lacked NumPy; reran successfully with bundled Python3.12.14/NumPy2.3.5",
+    "metadata_export": "Both computations completed but initially failed final source-path hashing. Missing manifests recovered without overwriting tables; exact executed runner hash reconstructable from sole writer fix."
+  },
+  "source_hashes": {
+    "experiments/swe-full-replay/results/source_manifest.json": "5489a1c7c98eb56893c3ad93e34ece3cc86741acab1fb4d0b5743c68088c1c74",
+    "experiments/swe-full-replay/results/canonical_provenance.json": "d463802e6ed0fea62231f837c38d7310ef56f5f49427155091279d5ead10fcc6",
+    "experiments/swe-full-replay/results/2026-10-11-submission-score/manifest.json": "8a0fef680f211f814682e76a1b037abf4bc918a0263d03a5efd0f9955506483f",
+    "experiments/swe-full-replay/results/2026-10-11-observed-intersection/manifest.json": "03338130d0ca04ac00e3fbc401dbb8b7531ef84358df68de4c0f4182bec0849f",
+    "experiments/swe-full-replay/run_replay.py": "23f3e87a540a509a4671430c58a15885751878c274a8bb169af9f75685509976",
+    "experiments/swe-full-replay/summarize.py": "1c9113d4bb533c844c9feb3bd63622635c5b4b50f515b7d2b288b40a259ffbbe",
+    "experiments/swe-full-replay/test_run_replay.py": "c99271a6ab7af5dda504e39e1c8dff29388d4831078bbaee13b921f627e5491b",
+    "experiments/swe-full-replay/test_download_audit.py": "8a9f68e16ab570b9b02af57c74f38f161ffda587845ff1c3e300656c742a475c"
+  },
+  "conclusions": [
+    "Frozen historical correction improves exact precision on 15 agent submissions.",
+    "At 400 draws sequential FAQ improves over frozen factor prediction on all five selected targets; batch20 is comparable in observed metrics.",
+    "Matched500 and2294 task runs do not support bank size alone as the earlier bottleneck.",
+    "Normal intervals remain approximate and actual repeated agent outcomes/cost savings remain untested."
+  ]
+}

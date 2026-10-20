@@ -1,0 +1,55 @@
+{
+  "note": "Snapshot only; live job incomplete and not all scheduled attempts have trial directories yet. Results presence does not prove completion without finished_at.",
+  "observed": [
+    {
+      "trial_name": "rs-archive-clone__E4pioxz",
+      "task": {
+        "name": "terminal-bench/rs-archive-clone",
+        "ref": "sha256:a6e74dbc5290e535872d70d5a9f52b97ca040d520a7b5f11a6f5b14013c4da85",
+        "source": "terminal-bench/terminal-bench"
+      },
+      "config_path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/rs-archive-clone__E4pioxz/config.json",
+      "result_exists": false
+    },
+    {
+      "trial_name": "react-lead-form__pjGVMe6",
+      "task": {
+        "name": "terminal-bench/react-lead-form",
+        "ref": "sha256:790af6a6308be694896fa5258c3f3c1b536dfa75acdb9936799a4344a3e4573b",
+        "source": "terminal-bench/terminal-bench"
+      },
+      "config_path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/config.json",
+      "result_exists": true
+    },
+    {
+      "trial_name": "risk-scorer-replay__MbGDdUY",
+      "task": {
+        "name": "terminal-bench/risk-scorer-replay",
+        "ref": "sha256:3645f552b5485633a67027130c9d471eb1a364f1451b6ada140bacd148f9cd87",
+        "source": "terminal-bench/terminal-bench"
+      },
+      "config_path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__MbGDdUY/config.json",
+      "result_exists": false
+    },
+    {
+      "trial_name": "react-lead-form__JzjyFtN",
+      "task": {
+        "name": "terminal-bench/react-lead-form",
+        "ref": "sha256:790af6a6308be694896fa5258c3f3c1b536dfa75acdb9936799a4344a3e4573b",
+        "source": "terminal-bench/terminal-bench"
+      },
+      "config_path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/config.json",
+      "result_exists": true
+    },
+    {
+      "trial_name": "risk-scorer-replay__gpUDfjt",
+      "task": {
+        "name": "terminal-bench/risk-scorer-replay",
+        "ref": "sha256:3645f552b5485633a67027130c9d471eb1a364f1451b6ada140bacd148f9cd87",
+        "source": "terminal-bench/terminal-bench"
+      },
+      "config_path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__gpUDfjt/config.json",
+      "result_exists": false
+    }
+  ]
+}

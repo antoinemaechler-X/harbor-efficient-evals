@@ -13,8 +13,8 @@
 | Estimators and guarantees | [Statistical design](notes/statistical-design.md) |
 | Prior work | [Annotated literature](notes/literature.md) |
 | Harbor integration | [Architecture and contribution ideas](notes/harbor-integration.md) |
-| Synthetic evidence | [Experiments and initial data audit](notes/experiments-and-data.md) |
-| FAQ technical question | [Oracle-policy check](notes/faq-oracle-check.md) |
+| Empirical and synthetic evidence | [Experiments and data audits](notes/experiments-and-data.md) |
+| FAQ/PPI technical audit | [Derivations and oracle-policy check](notes/faq-oracle-check.md) |
 | Available evaluation banks | [Data-source assessment](notes/evaluation-data-sources.md) |
 | Dataset investigations | [Marin](notes/marin-data-feasibility.md), [OpenThoughts](notes/openthoughts-data-audit.md) |
 

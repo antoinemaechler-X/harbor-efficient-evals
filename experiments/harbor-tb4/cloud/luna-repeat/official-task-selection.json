@@ -1,0 +1,215 @@
+{
+  "source_job": "38bcca13-9ed9-5cf2-a864-d777ae4c76d1",
+  "tasks": [
+    {
+      "evals": {
+        "reward": {
+          "metrics": [
+            {
+              "reward": 1.0
+            }
+          ]
+        }
+      },
+      "source": null,
+      "cost_usd": 2.25977349,
+      "n_errors": 0,
+      "n_trials": 5,
+      "task_name": "terminal-bench/coq-block-bound",
+      "agent_name": "codex",
+      "model_name": "gpt-6-luna",
+      "n_completed": 5,
+      "cache_tokens": 144724789,
+      "input_tokens": 146374526,
+      "agent_version": "0.159.0",
+      "output_tokens": 1213239,
+      "model_provider": "openai",
+      "avg_duration_ms": 2449131.5684,
+      "exception_types": []
+    },
+    {
+      "evals": {
+        "reward": {
+          "metrics": [
+            {
+              "reward": 0.8
+            }
+          ]
+        }
+      },
+      "source": null,
+      "cost_usd": 0.57847148,
+      "n_errors": 0,
+      "n_trials": 5,
+      "task_name": "terminal-bench/fin-saccr-rwa",
+      "agent_name": "codex",
+      "model_name": "gpt-6-luna",
+      "n_completed": 5,
+      "cache_tokens": 20046908,
+      "input_tokens": 21278957,
+      "agent_version": "0.159.0",
+      "output_tokens": 448265,
+      "model_provider": "openai",
+      "avg_duration_ms": 1024373.8266,
+      "exception_types": []
+    },
+    {
+      "evals": {
+        "reward": {
+          "metrics": [
+            {
+              "reward": 0.8
+            }
+          ]
+        }
+      },
+      "source": null,
+      "cost_usd": 0.183920885,
+      "n_errors": 0,
+      "n_trials": 5,
+      "task_name": "terminal-bench/freecad-platform-drawing",
+      "agent_name": "codex",
+      "model_name": "gpt-6-luna",
+      "n_completed": 5,
+      "cache_tokens": 3389596,
+      "input_tokens": 3731940,
+      "agent_version": "0.159.0",
+      "output_tokens": 214479,
+      "model_provider": "openai",
+      "avg_duration_ms": 530127.752,
+      "exception_types": []
+    },
+    {
+      "evals": {
+        "reward": {
+          "metrics": [
+            {
+              "reward": 1.0
+            }
+          ]
+        }
+      },
+      "source": null,
+      "cost_usd": 1.450491185,
+      "n_errors": 0,
+      "n_trials": 5,
+      "task_name": "terminal-bench/layout-config-recreation2",
+      "agent_name": "codex",
+      "model_name": "gpt-6-luna",
+      "n_completed": 5,
+      "cache_tokens": 74735146,
+      "input_tokens": 76360112,
+      "agent_version": "0.159.0",
+      "output_tokens": 1000806,
+      "model_provider": "openai",
+      "avg_duration_ms": 2754922.9884,
+      "exception_types": []
+    },
+    {
+      "evals": {
+        "reward": {
+          "metrics": [
+            {
+              "reward": 1.0
+            }
+          ]
+        }
+      },
+      "source": null,
+      "cost_usd": 3.569138065,
+      "n_errors": 0,
+      "n_trials": 5,
+      "task_name": "terminal-bench/mp-checkpoint-consolidation",
+      "agent_name": "codex",
+      "model_name": "gpt-6-luna",
+      "n_completed": 5,
+      "cache_tokens": 183114694,
+      "input_tokens": 187502919,
+      "agent_version": "0.159.0",
+      "output_tokens": 2380651,
+      "model_provider": "openai",
+      "avg_duration_ms": 6237123.7244,
+      "exception_types": []
+    },
+    {
+      "evals": {
+        "reward": {
+          "metrics": [
+            {
+              "reward": 0.8
+            }
+          ]
+        }
+      },
+      "source": null,
+      "cost_usd": 0.665888805,
+      "n_errors": 0,
+      "n_trials": 5,
+      "task_name": "terminal-bench/react-lead-form",
+      "agent_name": "codex",
+      "model_name": "gpt-6-luna",
+      "n_completed": 5,
+      "cache_tokens": 30211263,
+      "input_tokens": 30943103,
+      "agent_version": "0.159.0",
+      "output_tokens": 544642,
+      "model_provider": "openai",
+      "avg_duration_ms": 1147854.1266,
+      "exception_types": []
+    },
+    {
+      "evals": {
+        "reward": {
+          "metrics": [
+            {
+              "reward": 0.4
+            }
+          ]
+        }
+      },
+      "source": null,
+      "cost_usd": 1.33790943,
+      "n_errors": 0,
+      "n_trials": 5,
+      "task_name": "terminal-bench/risk-scorer-replay",
+      "agent_name": "codex",
+      "model_name": "gpt-6-luna",
+      "n_completed": 5,
+      "cache_tokens": 51362948,
+      "input_tokens": 52990383,
+      "agent_version": "0.159.0",
+      "output_tokens": 1242519,
+      "model_provider": "openai",
+      "avg_duration_ms": 2552667.3094,
+      "exception_types": []
+    },
+    {
+      "evals": {
+        "reward": {
+          "metrics": [
+            {
+              "reward": 0.2
+            }
+          ]
+        }
+      },
+      "source": null,
+      "cost_usd": 1.915997725,
+      "n_errors": 1,
+      "n_trials": 5,
+      "task_name": "terminal-bench/rs-archive-clone",
+      "agent_name": "codex",
+      "model_name": "gpt-6-luna",
+      "n_completed": 5,
+      "cache_tokens": 98882700,
+      "input_tokens": 100897324,
+      "agent_version": "0.159.0",
+      "output_tokens": 1351749,
+      "model_provider": "openai",
+      "avg_duration_ms": 2866174.7054,
+      "exception_types": [
+        "NonZeroAgentExitCodeError"
+      ]
+    }
+  ]
+}

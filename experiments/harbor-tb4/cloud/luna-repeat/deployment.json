@@ -1,0 +1,18 @@
+{
+  "project": "harbor-efficient-evals-261008",
+  "zone": "us-central1-a",
+  "vm": "harbor-tb4-qwen",
+  "service": "harbor-luna-repeat",
+  "remote_base": "/opt/harbor-luna-repeat",
+  "jobs": [
+    "luna-easy-tb4",
+    "luna-repeats-tb4"
+  ],
+  "total_trials": 20,
+  "concurrency": 3,
+  "cumulative_budget_usd": 20,
+  "prior_tb4_cost_usd": 2.747994505,
+  "status": "launched",
+  "preflight": "passed, one forced compaction event, exit 0",
+  "local_results": "experiments/harbor-tb4/results/luna-repeat-cloud/results"
+}

@@ -1,0 +1,16 @@
+{
+  "package_versions": {
+    "harbor": "0.24.0",
+    "litellm": "1.104.2",
+    "openai": "2.54.0",
+    "httpx": "0.28.1",
+    "pydantic": "2.14.0"
+  },
+  "qwen_current_metadata": {
+    "max_input_tokens": 262144,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "supports_function_calling": true,
+    "supports_reasoning": false
+  }
+}

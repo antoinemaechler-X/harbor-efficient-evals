@@ -1,0 +1,14 @@
+{
+  "source": "Read-only gcloud compute instances describe, selected fields only",
+  "project": "harbor-efficient-evals-261008",
+  "zone": "us-central1-a",
+  "instance": "harbor-tb4-qwen",
+  "status": "RUNNING",
+  "machine_type": "e2-custom-12-49152",
+  "cpu_platform": "AMD Rome",
+  "disk_gb": 200,
+  "last_start_timestamp": "2026-10-09T08:52:11.179-07:00",
+  "max_run_duration_seconds": 64800,
+  "instance_termination_action": "STOP",
+  "derived_runtime_deadline_utc": "2026-10-10T09:52:11.179Z"
+}

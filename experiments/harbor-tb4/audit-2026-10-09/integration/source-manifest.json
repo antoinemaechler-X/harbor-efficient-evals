@@ -1,0 +1,77 @@
+[
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/core/src/compact.rs",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/core/src/compact.rs",
+    "sha256": "715756709185c29499c328617a7907a7fc8ede9e89fe55b4dbddfe9c15e22080"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/model-provider/src/models_endpoint.rs",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/model-provider/src/models_endpoint.rs",
+    "sha256": "5c9e448f600a871c814ba3125750c218771f927398ba273386943464d94396d6"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/model-provider/src/provider.rs",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/model-provider/src/provider.rs",
+    "sha256": "605262f70a18b4fc4499fe44a726c599fe95bd7b65adc8121f124751b93b0cd9"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/model-provider-info/src/lib.rs",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/model-provider-info/src/lib.rs",
+    "sha256": "078d1fd5e5c36d04d6405569b5a2ad50c17fb47a5a08501346754068d3e0b0c1"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/models-manager/models.json",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/models-manager/models.json",
+    "sha256": "a5e25107506f0934cb62144c093c72bf8c7fa5de1436f4aa02fe54769d789618"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/models-manager/src/lib.rs",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/models-manager/src/lib.rs",
+    "sha256": "b31b6e8fdaebedbbf07999b27c02201020e8d876ae293ac05a8fe4bf051244d3"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/models-manager/src/manager.rs",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/models-manager/src/manager.rs",
+    "sha256": "7cce0601fcb3abdf1d944412356ae541d0a1c30014a911ddda61a879b89e8358"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/models-manager/src/model_info.rs",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/models-manager/src/model_info.rs",
+    "sha256": "4c08962f50658d48723c49016a0a7be4d5ad98f7ab4cc80876a953e18c9a7f09"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/codex-v0.159.0/protocol/src/openai_models.rs",
+    "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.159.0/codex-rs/protocol/src/openai_models.rs",
+    "sha256": "4c8b5cafd8c55db269f669e352321f787fcaf83785bce4476cb887abfce75dc6"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/harbor-runtime-0.24.0/agents/installed/codex.py",
+    "source": "Read-only live/runtime-source.json installed Harbor 0.24.0",
+    "sha256": "1fbd52746468b9734cc3af963c9398a21f6fda6f7173b84fa0ac3ae0fe623c66"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/harbor-runtime-0.24.0/agents/terminus_2/terminus_2.py",
+    "source": "Read-only live/runtime-source.json installed Harbor 0.24.0",
+    "sha256": "de15c2c86a66fdc9d7f75f974759835b1174e320fd146f393ef8101c46ba2e6e"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/harbor-runtime-0.24.0/environments/docker/docker.py",
+    "source": "Read-only live/runtime-source.json installed Harbor 0.24.0",
+    "sha256": "77911f4df7fe29850d006ec969786a920302668fa7cdf35ff7c31cc96337bf65"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/harbor-runtime-0.24.0/models/job/config.py",
+    "source": "Read-only live/runtime-source.json installed Harbor 0.24.0",
+    "sha256": "bc52e7daca07ab492158cda4d2a6ac9a63093146f452068d79752633c087dbd8"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/harbor-runtime-0.24.0/models/task/config.py",
+    "source": "Read-only live/runtime-source.json installed Harbor 0.24.0",
+    "sha256": "f9cd1d01960de82f1ec025c285a7367cec5eb8e3a2bb0b8e6313e7bce3283e5e"
+  },
+  {
+    "file": "experiments/harbor-tb4/audit-2026-10-09/integration/sources/harbor-runtime-0.24.0/trial/trial.py",
+    "source": "Read-only live/runtime-source.json installed Harbor 0.24.0",
+    "sha256": "3bb2c0b9dd7553022ba98da96ef5188abc27e2c8475ac949d541f47c5d86ecc6"
+  }
+]

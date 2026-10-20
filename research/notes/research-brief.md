@@ -1,5 +1,55 @@
 # Research brief: where a worthwhile project could be
 
+## Direction revised with the user, 9 October 2026
+
+The proposal now centers on a Harbor option for cheaper repeated benchmark
+evaluation using historical task outcomes. FAQ is the primary method;
+tinyBenchmarks-style selection and other methods are alternatives, while
+EarlyEval-style within-run stopping is a longer-term goal. The intended deliverables are a tested
+Harbor integration, a real upstream PR, and a rigorous comparison of cost versus
+score error and uncertainty. PR acceptance is outside the project's control.
+This supersedes the prefix-first recommendation below; retain that analysis as
+background for longer-term work.
+
+In the subsequent proposal revision, the user clarified that the central
+contribution is a concrete open-source Harbor implementation and upstream
+PR, starting with FAQ. The latest clarification is to lay foundations for
+integrating and scaling efficient-evaluation research in production workflows,
+not to promise a generic interface that makes arbitrary methods easy to add. The user corrected the benchmark focus to Terminal-Bench 4.0, with
+Terminal-Bench-Science and other Harbor agent benchmarks as candidates.
+The applications remain checkpoint tracking and model/scaffold regression
+detection. The proposal now emphasizes batching, cold starts, repeated attempts,
+cost variation, and uncertainty rather than reproducing the FAQ derivation. Historical-data acquisition is ordered
+Marin/Snowball, OpenThoughts, then additional public outcome banks; controlled
+own runs complement these sources. This is a plan, not a launch authorization
+or completed benchmark evidence. The user describes the foundation as a
+year-long collaboration involving Antoine Maechler, Skyler Wu, and Emmanuel
+Candès; no new statistical-method novelty is claimed.
+
+The motivating deployment is repeated evaluation of successive agent or RL
+checkpoints on the same benchmark. Prefer chronological historical/current
+splits; recipe variants can test held-out-model transfer but cannot establish
+temporal performance. Start with fixed evaluation budgets; precision-triggered
+stopping needs separately justified sequential inference. Existing work with
+Skyler on sampling without replacement is prior work, not a new contribution.
+
+The [data assessment](evaluation-data-sources.md) identifies Snowball Harbor
+checkpoint outcome exports as the preferred lead, OpenThoughts variants as a
+conditional fallback after timeout/protocol reconciliation, and Delphi math
+outcomes as an importer/statistical pilot. No new data access or paid runs were
+authorized by this proposal discussion. The [course requirements](https://cs329z.stanford.edu/project.html),
+checked 9 October, require a 1–2 page ICLR-format proposal, references, and an
+AI-use disclosure. The [LaTeX proposal](../proposal/cs329z-proposal.tex) now lists
+Michael Li and Antoine Maechler (from the supplied teammate draft), centers FAQ,
+and cites PPI/active statistical inference while emphasizing the practical
+statistical challenges of batching, cold starts, and repeated attempts. Own
+bounded evaluations complement historical sources; no new runs were launched.
+Collaborator data access and the final live-evaluation budget remain open.
+The course-linked ICLR style is embedded for standalone compilation; its
+[source hash](../sources/proposal-template.json) is recorded.
+
+## Earlier prefix-first research recommendation
+
 **Recommendation:** pursue *statistically valid evaluation from partially executed agent runs*, with a modest first system and an explicit test of whether early trace information pays for its own acquisition. This is a stronger fit to the user's mathematical strengths than a new outcome predictor, and a more plausible first Harbor contribution than general-purpose execution checkpointing.
 
 This is a provisional research direction, not a claim of a new theorem or demonstrated savings. The basic estimator already exists in active statistical inference. The meaningful contribution must be sharper sequential design and useful evidence about realistic agent evaluation.

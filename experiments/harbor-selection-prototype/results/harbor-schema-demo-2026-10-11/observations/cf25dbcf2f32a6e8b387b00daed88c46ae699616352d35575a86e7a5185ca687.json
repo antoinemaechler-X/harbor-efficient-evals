@@ -1,0 +1,10 @@
+{
+  "cost": 0.02,
+  "plan_id": "aefe7cf6a4dff2d2d3904b86def7cc5fd9a50eb51f5388ba743afd0fe2520024",
+  "protocol_sha256": "2a005ff9760884429a6a7303d5ed10980e0cf95a2afd487367a606837df541a6",
+  "reward": 1,
+  "source_sha256": "e98903c55926b2e7c71240ef4991902deaff0d1367bc428781b344258cd02e84",
+  "status": "completed",
+  "task_digest": "3c3be97f7d1ed7b25bdf0ed144c0c5d84e6565683f7a9b62d5ef17aa3b8ed144",
+  "unit_id": "task-1__fixture"
+}

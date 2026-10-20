@@ -1,0 +1,51 @@
+{
+  "blocked_operations": [],
+  "checks": {
+    "actual_JobPlan_from_resolved": "passed, two already-local task fixtures",
+    "actual_pydantic_models": "passed: JobLock, TrialLock, TrialConfig, TrialResult",
+    "expanded_schema_adapter_roundtrip": "passed, on synthetic outcome fixtures",
+    "native_export_adapter": {
+      "reason": "Adapter only supports JobLock schema 3 at the inspected Harbor commit",
+      "status": "rejected"
+    },
+    "native_per_trial_config_lock_consistency": "passed"
+  },
+  "date_local": "2026-10-11",
+  "execution": {
+    "agents_instantiated": 0,
+    "environments_instantiated": 0,
+    "installs": 0,
+    "jobs_started": 0,
+    "network_calls": 0,
+    "trials_started": 0
+  },
+  "installed_dependency_runtime": {
+    "dirhash": "0.5.0",
+    "harbor": "0.24.0",
+    "pathspec": "1.1.1",
+    "platformdirs": "4.12.4",
+    "pydantic": "2.14.0",
+    "shortuuid": "1.0.13"
+  },
+  "limitation": "Actual pinned source used installed 0.24.0 dependency/distribution metadata. Unmodified native export lacks the source commit and is correctly rejected by the strict adapter; no lock was rewritten to manufacture compatibility.",
+  "loaded_source_hashes": {
+    "vendor/harbor/src/harbor/job_plan.py": "36b894058ecc08a9c86c6c50acf2f773c8a307e9c8e866eb71e38310e39c553b",
+    "vendor/harbor/src/harbor/models/job/lock.py": "b22ee0fb2941d0455f088a98071d285e88e0a12f6fbfba276b02e5df43f5a4da",
+    "vendor/harbor/src/harbor/models/trial/config.py": "829d4dbd802ce913ccb1f29f149f5ad83ebb52d6c5e0fb1fb9456790f266f4c2",
+    "vendor/harbor/src/harbor/models/trial/result.py": "66130539641e97e6f07569a5264c2d2d2ffda962a68b0be13255a1f8539edcb7"
+  },
+  "native_harbor_lock_info": {
+    "git_commit_hash": null,
+    "is_editable": false,
+    "version": "0.24.0"
+  },
+  "native_task_digests": [
+    "sha256:a4128dda33c0c7847fc8c0f0fe8bb63a115f763bfc7eac26365c445d0616d3a7",
+    "sha256:c6b4d9c414f43c4b4512cd91d7445a2864613c5b0963479ff1233021fcc93c49"
+  ],
+  "python": "3.13.5",
+  "source_commit": "17d91f43ffad95d265ed0e32a35d93bc85083516",
+  "source_pyproject_version": "0.23.0",
+  "source_verification": "Git HEAD equals pin; four actual imported planner/schema files match recorded inspection hashes. Direct local git-show blob check timed out during setup and was not used as evidence.",
+  "validator_sha256": "e760381fe89c8f806a87f7755f4f3cb68f6c854ae3168c74bc49d7cb9fe16ece"
+}

@@ -1,0 +1,367 @@
+% Standalone CS329Z proposal. Edit the title and body after END EMBEDDED STYLE.
+% ICLR 2025 style is embedded verbatim for the single-file native editor.
+% Source: https://raw.githubusercontent.com/ICLR/Master-Template/master/iclr2025/iclr2025_conference.sty
+% Course-linked template: https://www.overleaf.com/latex/templates/template-for-iclr-2025-conference-submission/gqzkdyycxtvt
+% Template license: CC BY 4.0 (ICLR attribution retained below).
+\documentclass{article}
+\makeatletter
+%%%% ICLR Macros (LaTex)
+%%%% Adapted by Hugo Larochelle from the NIPS stylefile Macros
+%%%% Style File
+%%%% Dec 12, 1990   Rev Aug 14, 1991; Sept, 1995; April, 1997; April, 1999; October 2014
+
+% This file can be used with Latex2e whether running in main mode, or
+% 2.09 compatibility mode.
+%
+% If using main mode, you need to include the commands
+%             \documentclass{article}
+%             \usepackage{iclr14submit_e,times}
+%
+
+% Change the overall width of the page.  If these parameters are
+%       changed, they will require corresponding changes in the
+%       maketitle section.
+%
+\usepackage{eso-pic} % used by \AddToShipoutPicture
+\RequirePackage{fancyhdr}
+\RequirePackage{natbib}
+
+% modification to natbib citations
+\setcitestyle{authoryear,round,citesep={;},aysep={,},yysep={;}}
+
+\renewcommand{\topfraction}{0.95}   % let figure take up nearly whole page
+\renewcommand{\textfraction}{0.05}  % let figure take up nearly whole page
+
+% Define iclrfinal, set to true if iclrfinalcopy is defined
+\newif\ificlrfinal
+\iclrfinalfalse
+\def\iclrfinalcopy{\iclrfinaltrue}
+\font\iclrtenhv  = phvb at 8pt
+
+% Specify the dimensions of each page
+
+\setlength{\paperheight}{11in}
+\setlength{\paperwidth}{8.5in}
+
+
+\oddsidemargin .5in    %   Note \oddsidemargin = \evensidemargin
+\evensidemargin .5in
+\marginparwidth 0.07 true in
+%\marginparwidth 0.75 true in
+%\topmargin 0 true pt           % Nominal distance from top of page to top of
+%\topmargin 0.125in
+\topmargin -0.625in
+\addtolength{\headsep}{0.25in}
+\textheight 9.0 true in       % Height of text (including footnotes & figures)
+\textwidth 5.5 true in        % Width of text line.
+\widowpenalty=10000
+\clubpenalty=10000
+
+% \thispagestyle{empty}        \pagestyle{empty}
+\flushbottom \sloppy
+
+% We're never going to need a table of contents, so just flush it to
+% save space --- suggested by drstrip@sandia-2
+\def\addcontentsline#1#2#3{}
+
+% Title stuff, taken from deproc.
+\def\maketitle{\par
+\begingroup
+   \def\thefootnote{\fnsymbol{footnote}}
+   \def\@makefnmark{\hbox to 0pt{$^{\@thefnmark}$\hss}} % for perfect author
+                                                        % name centering
+%   The footnote-mark was overlapping the footnote-text,
+%   added the following to fix this problem               (MK)
+   \long\def\@makefntext##1{\parindent 1em\noindent
+                            \hbox to1.8em{\hss $\m@th ^{\@thefnmark}$}##1}
+   \@maketitle \@thanks
+\endgroup
+\setcounter{footnote}{0}
+\let\maketitle\relax \let\@maketitle\relax
+\gdef\@thanks{}\gdef\@author{}\gdef\@title{}\let\thanks\relax}
+
+% The toptitlebar has been raised to top-justify the first page
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead{}
+
+% Title (includes both anonimized and non-anonimized versions)
+\def\@maketitle{\vbox{\hsize\textwidth
+%\linewidth\hsize \vskip 0.1in \toptitlebar \centering
+{\LARGE\sc \@title\par}
+%\bottomtitlebar % \vskip 0.1in %  minus
+\ificlrfinal
+    \lhead{Published as a conference paper at ICLR 2025}
+    \def\And{\end{tabular}\hfil\linebreak[0]\hfil
+            \begin{tabular}[t]{l}\bf\rule{\z@}{24pt}\ignorespaces}%
+  \def\AND{\end{tabular}\hfil\linebreak[4]\hfil
+            \begin{tabular}[t]{l}\bf\rule{\z@}{24pt}\ignorespaces}%
+    \begin{tabular}[t]{l}\bf\rule{\z@}{24pt}\@author\end{tabular}%
+\else
+       \lhead{Under review as a conference paper at ICLR 2025}
+   \def\And{\end{tabular}\hfil\linebreak[0]\hfil
+            \begin{tabular}[t]{l}\bf\rule{\z@}{24pt}\ignorespaces}%
+  \def\AND{\end{tabular}\hfil\linebreak[4]\hfil
+            \begin{tabular}[t]{l}\bf\rule{\z@}{24pt}\ignorespaces}%
+    \begin{tabular}[t]{l}\bf\rule{\z@}{24pt}Anonymous authors\\Paper under double-blind review\end{tabular}%
+\fi
+\vskip 0.3in minus 0.1in}}
+
+\renewenvironment{abstract}{\vskip.075in\centerline{\large\sc
+Abstract}\vspace{0.5ex}\begin{quote}}{\par\end{quote}\vskip 1ex}
+
+% sections with less space
+\def\section{\@startsection {section}{1}{\z@}{-2.0ex plus
+    -0.5ex minus -.2ex}{1.5ex plus 0.3ex
+minus0.2ex}{\large\sc\raggedright}}
+
+\def\subsection{\@startsection{subsection}{2}{\z@}{-1.8ex plus
+-0.5ex minus -.2ex}{0.8ex plus .2ex}{\normalsize\sc\raggedright}}
+\def\subsubsection{\@startsection{subsubsection}{3}{\z@}{-1.5ex
+plus      -0.5ex minus -.2ex}{0.5ex plus
+.2ex}{\normalsize\sc\raggedright}}
+\def\paragraph{\@startsection{paragraph}{4}{\z@}{1.5ex plus
+0.5ex minus .2ex}{-1em}{\normalsize\bf}}
+\def\subparagraph{\@startsection{subparagraph}{5}{\z@}{1.5ex plus
+  0.5ex minus .2ex}{-1em}{\normalsize\sc}}
+\def\subsubsubsection{\vskip
+5pt{\noindent\normalsize\rm\raggedright}}
+
+
+% Footnotes
+\footnotesep 6.65pt %
+\skip\footins 9pt plus 4pt minus 2pt
+\def\footnoterule{\kern-3pt \hrule width 12pc \kern 2.6pt }
+\setcounter{footnote}{0}
+
+% Lists and paragraphs
+\parindent 0pt
+\topsep 4pt plus 1pt minus 2pt
+\partopsep 1pt plus 0.5pt minus 0.5pt
+\itemsep 2pt plus 1pt minus 0.5pt
+\parsep 2pt plus 1pt minus 0.5pt
+\parskip .5pc
+
+
+%\leftmargin2em
+\leftmargin3pc
+\leftmargini\leftmargin \leftmarginii 2em
+\leftmarginiii 1.5em \leftmarginiv 1.0em \leftmarginv .5em
+
+%\labelsep \labelsep 5pt
+
+\def\@listi{\leftmargin\leftmargini}
+\def\@listii{\leftmargin\leftmarginii
+   \labelwidth\leftmarginii\advance\labelwidth-\labelsep
+   \topsep 2pt plus 1pt minus 0.5pt
+   \parsep 1pt plus 0.5pt minus 0.5pt
+   \itemsep \parsep}
+\def\@listiii{\leftmargin\leftmarginiii
+    \labelwidth\leftmarginiii\advance\labelwidth-\labelsep
+    \topsep 1pt plus 0.5pt minus 0.5pt
+    \parsep \z@ \partopsep 0.5pt plus 0pt minus 0.5pt
+    \itemsep \topsep}
+\def\@listiv{\leftmargin\leftmarginiv
+     \labelwidth\leftmarginiv\advance\labelwidth-\labelsep}
+\def\@listv{\leftmargin\leftmarginv
+     \labelwidth\leftmarginv\advance\labelwidth-\labelsep}
+\def\@listvi{\leftmargin\leftmarginvi
+     \labelwidth\leftmarginvi\advance\labelwidth-\labelsep}
+
+\abovedisplayskip 7pt plus2pt minus5pt%
+\belowdisplayskip \abovedisplayskip
+\abovedisplayshortskip  0pt plus3pt%
+\belowdisplayshortskip  4pt plus3pt minus3pt%
+
+% Less leading in most fonts (due to the narrow columns)
+% The choices were between 1-pt and 1.5-pt leading
+%\def\@normalsize{\@setsize\normalsize{11pt}\xpt\@xpt} % got rid of @ (MK)
+\def\normalsize{\@setsize\normalsize{11pt}\xpt\@xpt}
+\def\small{\@setsize\small{10pt}\ixpt\@ixpt}
+\def\footnotesize{\@setsize\footnotesize{10pt}\ixpt\@ixpt}
+\def\scriptsize{\@setsize\scriptsize{8pt}\viipt\@viipt}
+\def\tiny{\@setsize\tiny{7pt}\vipt\@vipt}
+\def\large{\@setsize\large{14pt}\xiipt\@xiipt}
+\def\Large{\@setsize\Large{16pt}\xivpt\@xivpt}
+\def\LARGE{\@setsize\LARGE{20pt}\xviipt\@xviipt}
+\def\huge{\@setsize\huge{23pt}\xxpt\@xxpt}
+\def\Huge{\@setsize\Huge{28pt}\xxvpt\@xxvpt}
+
+\def\toptitlebar{\hrule height4pt\vskip .25in\vskip-\parskip}
+
+\def\bottomtitlebar{\vskip .29in\vskip-\parskip\hrule height1pt\vskip
+.09in} %
+%Reduced second vskip to compensate for adding the strut in \@author
+
+
+
+%% % Vertical Ruler
+%% % This code is, largely, from the CVPR 2010 conference style file
+%% % ----- define vruler
+\makeatletter
+\newbox\iclrrulerbox
+\newcount\iclrrulercount
+\newdimen\iclrruleroffset
+\newdimen\cv@lineheight
+\newdimen\cv@boxheight
+\newbox\cv@tmpbox
+\newcount\cv@refno
+\newcount\cv@tot
+% NUMBER with left flushed zeros  \fillzeros[<WIDTH>]<NUMBER>
+\newcount\cv@tmpc@ \newcount\cv@tmpc
+\def\fillzeros[#1]#2{\cv@tmpc@=#2\relax\ifnum\cv@tmpc@<0\cv@tmpc@=-\cv@tmpc@\fi
+\cv@tmpc=1 %
+\loop\ifnum\cv@tmpc@<10 \else \divide\cv@tmpc@ by 10 \advance\cv@tmpc by 1 \fi
+   \ifnum\cv@tmpc@=10\relax\cv@tmpc@=11\relax\fi \ifnum\cv@tmpc@>10 \repeat
+\ifnum#2<0\advance\cv@tmpc1\relax-\fi
+\loop\ifnum\cv@tmpc<#1\relax0\advance\cv@tmpc1\relax\fi \ifnum\cv@tmpc<#1 \repeat
+\cv@tmpc@=#2\relax\ifnum\cv@tmpc@<0\cv@tmpc@=-\cv@tmpc@\fi \relax\the\cv@tmpc@}%
+% \makevruler[<SCALE>][<INITIAL_COUNT>][<STEP>][<DIGITS>][<HEIGHT>]
+\def\makevruler[#1][#2][#3][#4][#5]{\begingroup\offinterlineskip
+\textheight=#5\vbadness=10000\vfuzz=120ex\overfullrule=0pt%
+\global\setbox\iclrrulerbox=\vbox to \textheight{%
+{\parskip=0pt\hfuzz=150em\cv@boxheight=\textheight
+\cv@lineheight=#1\global\iclrrulercount=#2%
+\cv@tot\cv@boxheight\divide\cv@tot\cv@lineheight\advance\cv@tot2%
+\cv@refno1\vskip-\cv@lineheight\vskip1ex%
+\loop\setbox\cv@tmpbox=\hbox to0cm{{\iclrtenhv\hfil\fillzeros[#4]\iclrrulercount}}%
+\ht\cv@tmpbox\cv@lineheight\dp\cv@tmpbox0pt\box\cv@tmpbox\break
+\advance\cv@refno1\global\advance\iclrrulercount#3\relax
+\ifnum\cv@refno<\cv@tot\repeat}}\endgroup}%
+\makeatother
+% ----- end of vruler
+
+% \makevruler[<SCALE>][<INITIAL_COUNT>][<STEP>][<DIGITS>][<HEIGHT>]
+\def\iclrruler#1{\makevruler[12pt][#1][1][3][0.993\textheight]\usebox{\iclrrulerbox}}
+\AddToShipoutPicture{%
+\ificlrfinal\else
+\iclrruleroffset=\textheight
+\advance\iclrruleroffset by -3.7pt
+  \color[rgb]{.7,.7,.7}
+  \AtTextUpperLeft{%
+    \put(\LenToUnit{-35pt},\LenToUnit{-\iclrruleroffset}){%left ruler
+      \iclrruler{\iclrrulercount}}
+  }
+\fi
+}
+% %% To add a vertical bar on the side
+% \AddToShipoutPicture{
+% \AtTextLowerLeft{
+% \hspace*{-1.8cm}
+% \colorbox[rgb]{0.7,0.7,0.7}{\small \parbox[b][\textheight]{0.1cm}{}}}
+% }
+
+\makeatother
+% END EMBEDDED STYLE -- proposal content starts here.
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usepackage[colorlinks=true,citecolor=blue,urlcolor=blue,linkcolor=blue]{hyperref}
+\iclrfinalcopy % Show team names for the course proposal.
+\title{Efficient Agent Evaluation in Harbor:\\From Statistical Methods to Open-Source Tools}
+\author{Michael Li \quad Antoine Maechler\\
+Stanford University\\
+\texttt{\{mli5,maechler\}@stanford.edu}}
+\begin{document}
+\maketitle
+\lhead{CS329Z Project Proposal \hfill October 2026}
+
+\section{Problem and motivation}
+Agent developers repeatedly run the same benchmarks to compare reinforcement-learning checkpoints, change prompts, or test a new scaffold. Each evaluation can involve hundreds of long tool-using trials. Efficient-evaluation research offers ways to reduce this expense, but putting these methods into everyday use requires handling parallel execution, limited historical data, and reliable uncertainty reporting.
+
+\textbf{Our goal is to lay the foundations for integrating and scaling efficient-evaluation research in production workflows, starting with a tested upstream contribution to Harbor.} Harbor is an open-source framework for evaluating and optimizing agents and language models~\citep{harbor}. We will begin with Factorized Active Querying (FAQ), from \emph{Efficient Evaluation of LLM Performance with Statistical Guarantees}~\citep{wu2026faq}.
+
+A user would supply available historical results and a trial budget through Harbor's configuration or command line, then receive an estimated full-benchmark score, its uncertainty, and the resources used. The aim is to get this estimate from far fewer runs, making evaluation faster and cheaper. This would allow more frequent checkpoint evaluations, faster detection of regressions, and more agent configurations tested within the same compute budget. The project will establish the implementation and benchmark evidence needed for this first method, informing later adoption of other approaches.
+
+\section{From statistical methods to practical evaluation}
+FAQ uses historical outcomes to select informative tasks and correct score predictions with observed results. It builds on ideas from \emph{Prediction-Powered Inference}~\citep{angelopoulos2023ppi} and \emph{Active Statistical Inference}~\citep{zrnic2024active}, including Tijana Zrnic's work on reducing the cost of inference using predictions. Our project builds on a year-long research collaboration involving Antoine Maechler, Skyler Wu, and Emmanuel Cand\`es.
+
+The main work is adapting these ideas to the conditions under which people actually run agent evaluations:
+\begin{itemize}
+\item \textbf{Batching and concurrency.} Select trials in batches and keep workers busy, while accounting for pending results so that fast-finishing tasks do not bias the estimate. Measure the tradeoff between frequent statistical updates and execution throughput.
+\item \textbf{Cold starts and changing agents.} Support little or no compatible history through a simple sampling fallback. Test how gains change as history accumulates, and when a new model or scaffold makes old results less predictive.
+\item \textbf{Repeated attempts and unequal costs.} Account for stochastic outcomes, retries, and large differences in trial duration. Distinguish a budget in trials from actual API spending and sandbox time.
+\item \textbf{Trustworthy uncertainty.} Estimate the full-benchmark score with intervals whose coverage we test across budgets. Check small-sample behavior and distinguish a stored outcome bank's score from expected performance over fresh runs. Start with fixed budgets; precision-based stopping needs separate justification.
+\end{itemize}
+
+We will connect selection and estimation to Harbor's execution layer, record decisions and outcome provenance, and test failure handling and aggregation. A documented example will let other researchers run the feature. Uniform and stratified sampling are the first baselines; \emph{tinyBenchmarks}~\citep{polo2024tiny} is an additional option. \emph{EarlyEval}~\citep{shi2026earlyeval}, which shortens trials using partial trajectories, remains a longer-term goal.
+
+\section{Data and benchmarks}
+\textbf{What we need.} Per-task outcomes from multiple agents or checkpoints on the same benchmark, ideally with repeated attempts and execution costs. Chronological histories support evaluation of later checkpoints from earlier results; repetitions reveal run-to-run variation. Aggregate leaderboard scores are insufficient.
+
+\textbf{Acquisition priorities.} We will try to get per-task evaluation records, prioritizing Marin/Snowball checkpoint histories~\citep{snowball}, followed by OpenThoughts and other public agent-benchmark results. These sources may concern older benchmarks; they support retrospective studies but cannot substitute for matching history on new task versions.
+
+\textbf{Our benchmark focus is Terminal-Bench~4.0 (TB-4)}~\citep{terminalbench}. We will also investigate Terminal-Bench-Science (TB-Science), which covers scientific research workflows~\citep{tbscience}, and other agent benchmarks available through Harbor, depending on data access and compute. Benchmark and task revisions will be pinned, and incompatible protocols analyzed separately.
+
+We will run our own evaluations, primarily on TB-4, to build controlled histories and compare budgeted evaluation with full-benchmark controls. Existing TB-4 pilots provide experience with execution and grading; they do not yet establish savings. New runs will retain repeated attempts, cost records, and error categories, with infrastructure failures distinguished from graded failures.
+
+\section{Evaluation and deliverables}
+Our evaluation will combine comprehensive retrospective benchmarking on existing runs from Marin/Snowball, OpenThoughts, and other available sources with new experiments that we run ourselves in Harbor. Together, these will test statistical performance across historical agents and checkpoints and measure the savings achieved during actual execution.
+
+\textbf{Statistical performance.} Replay budgets of 10--50\% on held-out outcome banks, comparing FAQ with uniform and stratified sampling. Across random seeds, measure bias, RMSE, interval width, and empirical 95\% coverage with Monte Carlo uncertainty. Vary history size, including cold starts, and model/scaffold changes.
+
+\textbf{Practical benefits.} Test whether reduced evaluations preserve full-evaluation conclusions when tracking training progress or detecting regressions. Live TB-4 runs will measure API spending, sandbox time, wall-clock time, and worker utilization at different concurrency levels. We will report fitting and scheduling overhead and distinguish replay estimates from measured savings.
+
+By the midpoint, we aim to have FAQ connected to Harbor and a reproducible replay study. \textbf{The final goal is to contribute the feature upstream to Harbor through a tested, documented PR, backed by comprehensive benchmarking on both existing evaluations and our own runs.} We will work with maintainers on the integration and publish reproducible comparisons showing the cost--accuracy tradeoffs, uncertainty calibration, and conditions where the method is useful.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem[Angelopoulos et~al.(2023)]{angelopoulos2023ppi}
+Anastasios N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael I. Jordan, and Tijana Zrnic.
+\newblock Prediction-powered inference.
+\newblock \emph{Science}, 382(6671):669--674, 2023.
+\newblock \url{https://arxiv.org/abs/2301.09633}.
+
+\bibitem[Harbor contributors(2026)]{harbor}
+Harbor contributors.
+\newblock Harbor: A framework for evaluating and optimizing agents and models in container environments.
+\newblock Software repository, accessed October 2026.
+\newblock \url{https://github.com/harbor-framework/harbor}.
+
+\bibitem[Lee(2026)]{snowball}
+Luke Lee.
+\newblock Snowball agent post-training experiments and checkpoint evaluations.
+\newblock Marin experiment discussion, issue 9225, 2026.
+\newblock \url{https://github.com/marin-community/marin/issues/9225}.
+
+\bibitem[Polo et~al.(2024)]{polo2024tiny}
+Felipe Maia Polo, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, and Mikhail Yurochkin.
+\newblock tinyBenchmarks: Evaluating LLMs with fewer examples.
+\newblock In \emph{International Conference on Machine Learning}, 2024.
+\newblock \url{https://arxiv.org/abs/2402.14992}.
+
+\bibitem[Shi et~al.(2026)]{shi2026earlyeval}
+Yuling Shi, Zhensu Sun, Junsen Dong, Chengcheng Wan, David Lo, and Xiaodong Gu.
+\newblock EarlyEval: Cheaper agent evaluation via early outcome prediction.
+\newblock arXiv:2609.02783, 2026.
+\newblock \url{https://arxiv.org/abs/2609.02783}.
+
+\bibitem[Terminal-Bench contributors(2026)]{terminalbench}
+Terminal-Bench contributors.
+\newblock Terminal-Bench 4.0.
+\newblock Benchmark release, 2026.
+\newblock \url{https://www.tbench.ai/benchmarks}.
+
+\bibitem[Terminal-Bench-Science contributors(2026)]{tbscience}
+Terminal-Bench-Science contributors.
+\newblock Terminal-Bench-Science: Evaluating AI agents on research workflows across scientific domains.
+\newblock Benchmark and software repository, 2026.
+\newblock \url{https://github.com/harbor-framework/terminal-bench-science}.
+
+\bibitem[Wu et~al.(2026)]{wu2026faq}
+Skyler Wu, Yash Nair, and Emmanuel J. Cand\`es.
+\newblock Efficient evaluation of LLM performance with statistical guarantees.
+\newblock arXiv:2601.20251v3, 2026.
+\newblock \url{https://arxiv.org/abs/2601.20251v3}.
+
+\bibitem[Zrnic and Cand\`es(2024)]{zrnic2024active}
+Tijana Zrnic and Emmanuel J. Cand\`es.
+\newblock Active statistical inference.
+\newblock In \emph{International Conference on Machine Learning}, PMLR 235:62993--63010, 2024.
+\newblock \url{https://proceedings.mlr.press/v235/zrnic24a.html}.
+\end{thebibliography}
+
+\section*{AI-Use Disclosure Statement}
+The project ideas and mathematical content originate with the authors. OpenAI Codex assisted with dataset searches, parts of the literature review, launching initial Harbor experiments, and editing the proposal. The authors reviewed and take responsibility for the final content.
+\end{document}

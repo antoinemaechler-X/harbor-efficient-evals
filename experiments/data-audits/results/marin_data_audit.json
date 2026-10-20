@@ -1,0 +1,327 @@
+{
+  "swe_zero": [
+    {
+      "file": "swezero-100k_run1.jsonl",
+      "rows": 110,
+      "tasks": 87,
+      "duplicate_task_rows": 23,
+      "rewards": {
+        "0": 102,
+        "1": 4,
+        "N/A": 4
+      }
+    },
+    {
+      "file": "swezero-100k_run2.jsonl",
+      "rows": 100,
+      "tasks": 100,
+      "duplicate_task_rows": 0,
+      "rewards": {
+        "0": 89,
+        "1": 7,
+        "N/A": 4
+      }
+    },
+    {
+      "file": "swezero-100k_run3.jsonl",
+      "rows": 108,
+      "tasks": 95,
+      "duplicate_task_rows": 13,
+      "rewards": {
+        "0": 100,
+        "1": 3,
+        "N/A": 5
+      }
+    },
+    {
+      "file": "swezero-10k_run1.jsonl",
+      "rows": 100,
+      "tasks": 100,
+      "duplicate_task_rows": 0,
+      "rewards": {
+        "0": 94,
+        "N/A": 3,
+        "1": 3
+      }
+    },
+    {
+      "file": "swezero-10k_run2.jsonl",
+      "rows": 100,
+      "tasks": 100,
+      "duplicate_task_rows": 0,
+      "rewards": {
+        "N/A": 4,
+        "0": 92,
+        "1": 4
+      }
+    },
+    {
+      "file": "swezero-10k_run3.jsonl",
+      "rows": 106,
+      "tasks": 96,
+      "duplicate_task_rows": 10,
+      "rewards": {
+        "0": 100,
+        "1": 3,
+        "N/A": 3
+      }
+    },
+    {
+      "file": "swezero-50k_run1.jsonl",
+      "rows": 105,
+      "tasks": 94,
+      "duplicate_task_rows": 11,
+      "rewards": {
+        "0": 95,
+        "N/A": 4,
+        "1": 6
+      }
+    },
+    {
+      "file": "swezero-50k_run2.jsonl",
+      "rows": 100,
+      "tasks": 100,
+      "duplicate_task_rows": 0,
+      "rewards": {
+        "1": 4,
+        "0": 93,
+        "N/A": 3
+      }
+    },
+    {
+      "file": "swezero-50k_run3.jsonl",
+      "rows": 105,
+      "tasks": 91,
+      "duplicate_task_rows": 14,
+      "rewards": {
+        "0": 95,
+        "1": 2,
+        "N/A": 8
+      }
+    },
+    {
+      "file": "swezero-base_run1.jsonl",
+      "rows": 100,
+      "tasks": 100,
+      "duplicate_task_rows": 0,
+      "rewards": {
+        "0": 99,
+        "N/A": 1
+      }
+    }
+  ],
+  "mixed_rlvr": {
+    "runs": [
+      {
+        "file": "mixed-global_step_0_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl",
+        "rows": 100,
+        "unique_uuids": 100,
+        "exceptions": {
+          "None": 100
+        }
+      },
+      {
+        "file": "mixed-global_step_10_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl",
+        "rows": 100,
+        "unique_uuids": 100,
+        "exceptions": {
+          "None": 100
+        }
+      },
+      {
+        "file": "mixed-global_step_12_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl",
+        "rows": 100,
+        "unique_uuids": 100,
+        "exceptions": {
+          "None": 100
+        }
+      },
+      {
+        "file": "mixed-global_step_14_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl",
+        "rows": 100,
+        "unique_uuids": 100,
+        "exceptions": {
+          "None": 95,
+          "HTTPError": 5
+        }
+      },
+      {
+        "file": "mixed-global_step_2_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl",
+        "rows": 100,
+        "unique_uuids": 100,
+        "exceptions": {
+          "None": 100
+        }
+      },
+      {
+        "file": "mixed-global_step_4_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl",
+        "rows": 100,
+        "unique_uuids": 100,
+        "exceptions": {
+          "None": 100
+        }
+      },
+      {
+        "file": "mixed-global_step_6_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl",
+        "rows": 100,
+        "unique_uuids": 100,
+        "exceptions": {
+          "None": 100
+        }
+      },
+      {
+        "file": "mixed-global_step_8_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl",
+        "rows": 100,
+        "unique_uuids": 100,
+        "exceptions": {
+          "None": 100
+        }
+      }
+    ],
+    "shared_uuids": 100,
+    "warning": "Token reward arrays are not independent attempts or binary correctness labels."
+  },
+  "delphi_stage_e": {
+    "files": [
+      {
+        "file": "stageE-MATH500_D1_samples.jsonl",
+        "rows": 500,
+        "unique_docs": 500,
+        "filters": {
+          "none": 500
+        }
+      },
+      {
+        "file": "stageE-MATH500_D2_samples.jsonl",
+        "rows": 500,
+        "unique_docs": 500,
+        "filters": {
+          "none": 500
+        }
+      },
+      {
+        "file": "stageE-MATH500_D3_samples.jsonl",
+        "rows": 500,
+        "unique_docs": 500,
+        "filters": {
+          "none": 500
+        }
+      },
+      {
+        "file": "stageE-MATH500_D4_samples.jsonl",
+        "rows": 500,
+        "unique_docs": 500,
+        "filters": {
+          "none": 500
+        }
+      },
+      {
+        "file": "stageE-MATH500_base_samples.jsonl",
+        "rows": 500,
+        "unique_docs": 500,
+        "filters": {
+          "none": 500
+        }
+      },
+      {
+        "file": "stageE-gsm8k2k_D1_samples.jsonl",
+        "rows": 2638,
+        "unique_docs": 1319,
+        "filters": {
+          "strict-match": 1319,
+          "flexible-extract": 1319
+        }
+      },
+      {
+        "file": "stageE-gsm8k2k_D2_samples.jsonl",
+        "rows": 2638,
+        "unique_docs": 1319,
+        "filters": {
+          "strict-match": 1319,
+          "flexible-extract": 1319
+        }
+      },
+      {
+        "file": "stageE-gsm8k2k_D3_samples.jsonl",
+        "rows": 2638,
+        "unique_docs": 1319,
+        "filters": {
+          "strict-match": 1319,
+          "flexible-extract": 1319
+        }
+      },
+      {
+        "file": "stageE-gsm8k2k_D4_samples.jsonl",
+        "rows": 2638,
+        "unique_docs": 1319,
+        "filters": {
+          "strict-match": 1319,
+          "flexible-extract": 1319
+        }
+      },
+      {
+        "file": "stageE-gsm8k2k_base_samples.jsonl",
+        "rows": 2638,
+        "unique_docs": 1319,
+        "filters": {
+          "strict-match": 1319,
+          "flexible-extract": 1319
+        }
+      }
+    ],
+    "shared_gsm8k_docs": 1319,
+    "warning": "GSM8K filters reuse completions; MATH500 files lack explicit correctness fields."
+  },
+  "harbor_bank": {
+    "trials": 300,
+    "tasks": 100,
+    "trajectories": 300,
+    "attempts_per_task": {
+      "3": 100
+    },
+    "scored": 259,
+    "full_reward": 39,
+    "exceptions": {
+      "ContextManagementInfrastructureError": 39,
+      "AgentTimeoutError": 196,
+      "None": 63,
+      "VerifierRuntimeError": 1,
+      "RuntimeError": 1
+    }
+  },
+  "source_hashes": {
+    "swezero-50k_run1.jsonl": "cd4c12866e7e046e104417825ff697f31eef6db4943ff72a87df40ef2885b102",
+    "swezero-50k_run3.jsonl": "b0c5dee6c19a325018b6ef19a6036a4214b789acf310db2df5b4873bb5ee8e35",
+    "stageE-gsm8k2k_D3_samples.jsonl": "1b074bc2d7197ed72b01f2424c86a2c25d822bc0967639f9cb61404c571273cd",
+    "sft-repro-thinking-step630-nemotron-terminal-step1888-openthoughts-tblite-2026-08-13.tar.zst": "2e55263d5b71cdb2dda51e10f505211d235f719ac8669818feac055a252b6e14",
+    "swezero-100k_run2.jsonl": "34bf8ba42de430547a54fb6d538f2d5a0f3537e01da24ef51498c8879650a26b",
+    "stageE-gsm8k2k_D4_samples.jsonl": "267191c069535697b3e529a97568c09c936fb5aa866662c1a8717f9dcfbcc817",
+    "stageE-MATH500_base_samples.jsonl": "6ed83e60c0ba56f719886a2d115f6500bf7a15e825b7e7768d254ef53d6cf0b7",
+    "delphi-mmlu.parquet": "dda6f81ff43bcf1eb226127db753196d55974a59ee264b1919376b276dd36ae7",
+    "stageE-MATH500_D2_samples.jsonl": "4204f86ba6f0493f90cd828f090d9aea47cc0dbc4dbf6489be431883ece24ed3",
+    "swezero-50k_run2.jsonl": "cd4382181f009282c499ab357dccb450d13e60b04f79aed102793609b14820ff",
+    "swezero-100k_run1.jsonl": "f8ed94a89755aa36830ffaf5ea7c07c404c3a0bfa95cd730f3fa853601dd2fda",
+    "stageE-gsm8k2k_base_samples.jsonl": "5f47fa68ebd0d2e15fc80610484ff0c3ab28586755c88fe0641564785977df8c",
+    "swezero-100k_run3.jsonl": "bd134d36e4886e980f1f6d9e1b0aa7ec7f19f49ff27861f3035931c3291fe658",
+    "stageE-MATH500_D1_samples.jsonl": "c494fd682d65b71b63b23ebf1199cacd4072bbc5e124f004be9183225fd8f22a",
+    "swezero-10k_run2.jsonl": "f8b75ba09eced9b995348666eefa156702f6a6b656a4912f5f2d1366c7feff4a",
+    "stageE-MATH500_D4_samples.jsonl": "ef8716d6212cad2c8895bfa0cee3b31650fac6e2c60ea15501c22eb097c65a4a",
+    "mixed-global_step_14_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl": "c0652aa6853e1401410dc44ab53d7284cb3a69d4f87f020b8778ad1a4bcdbaa0",
+    "marin_8b_base.parquet": "cf8bcff491315a831683a317d33fa4887ab4f28fb94e85b5acf0b8bc736975e0",
+    "mixed-global_step_12_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl": "ff132363e45f526f853a49094a9a132639040afdea3297217c39238274e4dc48",
+    "mixed-global_step_8_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl": "107dcda6d832976fdf9ef5c03b8b53c0d002e4fa9ee904fdf9c17ea4f7370b4a",
+    "stageE-MATH500_D3_samples.jsonl": "eb6d1ed855839c2f877b428392af345a131cf188c39fc361e490b05e1837ae38",
+    "mixed-global_step_10_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl": "4880c78834dfb6f14e907f574432a15037d26a91a75b144d2d5dad44512615a8",
+    "swezero-base_run1.jsonl": "212df1165b9aa8935159aa4da98c7442d32b8689c52670ad7f8fabd6f78bec4d",
+    "swezero-10k_run1.jsonl": "c4109ff0121c5fa405f4676fecae13d310a9b3151b8d7cc9264507645eeb5828",
+    "stageE-gsm8k2k_D1_samples.jsonl": "9ef57b205b49f307597fd9c14ad1784beaed6680039609e2776e5c8cf31a43ea",
+    "mixed-global_step_6_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl": "273fb55fad5cf64476aa82b66d950806981977620ec4a87168369ffe3da18e0c",
+    "mixed-global_step_4_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl": "2e03a903b06df9aecf4fd0960453560964a0766f01ae71ca9b9ab3377a3cd4a6",
+    "swezero-10k_run3.jsonl": "2e0dc15a85707baf796bb7a8ba6f24ef21420537bd8c679b10314bccaeec8273",
+    "mixed-global_step_2_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl": "ccebaeb3fa9e431129a78132adfc1903ef09e5e8ab9fbc7a5fad3c9a462fcaa9",
+    "marin_8b_sft_step5720.parquet": "78eeda6e68d3dbb883bd41d2fa3cfd2f2829427c8948ea077f952f27c2e2920d",
+    "snowball-benchmark-scaling-audit__raw__stage3_compact.parquet": "2c6678c687b48968a9ff8560b9349b3d3ced859ab24693379b6852e91078cc39",
+    "mixed-global_step_0_evals-nvidia_Nemotron-RL-Ultra-Training-Blends.jsonl": "e362a2ca7d0256395a07b773974fd0eff4a3ef2a19502830e4c9e5a94dcc1f6a",
+    "stageE-gsm8k2k_D2_samples.jsonl": "0d5b4423629082f406caf7f1cb61f35cad6712efce5b142b2b1f1525f37f3b0d"
+  }
+}

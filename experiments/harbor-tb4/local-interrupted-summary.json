@@ -1,0 +1,18 @@
+{
+  "status": "user_stopped",
+  "total_model_cost_usd": 0.24426369999999997,
+  "runs": [
+    {
+      "trial": "wal-recovery-ordering__zWJQfzJ",
+      "reward": null,
+      "error": "CancelledError",
+      "cost_usd": 0.15115431999999998
+    },
+    {
+      "trial": "session-window-debug__DZkLYKq",
+      "reward": null,
+      "error": "RateLimitError",
+      "cost_usd": 0.09310938
+    }
+  ]
+}

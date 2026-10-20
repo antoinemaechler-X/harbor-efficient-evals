@@ -1,0 +1,38 @@
+{
+  "bank_identification_interval": [
+    0.5,
+    0.6666666666666666
+  ],
+  "census_mean_if_available": null,
+  "combined_interval": null,
+  "cost": {
+    "expected_cost_from_prior_unique_cache": 20.788784798046844,
+    "expected_unique_units": 5.247966990947575,
+    "interpretation": "prior-cost projection, not a bill or measured real-world saving",
+    "known_observed_cost": 25.2,
+    "n_observations_missing_cost": 0,
+    "unit": "synthetic_units"
+  },
+  "estimate": null,
+  "hoeffding_interval": null,
+  "iid_draw_standard_error_diagnostic": null,
+  "interval_contract": "Fixed budget and frozen iid proposals; bounded fixed bank labels. Not a confidence sequence; do not stop at a favorable prefix or retain only fast completions.",
+  "n_bank_units": 6,
+  "n_cached_duplicate_draws": 6,
+  "n_completed_units": 5,
+  "n_draws": 12,
+  "n_unique_selected": 6,
+  "plan_id": "a588a7beea920dd8a57a7f16e3ba9404ed2d2a511bae0b57e3840b7ce9666bae",
+  "status": "incomplete",
+  "status_counts": {
+    "budget_interrupted": 1,
+    "cancelled": 0,
+    "completed": 5,
+    "integration_error": 0,
+    "timeout": 0
+  },
+  "target": "fixed_task_attempt_bank_mean",
+  "unresolved_units": [
+    "task-5"
+  ]
+}

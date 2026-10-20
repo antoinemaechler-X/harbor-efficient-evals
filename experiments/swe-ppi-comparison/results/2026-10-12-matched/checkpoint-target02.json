@@ -1,0 +1,8 @@
+{
+  "target": "20250227_sweagent-claude-3-7-20250219",
+  "status": "complete",
+  "fit": {
+    "initial_training_bce": 0.8202778179379488,
+    "final_training_bce": 0.16051797913192958
+  }
+}

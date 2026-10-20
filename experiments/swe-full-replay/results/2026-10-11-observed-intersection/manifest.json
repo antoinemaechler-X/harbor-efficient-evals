@@ -1,0 +1,68 @@
+{
+  "created_at_utc": "2026-10-12T02:34:00.257617+00:00",
+  "config": {
+    "outcomes": "/Users/antoinemaechler/Documents/ChatGPT/Agents evaluation - Harbor open-source contribution/experiments/swe-full-replay/results/observed_outcomes.csv",
+    "cohorts": "/Users/antoinemaechler/Documents/ChatGPT/Agents evaluation - Harbor open-source contribution/experiments/swe-full-replay/results/replay_cohorts.json",
+    "output": "/Users/antoinemaechler/Documents/ChatGPT/Agents evaluation - Harbor open-source contribution/experiments/swe-full-replay/results/2026-10-11-observed-intersection",
+    "repetitions": 500,
+    "subbanks": 20,
+    "faq_repetitions": 200,
+    "faq_targets": 5,
+    "skip_faq": true,
+    "faq_cohorts": null,
+    "chronology_exclusions": "/Users/antoinemaechler/Documents/ChatGPT/Agents evaluation - Harbor open-source contribution/experiments/swe-full-replay/results/chronology_exclusions.json",
+    "endpoint": "observed_intersection",
+    "seed": 20261012,
+    "excluded_chronology": [
+      "20240620_sweagent_claude3.5sonnet"
+    ]
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "elapsed_seconds": null,
+  "source_hashes": {
+    "experiments/swe-full-replay/run_replay.py": "60b769f097811303458d4320730345eb8ed6fa623c0bbd179cdf8f2e111fe3ca",
+    "experiments/swe-full-replay/results/observed_outcomes.csv": "0647b81e6c11e5f39a2f4ffa92709b56d460361492dd9300f6991639eeebcb42",
+    "experiments/swe-full-replay/results/replay_cohorts.json": "7a6cca23db0009799df6725915fafb61b56b3a96b91f96c84fd491fc4e0bf266",
+    "experiments/historical-replay/replay.py": "a3b603e637d46624456ddf94fcb42a58ad803c18e826938bf76884a934f9eea2",
+    "experiments/batched-faq-replay/batched_faq.py": "f1bb8935bd7631190042c9b34e2e91def5212fbda069c2f4d31679cf36a27206",
+    "experiments/swe-full-replay/results/chronology_exclusions.json": "beb339c92a36e88fd21af16ef28c99a2977fd891606e7ad23a6728b0d5f7f843",
+    "experiments/swe-full-replay/results/audit.json": "e6ce201a3aae9e2f6a8aafc6a8e41f11588cbfc7e9ff26095e135ec2b91d6aaf",
+    "experiments/swe-full-replay/results/conditions.json": "82796a22386207f8f13d5439f5ca5204e41ed54f2bce948f186cc27b6e29ec90"
+  },
+  "output_hashes": {
+    "summary.json": "f88ae0011f4906be4fdc132f66e79aaa146a81afe40d602b99ff89d85ad5a288",
+    "history_diagnostics.csv": "e6f4299ed161dbc8e835cb8601b5f560da888a3c1aae83c00751c3231b21b169",
+    "exact_variances.csv": "9e7a229fb3e7bf753a5cf18d2e7240db5e9ec9f05b170ce93def77c8da0d1303",
+    "normal_diagnostics.csv": "8e63e284e7e5c5cf84ba6e32d6b31cef292e353fb30c17059602498c6acafaf9",
+    "bank_identity.json": "6edf348c6fcc1f1584651bc165bccdfcefd4a49085039095666aa30d715f197b"
+  },
+  "target": "Fixed recorded resolution on retrospective common observed-status task bank; selected population.",
+  "contracts": [
+    "Target outcome column excluded from predictors and power tuning.",
+    "Earlier-only predictor sensitivity excludes conflicting chronology; submission dates are not training checkpoints.",
+    "Historical predictor and factors frozen for full and random500 banks; each targets its own bank mean.",
+    "SRS samples distinct tasks; FAQ uses with-replacement draws with reused fixed labels.",
+    "Normal intervals are approximate; no live stochastic-success or cost-saving guarantee."
+  ],
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "completion": {
+    "status": "All computations and tables complete; final metadata export recovered after writer failure",
+    "original_export_error": "ValueError: relative CLI source path was not in absolute repository subpath during manifest source hashing, after all CSV and bank identity writes.",
+    "repair": "No measurements rerun or overwritten. Validated complete expected output counts, reconstructed executed runner hash by reversing the sole writer correction, then wrote this missing manifest.",
+    "writer_change": {
+      "old": "str(p.relative_to(ROOT))",
+      "new": "str(p.resolve().relative_to(ROOT))",
+      "executed_runner_sha256": "60b769f097811303458d4320730345eb8ed6fa623c0bbd179cdf8f2e111fe3ca",
+      "corrected_runner_sha256": "23f3e87a540a509a4671430c58a15885751878c274a8bb169af9f75685509976"
+    },
+    "validated_row_counts": {
+      "exact_variances.csv": 4644,
+      "normal_diagnostics.csv": 540,
+      "history_diagnostics.csv": 36
+    },
+    "relative_path_manifest_smoke": "passed with fixed writer",
+    "runtime_note": "Elapsed time was not saved before metadata export failed."
+  }
+}

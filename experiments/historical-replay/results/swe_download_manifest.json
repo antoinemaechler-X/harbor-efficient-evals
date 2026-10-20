@@ -1,0 +1,208 @@
+{
+  "retrieved_utc": "2026-10-12",
+  "revision": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+  "repository": "https://github.com/SWE-bench/experiments",
+  "selection": "All evaluation/verified directories containing _mini-v2.0.0_ at pinned revision",
+  "inventory_url": "https://api.github.com/repos/SWE-bench/experiments/contents/evaluation/verified?ref=40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+  "inventory_sha256": "bc68cf6441d086c5a9f741b0d96a7d836b6ef996f5685e2a609c1b52e515a157",
+  "runs": [
+    "20260217_mini-v2.0.0_claude-4-5-haiku-high",
+    "20260217_mini-v2.0.0_claude-4-5-opus-high",
+    "20260217_mini-v2.0.0_claude-4-5-sonnet-high",
+    "20260217_mini-v2.0.0_claude-4-6-opus",
+    "20260217_mini-v2.0.0_deepseek-3-2-high",
+    "20260217_mini-v2.0.0_gemini-3-flash-high",
+    "20260217_mini-v2.0.0_glm-5-high",
+    "20260217_mini-v2.0.0_gpt-5-2-high",
+    "20260217_mini-v2.0.0_gpt-5-mini",
+    "20260217_mini-v2.0.0_kimi-k2-5-high",
+    "20260217_mini-v2.0.0_minimax-2-5-high",
+    "20260219_mini-v2.0.0_gpt-5-2-codex",
+    "20260226_mini-v2.0.0_gemini-3-pro-high"
+  ],
+  "files": [
+    {
+      "run": "20260217_mini-v2.0.0_claude-4-5-haiku-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_claude-4-5-haiku-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-haiku-high/metadata.yaml",
+      "bytes": 815,
+      "sha256": "bac88a3b1c50cbf8784fe98070fa77e0dd8f2b2809e0b9bee9fb1ed8779cf868"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_claude-4-5-haiku-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_claude-4-5-haiku-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-haiku-high/per_instance_details.json",
+      "bytes": 53125,
+      "sha256": "4104e3cf041d57048ac22bf1ffc0805b154a064dfcbb1c0666647e4613008533"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_claude-4-5-opus-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_claude-4-5-opus-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-opus-high/metadata.yaml",
+      "bytes": 787,
+      "sha256": "65f42343f076d47de2b7fe175469bea9123ea61d033c67bb9c3bbc5f9a508f3f"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_claude-4-5-opus-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_claude-4-5-opus-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-opus-high/per_instance_details.json",
+      "bytes": 52799,
+      "sha256": "e9657d90a145b9b22db233eb8a796d978ef9f8ecb9434570d0d599a635831907"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_claude-4-5-sonnet-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_claude-4-5-sonnet-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-sonnet-high/metadata.yaml",
+      "bytes": 809,
+      "sha256": "a158a82473a28ec37c2639d5d309dbba23cd4f75d22763c9b5e67b4b5830d308"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_claude-4-5-sonnet-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_claude-4-5-sonnet-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-sonnet-high/per_instance_details.json",
+      "bytes": 52885,
+      "sha256": "c7f61049937deafa6327e0d5f17c0baf482751388530530bb9f5d53ce0fbf7cc"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_claude-4-6-opus",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_claude-4-6-opus/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-6-opus/metadata.yaml",
+      "bytes": 826,
+      "sha256": "57c9de0e30a7299338f659f0526e8e6bceb6e4e59e7c5a533528f3b7c3017264"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_claude-4-6-opus",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_claude-4-6-opus/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-6-opus/per_instance_details.json",
+      "bytes": 52805,
+      "sha256": "c669276c9b7c23ffe967df0d7cc9f1f6406001ae02095761ddb2ac067103430d"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_deepseek-3-2-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_deepseek-3-2-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_deepseek-3-2-high/metadata.yaml",
+      "bytes": 766,
+      "sha256": "cc7f67a07a5059e6cd884ef5d000d25b6284845d4bb09253636a885af58cff43"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_deepseek-3-2-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_deepseek-3-2-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_deepseek-3-2-high/per_instance_details.json",
+      "bytes": 53441,
+      "sha256": "5eeebd0aa53aa6234f36380d14141597f7776b32b0ba1a020dc2abaf005b50c1"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_gemini-3-flash-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_gemini-3-flash-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gemini-3-flash-high/metadata.yaml",
+      "bytes": 827,
+      "sha256": "1f0567e39e292e9216cb669def83e6f6a9bd02ee3d9731c4f23cad13ac42816b"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_gemini-3-flash-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_gemini-3-flash-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gemini-3-flash-high/per_instance_details.json",
+      "bytes": 53102,
+      "sha256": "6e49e555537839726c02dbbefd45cdf63bbed8c138eaf349d783381ca0716e33"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_glm-5-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_glm-5-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_glm-5-high/metadata.yaml",
+      "bytes": 684,
+      "sha256": "51caca169f8ea93795ea15d67cdb3c78740612dbc4040a5d30cbf65e0d660013"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_glm-5-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_glm-5-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_glm-5-high/per_instance_details.json",
+      "bytes": 53220,
+      "sha256": "cd139949a7a4044709f28d628c0a6ae9861da3e334033ae736a92a44d1d0a57c"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_gpt-5-2-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_gpt-5-2-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gpt-5-2-high/metadata.yaml",
+      "bytes": 754,
+      "sha256": "969a7c91b351fd0ac9ce47fddec706a9babbc15a84bc2022dd6f138461858d75"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_gpt-5-2-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_gpt-5-2-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gpt-5-2-high/per_instance_details.json",
+      "bytes": 52861,
+      "sha256": "8bac088fcc87374906a207a3cf93e25df715546ace895b3a588cc075f6353fd1"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_gpt-5-mini",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_gpt-5-mini/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gpt-5-mini/metadata.yaml",
+      "bytes": 746,
+      "sha256": "599f40af8d63b5971e73ab8afe1362a4dc8e3a6765b31e46c518d836e3ac1c16"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_gpt-5-mini",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_gpt-5-mini/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gpt-5-mini/per_instance_details.json",
+      "bytes": 52686,
+      "sha256": "b98b3f03cf9fbcf0eaa878ccde6d34a72483149ceb04559c90fd52277cb9d1ae"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_kimi-k2-5-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_kimi-k2-5-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_kimi-k2-5-high/metadata.yaml",
+      "bytes": 762,
+      "sha256": "205dab6b9d0851bc1080baf7af7e845ea95b4908997a29095c6b7bb2c2b70484"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_kimi-k2-5-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_kimi-k2-5-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_kimi-k2-5-high/per_instance_details.json",
+      "bytes": 53298,
+      "sha256": "3794b2c4b853845d97cf89db10f4264a0b27ba75f6b1bbbf1e34ddf6fa8a5c1f"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_minimax-2-5-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_minimax-2-5-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_minimax-2-5-high/metadata.yaml",
+      "bytes": 761,
+      "sha256": "9d11723206b90a1a3dc02b0a3c2c3870e8c487b756c36aff13120ad397e7abbc"
+    },
+    {
+      "run": "20260217_mini-v2.0.0_minimax-2-5-high",
+      "file": "raw/swe-v2/20260217_mini-v2.0.0_minimax-2-5-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_minimax-2-5-high/per_instance_details.json",
+      "bytes": 53456,
+      "sha256": "62a26211006b557f1a31371ee6cf3119be5bdaed43dcce3fe6efedc0912c012c"
+    },
+    {
+      "run": "20260219_mini-v2.0.0_gpt-5-2-codex",
+      "file": "raw/swe-v2/20260219_mini-v2.0.0_gpt-5-2-codex/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260219_mini-v2.0.0_gpt-5-2-codex/metadata.yaml",
+      "bytes": 831,
+      "sha256": "2917707ed49e50c15af7e676aad60051dfa274c2882f2a43db645a01c11ace00"
+    },
+    {
+      "run": "20260219_mini-v2.0.0_gpt-5-2-codex",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260219_mini-v2.0.0_gpt-5-2-codex/per_instance_details.json",
+      "http_status": 404,
+      "file": null,
+      "bytes": 0
+    },
+    {
+      "run": "20260226_mini-v2.0.0_gemini-3-pro-high",
+      "file": "raw/swe-v2/20260226_mini-v2.0.0_gemini-3-pro-high/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260226_mini-v2.0.0_gemini-3-pro-high/metadata.yaml",
+      "bytes": 874,
+      "sha256": "ea89e3be751dad7ecfeb1c535118dd87f2560826455dc3304c384bfd98ec10eb"
+    },
+    {
+      "run": "20260226_mini-v2.0.0_gemini-3-pro-high",
+      "file": "raw/swe-v2/20260226_mini-v2.0.0_gemini-3-pro-high/per_instance_details.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260226_mini-v2.0.0_gemini-3-pro-high/per_instance_details.json",
+      "bytes": 53341,
+      "sha256": "b597f9c833c8a90af39e7e9bd4c68675b1cd863d815670d2a69bbd4136194cd5"
+    }
+  ],
+  "downloaded_bytes": 647261
+}

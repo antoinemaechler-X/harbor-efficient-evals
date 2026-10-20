@@ -1,0 +1,12 @@
+{
+  "seed": 20261011,
+  "repetitions": 2000,
+  "date_local": "2026-10-11",
+  "estimand": "Fixed stored outcome-bank mean; exactly account for known pilot sum and correct remaining bank with independently audited residuals.",
+  "guarantee": "Design unbiased conditional on the pilot; normal intervals remain approximate. Total budget includes all pilot labels.",
+  "variance_note": "Ratios use empirical MSE for pilot methods vs exact frozen-method design variance, not exact pilot-method variance.",
+  "sources": {
+    "experiments/historical-replay/pilot_power_replay.py": "8bcdb69d7915576f02db11a4f14006362e9e693f2c5e64dea25e389bb7f5869c",
+    "experiments/historical-replay/replay.py": "a3b603e637d46624456ddf94fcb42a58ad803c18e826938bf76884a934f9eea2"
+  }
+}

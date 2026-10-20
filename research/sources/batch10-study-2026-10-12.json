@@ -1,0 +1,134 @@
+{
+  "created_at_utc": "2026-10-12T02:53:40.296031+00:00",
+  "status": "completed_offline",
+  "population": 2294,
+  "history_conditions_per_target": 14,
+  "targets": [
+    "20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "20250131_amazon-q-developer-agent-20241202-dev",
+    "20250227_sweagent-claude-3-7-20250219",
+    "20250605_atlassian-rovo-dev",
+    "20251219_sonar-foundation-agent_claude-opus-4-5"
+  ],
+  "budgets": [
+    20,
+    50,
+    100,
+    200,
+    400
+  ],
+  "methods": [
+    "uniform_with_replacement",
+    "frozen_prediction_uniform",
+    "faq_sequential",
+    "faq_batch10_scheduled",
+    "faq_preplanned_initial",
+    "faq_preplanned_scheduled",
+    "faq_batch10_warm10",
+    "faq_batch10_cov4"
+  ],
+  "repetitions": 200,
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "elapsed_replay_seconds": 100.5883643750567,
+  "evaluation_contract": "Same audited saved outcomes, five targets, history splits, factor settings and overlapping-budget seeds as previous full-bank replay. Exploratory regression suite; no untouched-test or fixed original-agent-protocol claim.",
+  "verification": {
+    "unit_tests_passed": {
+      "swe_full_source_design_batch10": 19,
+      "shared_batched_faq": 7,
+      "statistical_audits": 5
+    },
+    "total_unit_tests_passed": 31,
+    "independent_exact_review": {
+      "assignment_paths": 2048,
+      "binary_banks": 4,
+      "adaptive_variants": 3,
+      "maximum_error": 4.5e-16
+    },
+    "unchanged_policy_comparison": {
+      "rows": 50,
+      "policies": 5,
+      "targets": 5,
+      "budgets": [
+        100,
+        400
+      ],
+      "fields_per_row": 7,
+      "maximum_absolute_discrepancy": 1.3444106938820255e-16
+    },
+    "independently_recomputed_plot_metrics": 680,
+    "maximum_plot_discrepancy": 1.2e-16,
+    "independently_recomputed_bound_radii": 40000,
+    "source_output_figure_report_hashes": "all verified",
+    "pdf_pages": 9,
+    "pdf_visual_review": "All nine final pages rendered with Poppler and visually inspected; orphan overflow fixed; readable equations/charts/tables; no clipping."
+  },
+  "runtime": {
+    "replay_python": "3.12.14",
+    "replay_numpy": "2.3.5",
+    "render_numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "render_dependencies": "research/cache/report-python, ignored and separate from experiment runtime"
+  },
+  "results": {
+    "batch10_mean_target_rmse_pp_at400": 1.3594351205484694,
+    "normal_eq9_coverage_at20": 0.767,
+    "normal_eq9_negative_variance_at20": 0.088,
+    "conservative_bound": "Valid under fixed-bank predictable sampling contract, largely vacuous for adaptive FAQ."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/skbwu/efficiently-evaluating-llms/blob/10f05caa56ee553f2a3e31195a7313e13922a71b/faq_final.py",
+      "revision": "10f05caa56ee553f2a3e31195a7313e13922a71b",
+      "local_path": "vendor/efficiently-evaluating-llms/faq_final.py",
+      "sha256": "487339aaf35deacba7a6c83b726ed624f25f914a3490fec96fa81f92acd6dbe7"
+    },
+    {
+      "url": "https://github.com/skbwu/efficiently-evaluating-llms/blob/10f05caa56ee553f2a3e31195a7313e13922a71b/baselines_all.py",
+      "revision": "10f05caa56ee553f2a3e31195a7313e13922a71b",
+      "local_path": "vendor/efficiently-evaluating-llms/baselines_all.py",
+      "sha256": "a4f6ea3394e865127efbaf4640f4db3feae419ce35b2e5eb3fc8ba35101b2ad3"
+    },
+    {
+      "url": "https://github.com/skbwu/efficiently-evaluating-llms/blob/10f05caa56ee553f2a3e31195a7313e13922a71b/Main%20Text%20Figures.ipynb",
+      "revision": "10f05caa56ee553f2a3e31195a7313e13922a71b",
+      "local_path": "vendor/efficiently-evaluating-llms/Main Text Figures.ipynb",
+      "sha256": "fb83b2951f8d9091e23b59ba7a903fd4f64f79e633cb7e632f896214a8393e84"
+    },
+    {
+      "url": "https://github.com/skbwu/efficiently-evaluating-llms/blob/10f05caa56ee553f2a3e31195a7313e13922a71b/cold_start/3.%20Cold-Start%20Initializing%20Factor%20Model%20for%20GPQA%20%28All%29.ipynb",
+      "revision": "10f05caa56ee553f2a3e31195a7313e13922a71b",
+      "local_path": "vendor/efficiently-evaluating-llms/cold_start/3. Cold-Start Initializing Factor Model for GPQA (All).ipynb",
+      "sha256": "346de71d217db8258dca9837e20365fc22ca741c011d30da69de224d339585fe"
+    },
+    {
+      "url": "https://github.com/skbwu/efficiently-evaluating-llms/blob/10f05caa56ee553f2a3e31195a7313e13922a71b/cold_start/8.%20Visualizing%20Results.ipynb",
+      "revision": "10f05caa56ee553f2a3e31195a7313e13922a71b",
+      "local_path": "vendor/efficiently-evaluating-llms/cold_start/8. Visualizing Results.ipynb",
+      "sha256": "9d2a61c33859e3c5edf8f5016b2742ec2dd6e1c69765d9d32fd3ce5ceacd240c"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.20251v3",
+      "version": "v3",
+      "role": "FAQ paper; earlier cached hashes in research/sources/faq-ppi-exploration-2026-10-11.json"
+    },
+    {
+      "url": "https://arxiv.org/html/1808.03204v5#S2",
+      "version": "v5",
+      "role": "Exponential-supermartingale framework, Section2; web text inspected; our fixed-lambda proof recorded in faq-oracle-check section9",
+      "sha256": null
+    }
+  ],
+  "artifact_hashes": {
+    "experiments/swe-full-replay/results/2026-10-12-batch10-study/planned_manifest.json": "b4d98ed91fba183791c2be5e4e2c9fbbd56e45c2a021a099477d0840644ad02d",
+    "experiments/swe-full-replay/results/2026-10-12-batch10-study/completion.json": "7525cfcb8167a2de4a323b1cf8aa1cfe77fecab21967fba42e2ff9c2d8efa955",
+    "experiments/swe-full-replay/figures/2026-10-12-batch10/figure_manifest.json": "660f7ad959158af8fc8a6ee0e064ad374ef3cfcd11aebe5b674951d0f2577a6b",
+    "experiments/swe-full-replay/PAPER_PLOT_PROTOCOL.md": "278eab86610479fbdd33c093bebea683192621b674b45deb4c30820cd55135f2",
+    "experiments/swe-full-replay/batch10_study.py": "49565489443f262bbdfefbc7acd3b702add1040642bcc1a4515104b9a922222d",
+    "experiments/swe-full-replay/test_batch10_study.py": "d536dd33e201fd7040d03a0fa03a360623da1c0a054db9d9b05093627ffe0c90",
+    "experiments/swe-full-replay/build_figures.py": "c1e0f41b417e530f99dcf91b88817387231036348f2bfe29ac276a9f1e1e0b92",
+    "experiments/swe-full-replay/build_report.py": "d3441c3274028a9129c73dcab6db86594247051cfb02835a1df02631d75c591d",
+    "output/pdf/batch-faq-agentic-evaluation-report.pdf": "a84c3007233754bdaf810d3893aae6f43b8b9c942e30e891cf323bfd3040f570",
+    "output/pdf/batch-faq-agentic-evaluation-report.provenance.json": "15cbbb0a346167bf3e778a426b96bde34ef8c41e813b169e8502babcb4efeddb"
+  }
+}

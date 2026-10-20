@@ -1,0 +1,20 @@
+[Unit]
+Description=Budget-guarded native Harbor TB4 Luna Codex evaluation
+After=docker.service network-online.target
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/harbor-luna-repeat
+EnvironmentFile=/etc/harbor/openrouter.env
+ExecStart=/usr/bin/python3 /opt/harbor-luna-repeat/run_cloud.py
+ExecStopPost=/usr/sbin/shutdown -h +2
+TimeoutStartSec=infinity
+TimeoutStopSec=90
+KillMode=mixed
+StandardOutput=append:/opt/harbor-luna-repeat/results/runner.log
+StandardError=append:/opt/harbor-luna-repeat/results/runner.log
+
+[Install]
+WantedBy=multi-user.target

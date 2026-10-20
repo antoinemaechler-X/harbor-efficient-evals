@@ -1,0 +1,120 @@
+{
+  "audited_at_utc": "2026-10-09T19:12:51.213574+00:00",
+  "submission": {
+    "url": "https://github.com/harbor-framework/terminal-bench/blob/6e0a162ac28f078a8082ddfe7cd77134c5c3166f/leaderboard/submissions/2026-09-30-openai-gpt-6-luna-max-codex.json",
+    "sha256": "f063aee31d6599b95ebe37341071bc625bf042362b45590db4cc50efbb5cb8a8",
+    "same_as_prior_local_copy": true,
+    "same_as_pinned_commit": true,
+    "published_commit": "6e0a162ac28f078a8082ddfe7cd77134c5c3166f",
+    "merged_at": "2026-10-06T06:58:07Z",
+    "merged_pr": 2166,
+    "source_pr": 2160,
+    "source_pr_author": "scvance",
+    "model_name": "openai/gpt-6-luna",
+    "agent_version": "0.159.0",
+    "reasoning_effort": "max",
+    "successes": 54,
+    "trials": 330,
+    "tasks": 66,
+    "trials_per_task": 5,
+    "accuracy_percent": 16.36,
+    "ci95_half_width_reported": 2.72,
+    "disqualified_trials": 0
+  },
+  "hub": {
+    "job_id": "38bcca13-9ed9-5cf2-a864-d777ae4c76d1",
+    "original_job_id": "1b09c1f6-6b83-4ec8-8016-fe04e6683e9e",
+    "run_started_at": "2026-09-29T17:34:03.742843+00:00",
+    "run_finished_at": "2026-09-30T05:15:39.167725+00:00",
+    "scored_ids_exactly_match_submission": true,
+    "scored_reward_counts": {
+      "1": 54,
+      "0": 275,
+      "null": 1
+    },
+    "missing_reward_trial": "49d04bed-3ef2-5d20-a782-ca29f24b7320",
+    "missing_reward_task": "distributed-dedup",
+    "missing_reward_exception": "VerifierTimeoutError",
+    "hub_mean_denominator": 329,
+    "leaderboard_denominator": 330,
+    "replaced_attempts": 70,
+    "physical_executions": 400,
+    "replacement_error_types": {
+      "ApiUsageLimitError": 60,
+      "AgentSetupTimeoutError": 7,
+      "RemoteSandboxOperationError": 2,
+      "hosted_container_exit_135": 1
+    },
+    "final_error_counts": {
+      "AgentTimeoutError": 2,
+      "NonZeroAgentExitCodeError": 2,
+      "VerifierTimeoutError": 1
+    },
+    "attempt_selection": "latest scored per logical trial, not best reward; all 70 earlier attempts is_scored=false",
+    "retry_mechanism": "Unverified automatic versus manual/hosted relaunch. Published retry exclude_exceptions contains ApiUsageLimitError although 60 replaced executions bear that type.",
+    "retry_configuration": {
+      "max_retries": 3,
+      "note": "Full include/exclude configuration is in job-initial-data.json; do not infer every historical replacement followed this current config."
+    }
+  },
+  "dataset": {
+    "tag": "terminal-bench/terminal-bench@4.0.0",
+    "revision": 4,
+    "digest": "sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+    "legacy_version_field": "3.0.1",
+    "published_at": "2026-08-26T13:41:09.018468+00:00",
+    "tag_matches_official_run_digest": true,
+    "selected15_tasks_match_package_refs": true,
+    "selected_task_archive_files_verified": 644,
+    "files_missing": 0,
+    "files_different": 0,
+    "extra_local_files": 0,
+    "cached_pinned_images_verified": 30,
+    "pinned_images_total": 30
+  },
+  "selected_previous_ten": {
+    "passes": 7,
+    "trials": 50,
+    "replaced_attempts": 10,
+    "official_final_errors": 1,
+    "individual_rates": {
+      "bun-sourcemap-leak": "0/5",
+      "embedding-drift-monitor": "0/5",
+      "nextjs-performance": "0/5",
+      "production-planning": "0/5",
+      "react-lead-form": "4/5",
+      "risk-scorer-replay": "2/5",
+      "rs-archive-clone": "1/5",
+      "session-window-debug": "0/5",
+      "vllm-deepseek-streaming": "0/5",
+      "wal-recovery-ordering": "0/5"
+    }
+  },
+  "selected_easy_five": {
+    "passes": 23,
+    "trials": 25,
+    "replaced_attempts": 8,
+    "individual_rates": {
+      "coq-block-bound": "5/5",
+      "fin-saccr-rwa": "4/5",
+      "freecad-platform-drawing": "4/5",
+      "layout-config-recreation2": "5/5",
+      "mp-checkpoint-consolidation": "5/5"
+    }
+  },
+  "comparability": {
+    "task_data_and_pinned_image_configuration": "strongly verified",
+    "agent_prompt_and_context": "one official React session publicly available and compared by integration agent",
+    "official_environment": "Modal SupervisorEnvironment in sampled actual trial lock; local Docker differs",
+    "provider_identity": "official declares openai plus credential_mode direct and no override; actual wire hostname, backend deployment and equivalence to OpenRouter unobserved",
+    "official_harbor_version": "not established in fetched trial artifacts",
+    "selected_task_bias": "easy tasks selected for strong official outcomes; repeat3 selected because nonzero official outcomes. No aggregate leaderboard comparison justified. Official per-task n=5 remains imprecise.",
+    "official_api_endpoint": "Not directly observed in fetched public traces. openai and credential_mode direct are declared metadata/configuration, not cryptographic proof of backend."
+  },
+  "cautions": [
+    "Public metadata date 2026-09-22 and filename date 2026-09-30 are not Git publication time.",
+    "n_attempts=5 means five logical independent attempts per task; retry n_attempts in Hub trial rows is physical execution count for each logical attempt.",
+    "Current tag resolution alone is insufficient for historical identity; actual local task digests and official pinned dataset establish identity here.",
+    "No secret auth files or credential values fetched; only public non-secret result artifacts."
+  ]
+}

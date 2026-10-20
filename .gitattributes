@@ -1,0 +1,8 @@
+# Evidence manifests hash exact file bytes, including source files and CSVs.
+# Preserve those bytes on every platform rather than converting line endings.
+* -text
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.gz binary
+*.npz binary
+*.pdf binary
+*.png binary

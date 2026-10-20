@@ -1,0 +1,701 @@
+[
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/bun-sourcemap-leak__nxXdw9e/agent/sessions/2026/10/09/rollout-2026-10-09T09-24-17-01a11ffa-4343-7823-833e-52d812147f36.jsonl",
+    "trial": "bun-sourcemap-leak__nxXdw9e",
+    "metadata": {
+      "id": "01a11ffa-4343-7823-833e-52d812147f36",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 15
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 111,
+      "token_count": 16,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 2578,
+        "text_sha256": "48524392be65b45b3bdea9454b1d9a6a1e65879df06540e50aa5c3bbd9e32195",
+        "start": "Fix the Bun/TypeScript app's production release pipeline, which currently leaks "
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/embedding-drift-monitor__yBChP7w/agent/sessions/2026/10/09/rollout-2026-10-09T09-24-19-01a11ffa-4c73-7be3-aa8c-2f1ee4b6b70a.jsonl",
+    "trial": "embedding-drift-monitor__yBChP7w",
+    "metadata": {
+      "id": "01a11ffa-4c73-7be3-aa8c-2f1ee4b6b70a",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 21
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 105,
+      "token_count": 22,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 744,
+        "text_sha256": "d4f21b68bc1110420b92696fc284f293ee86460c7f1b976cdeb6a8ba322c2b93",
+        "start": "The embedding drift monitor at `/app/drift_monitor/` compares incoming embedding"
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/nextjs-performance__ZNm4EUe/agent/sessions/2026/10/09/rollout-2026-10-09T09-31-51-01a12001-30d1-7022-be3e-ece21a9f2a16.jsonl",
+    "trial": "nextjs-performance__ZNm4EUe",
+    "metadata": {
+      "id": "01a12001-30d1-7022-be3e-ece21a9f2a16",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 52
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 209,
+      "token_count": 53,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 1002,
+        "text_sha256": "b538e182cc473922015ae532d4a39c9335ea9de7274408d6ed9437cb19753085",
+        "start": "Improve the performance and responsiveness of the warehouse web app in `/app`.\n\n"
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/production-planning__iFQE4om/agent/sessions/2026/10/09/rollout-2026-10-09T09-33-54-01a12003-114d-7283-8189-d891198ccc8e.jsonl",
+    "trial": "production-planning__iFQE4om",
+    "metadata": {
+      "id": "01a12003-114d-7283-8189-d891198ccc8e",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 22
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 260,
+      "token_count": 23,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 2844,
+        "text_sha256": "27484dcd10cd4513faf70ad4c7e43fe1a94659bb360d35f4ac64fb1f0d60193d",
+        "start": "Use the documentation in `/app/data/README_DBGW.md` and the configuration in `/a"
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/react-lead-form__hrnVVaG/agent/sessions/2026/10/09/rollout-2026-10-09T09-22-17-01a11ff8-708d-7103-972d-e1c551134c66.jsonl",
+    "trial": "react-lead-form__hrnVVaG",
+    "metadata": {
+      "id": "01a11ff8-708d-7103-972d-e1c551134c66",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 57
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 255,
+      "token_count": 59,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 3405,
+        "text_sha256": "a641eb2dc96bcc40e3465d93367329dcd069c6a66b0768c5b12c85e569afb461",
+        "start": "The React and TypeScript intake app in `/app` has a broken, shared submission wo"
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/risk-scorer-replay__HGpoGPa/agent/sessions/2026/10/09/rollout-2026-10-09T09-32-32-01a12001-d030-7543-bbde-f109457f25f4.jsonl",
+    "trial": "risk-scorer-replay__HGpoGPa",
+    "metadata": {
+      "id": "01a12001-d030-7543-bbde-f109457f25f4",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 60
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 453,
+      "token_count": 60,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 2197,
+        "text_sha256": "27178a5409547573e519707a89c0a8a28f9eaeb7801f6ca4fa23202de0350483",
+        "start": "You are working in a model-risk migration workspace in `/app`. The command `/app"
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/rs-archive-clone__AgkJjyb/agent/sessions/2026/10/09/rollout-2026-10-09T09-40-45-01a12009-561f-7a72-8eaf-4b570fd06253.jsonl",
+    "trial": "rs-archive-clone__AgkJjyb",
+    "metadata": {
+      "id": "01a12009-561f-7a72-8eaf-4b570fd06253",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 132
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 514,
+      "token_count": 132,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 327,
+        "text_sha256": "f8cdd93fd39513e53ee3ef30ce93bcb54cc3f90f247deaafe07ca8ef9cf95413",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>sh</shell>\n  <current_date>2026"
+      },
+      {
+        "line": 9,
+        "text_length": 2243,
+        "text_sha256": "013c166239a56569fba9d72613e3b9804388cf006b08cb592d5b4be761448aab",
+        "start": "Implement `/app/archive-clone`, a single-file script that behaves exactly the sa"
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/session-window-debug__cnWL3GS/agent/sessions/2026/10/09/rollout-2026-10-09T09-24-28-01a11ffa-6ed1-76d2-ab77-2a7f4eebd2bb.jsonl",
+    "trial": "session-window-debug__cnWL3GS",
+    "metadata": {
+      "id": "01a11ffa-6ed1-76d2-ab77-2a7f4eebd2bb",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 15
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 121,
+      "token_count": 16,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 937,
+        "text_sha256": "eeb8079a151c0f1f2c4f1e1b5bbbfbfa10af68d126b249e2af186a57c7fa725e",
+        "start": "A session window processor at `/app/app/` is not working correctly. The processo"
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/vllm-deepseek-streaming__b9PxUzV/agent/sessions/2026/10/09/rollout-2026-10-09T09-34-06-01a12003-41be-74c2-9f3b-519177103612.jsonl",
+    "trial": "vllm-deepseek-streaming__b9PxUzV",
+    "metadata": {
+      "id": "01a12003-41be-74c2-9f3b-519177103612",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app/vllm",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 34
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 135,
+      "token_count": 35,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 339,
+        "text_sha256": "a471ad86ef2423bc936be8ff396b5cf426656a8861f2c040e6cefc1c83519723",
+        "start": "<environment_context>\n  <cwd>/app/vllm</cwd>\n  <shell>bash</shell>\n  <current_da"
+      },
+      {
+        "line": 9,
+        "text_length": 409,
+        "text_sha256": "4aeacc6319cce0b0c5d7a4cd2864abf316dc9a5baae88956b8dfe176ed773793",
+        "start": "We recently migrated our agents to DeepSeek-R1 served via vllm. However, the cli"
+      }
+    ]
+  },
+  {
+    "root": "luna-cloud",
+    "file": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/wal-recovery-ordering__a9f6L5A/agent/sessions/2026/10/09/rollout-2026-10-09T09-24-14-01a11ffa-3633-7f13-a497-bd50c71a5970.jsonl",
+    "trial": "wal-recovery-ordering__a9f6L5A",
+    "metadata": {
+      "id": "01a11ffa-3633-7f13-a497-bd50c71a5970",
+      "cli_version": "0.159.0",
+      "model_provider": "openai",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 12
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 81,
+      "token_count": 13,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 3279,
+        "text_sha256": "e2c07dffa2ca51e6970635fa10d488423a96d1f31bce279c1e3ecf6cc23ade67",
+        "start": "Repair the WAL-backed storage implementation under `/app/`.\n\nThe verifier import"
+      }
+    ]
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "file": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/agent/sessions/2026/10/09/rollout-2026-10-09T16-12-19-01a1216f-d52e-7551-ba44-e14fd897717c.jsonl",
+    "trial": "coq-block-bound__7wrqs4o",
+    "metadata": {
+      "id": "01a1216f-d52e-7551-ba44-e14fd897717c",
+      "cli_version": "0.159.0",
+      "model_provider": "openrouter",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [
+      {
+        "line": 1099,
+        "timestamp": "2026-10-09T16:50:14.181Z",
+        "window_number": 1,
+        "later_tool_calls": 416
+      },
+      {
+        "line": 2239,
+        "timestamp": "2026-10-09T17:28:48.792Z",
+        "window_number": 2,
+        "later_tool_calls": 384
+      },
+      {
+        "line": 5077,
+        "timestamp": "2026-10-09T18:16:02.177Z",
+        "window_number": 3,
+        "later_tool_calls": 56
+      }
+    ],
+    "tool_calls": {
+      "exec": 447
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 2085,
+      "token_count": 457,
+      "thread_settings_applied": 3,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 856,
+        "text_sha256": "f4b1d0b73a3add6688318e1f732703b5099dc844910cd88de420ed3b2ec88226",
+        "start": "A Coq project is at `/app/`. The file `/app/Main.v` declares an abstract type `T"
+      }
+    ]
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "file": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-36-01a12161-6f73-74e3-9215-afa623cd8034.jsonl",
+    "trial": "fin-saccr-rwa__jZaz7Ey",
+    "metadata": {
+      "id": "01a12161-6f73-74e3-9215-afa623cd8034",
+      "cli_version": "0.159.0",
+      "model_provider": "openrouter",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 19
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 164,
+      "token_count": 20,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 3466,
+        "text_sha256": "6978bfebf8924457f1005b8e1bf1264007334b5f6741e116535416d8c2455b70",
+        "start": "I run counterparty-credit-risk capital on our trading book and I need a clean SA"
+      }
+    ]
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "file": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/sessions/2026/10/09/rollout-2026-10-09T16-49-29-01a12191-da90-7110-b701-859bfb1fc6db.jsonl",
+    "trial": "freecad-platform-drawing__7X6stfS",
+    "metadata": {
+      "id": "01a12191-da90-7110-b701-859bfb1fc6db",
+      "cli_version": "0.159.0",
+      "model_provider": "openrouter",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 17
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 109,
+      "token_count": 18,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 692,
+        "text_sha256": "157b5310eca6c18db530692f1e1ec892bb59a6551f7829316a0daa85c2621717",
+        "start": "Write a FreeCAD Python script at /app/build_part.py that saves the part shown in"
+      }
+    ]
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "file": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-22-01a12161-39b1-7093-92f4-1c67c6cb100b.jsonl",
+    "trial": "layout-config-recreation2__9rJytTy",
+    "metadata": {
+      "id": "01a12161-39b1-7093-92f4-1c67c6cb100b",
+      "cli_version": "0.159.0",
+      "model_provider": "openrouter",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [
+      {
+        "line": 1165,
+        "timestamp": "2026-10-09T16:34:48.235Z",
+        "window_number": 1,
+        "later_tool_calls": 85
+      }
+    ],
+    "tool_calls": {
+      "exec": 165
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 923,
+      "token_count": 169,
+      "thread_settings_applied": 1,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 2219,
+        "text_sha256": "5f3b38e66383c0547c31f6f850651cbe20401ba422b20bfaf9655ceefd801ee0",
+        "start": "`/app/data/layout.png` is a graphic design assembled from image elements in `/ap"
+      }
+    ]
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "file": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-04-01a12160-f23d-7ce3-a417-07456c4304c3.jsonl",
+    "trial": "mp-checkpoint-consolidation__qm4eK8i",
+    "metadata": {
+      "id": "01a12160-f23d-7ce3-a417-07456c4304c3",
+      "cli_version": "0.159.0",
+      "model_provider": "openrouter",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [
+      {
+        "line": 983,
+        "timestamp": "2026-10-09T16:29:01.529Z",
+        "window_number": 1,
+        "later_tool_calls": 42
+      }
+    ],
+    "tool_calls": {
+      "exec": 103
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 605,
+      "token_count": 107,
+      "thread_settings_applied": 1,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 1301,
+        "text_sha256": "00331ae42776231ad409a76ad972b635ab8804d81c597fdaadb05a16cde93fd6",
+        "start": "A team trained a GPT-style MoE model using a modified Megatron-LM fork with 4-wa"
+      }
+    ]
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "file": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/agent/sessions/2026/10/09/rollout-2026-10-09T18-24-06-01a121e8-79e1-7bf1-8c84-85818fa53a57.jsonl",
+    "trial": "react-lead-form__JzjyFtN",
+    "metadata": {
+      "id": "01a121e8-79e1-7bf1-8c84-85818fa53a57",
+      "cli_version": "0.159.0",
+      "model_provider": "openrouter",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 47
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 272,
+      "token_count": 48,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 3405,
+        "text_sha256": "a641eb2dc96bcc40e3465d93367329dcd069c6a66b0768c5b12c85e569afb461",
+        "start": "The React and TypeScript intake app in `/app` has a broken, shared submission wo"
+      }
+    ]
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "file": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/agent/sessions/2026/10/09/rollout-2026-10-09T18-41-52-01a121f8-c094-7711-a431-66d20010bd94.jsonl",
+    "trial": "react-lead-form__pjGVMe6",
+    "metadata": {
+      "id": "01a121f8-c094-7711-a431-66d20010bd94",
+      "cli_version": "0.159.0",
+      "model_provider": "openrouter",
+      "cwd": "/app",
+      "base_instructions_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none"
+    },
+    "compactions": [],
+    "tool_calls": {
+      "exec": 58
+    },
+    "event_types": {
+      "task_started": 1,
+      "item_completed": 254,
+      "token_count": 59,
+      "task_complete": 1
+    },
+    "user_messages": [
+      {
+        "line": 6,
+        "text_length": 329,
+        "text_sha256": "d9c8538567aaaf364ad83a1dd783f38511fa8af2f1d4cbfa2ecef1b30e1f92eb",
+        "start": "<environment_context>\n  <cwd>/app</cwd>\n  <shell>bash</shell>\n  <current_date>20"
+      },
+      {
+        "line": 9,
+        "text_length": 3405,
+        "text_sha256": "a641eb2dc96bcc40e3465d93367329dcd069c6a66b0768c5b12c85e569afb461",
+        "start": "The React and TypeScript intake app in `/app` has a broken, shared submission wo"
+      }
+    ]
+  }
+]

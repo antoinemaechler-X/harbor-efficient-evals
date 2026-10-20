@@ -1,0 +1,438 @@
+{
+  "source_job_url": "https://hub.harborframework.com/jobs/38bcca13-9ed9-5cf2-a864-d777ae4c76d1",
+  "source_submission_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-09-30-openai-gpt-6-luna-max-codex.json",
+  "retrieved_date": "2026-10-09",
+  "method": "Public get_job_tasks and get_job_trials endpoints; all 50 trial IDs checked against exact published submission.",
+  "tasks": [
+    {
+      "task": "bun-sourcemap-leak",
+      "official_passes": 0,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "f117d5cb-6379-5337-bd40-8688939ee59f",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "57434dfa-e189-564b-afa2-c501e57325ac",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "3798688f-1470-5655-a265-222e69c58b45",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "bbc9883b-0f8f-5fdc-ae52-acaf837a0135",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "4b0ed0bf-3bee-53a7-8b94-ed7bd285ee82",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "embedding-drift-monitor",
+      "official_passes": 0,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "63f4bd51-18b5-5662-bb0f-59899eee45a1",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "401e0670-06b7-5bbf-b302-07f2fab08400",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "2e4f6560-78f8-5c64-8789-19bc767948ab",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "08a03f5f-2569-5b61-bf39-a58fdf90a7c3",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "0ab96215-972c-5c0b-9fbb-9ed93e312bec",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "nextjs-performance",
+      "official_passes": 0,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "20088dd8-e967-5850-b3bd-48a6324006ae",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "1e186b10-e7dd-5760-a7e1-a7f5a230b0bc",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "521c2212-dcdb-5a8a-922e-185e649b69e9",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "d84be7c8-d534-5bc2-a889-a1138d4eadad",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "d37ada2d-5c2f-5c1a-b168-3bfe00460954",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "production-planning",
+      "official_passes": 0,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "f06a08a1-8115-5147-98c3-d7927a1ed07a",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "5e4ba17d-4879-5b33-92b0-5b9c0bb29ba7",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "e1765932-13d9-5642-a4ac-1a79591ed9de",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "4a653751-3b34-5153-88ee-4765f86483da",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "9cc7fc38-c971-52c6-aec5-6e336253e2e2",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "react-lead-form",
+      "official_passes": 4,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "782b05ed-03b6-51f1-a9f1-634d7770b441",
+          "reward": 1,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "c14290dc-be1d-5ba0-b339-fa989cf4cc78",
+          "reward": 1,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "ad18b332-af80-5126-ba30-97e40d88674b",
+          "reward": 1,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "3e1c2389-ea59-5674-9df4-60e197672dd8",
+          "reward": 1,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "1124089d-99e9-5b15-9c9a-b3607833ff72",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "risk-scorer-replay",
+      "official_passes": 2,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "84f90188-de42-5b1f-85ac-e223dc7e05a3",
+          "reward": 1,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "5de7c6e1-ba61-51e9-8293-538337a9bd40",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "b348b891-4c95-5e87-b7fc-618d95460c3c",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "aacc3225-5f77-5e25-9567-e8cc88792bf5",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "8d6409a5-6286-59b2-8446-92447eddff76",
+          "reward": 1,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "rs-archive-clone",
+      "official_passes": 1,
+      "official_trials": 5,
+      "official_errors": 1,
+      "trials": [
+        {
+          "id": "b31e13c9-12e4-5f69-a61a-7f5d8a297d1f",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "eef3ed46-a7ee-56bb-8634-ef2104257d13",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "06299613-6dcf-5d6b-8994-ac9b37fe5904",
+          "reward": 1,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "5741fc54-5a1a-54ed-88fd-be5cbaeb3fdc",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "ba456854-addd-536a-98cf-bb51fdf27045",
+          "reward": 0,
+          "error_type": "NonZeroAgentExitCodeError",
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "session-window-debug",
+      "official_passes": 0,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "e31d5061-f063-556f-bc1d-ef0cfe41c657",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "d46f51da-a839-55f3-a440-d5a1b66e6132",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "ea1e07d0-4e63-5e5d-b6a1-4968e8cf766e",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "63a4088b-a90c-5bad-a71f-1571d72d0152",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "ce67d48e-ec7d-5b05-bb6f-e29d0f968583",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "vllm-deepseek-streaming",
+      "official_passes": 0,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "f16194c2-1e6f-578a-997b-11bd3aae7aed",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "1ae42c96-1933-59a8-af6f-6654cf4dc6e6",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "4a490af0-4090-583d-ab14-07d5a0eabf55",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "5dcf7340-b89c-5435-ab8d-83befd95d98a",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "feb72461-5790-54d5-86ac-4d7a399c3671",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    },
+    {
+      "task": "wal-recovery-ordering",
+      "official_passes": 0,
+      "official_trials": 5,
+      "official_errors": 0,
+      "trials": [
+        {
+          "id": "68823aad-3c9e-5701-a722-acd52b92c69d",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "125f577d-6266-5f62-9f65-3f6f50044595",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "f3372cfe-42aa-5fec-98e1-8a0f29bcce97",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "c8a86c78-b46c-5377-b72d-8c1014572e6f",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        },
+        {
+          "id": "3df09c1d-0706-5dae-8b9b-2a9bfd8d9734",
+          "reward": 0,
+          "error_type": null,
+          "agent_version": "0.159.0",
+          "model_name": "gpt-6-luna"
+        }
+      ]
+    }
+  ]
+}

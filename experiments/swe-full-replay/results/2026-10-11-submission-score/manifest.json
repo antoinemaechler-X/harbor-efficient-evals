@@ -1,0 +1,74 @@
+{
+  "created_at_utc": "2026-10-12T02:34:00.245346+00:00",
+  "config": {
+    "outcomes": "/Users/antoinemaechler/Documents/ChatGPT/Agents evaluation - Harbor open-source contribution/experiments/swe-full-replay/results/outcomes.csv",
+    "cohorts": "/Users/antoinemaechler/Documents/ChatGPT/Agents evaluation - Harbor open-source contribution/experiments/swe-full-replay/results/replay_cohorts.json",
+    "output": "/Users/antoinemaechler/Documents/ChatGPT/Agents evaluation - Harbor open-source contribution/experiments/swe-full-replay/results/2026-10-11-submission-score",
+    "repetitions": 1000,
+    "subbanks": 20,
+    "faq_repetitions": 200,
+    "faq_targets": 5,
+    "skip_faq": false,
+    "faq_cohorts": [
+      "declared_single_attempt"
+    ],
+    "chronology_exclusions": "/Users/antoinemaechler/Documents/ChatGPT/Agents evaluation - Harbor open-source contribution/experiments/swe-full-replay/results/chronology_exclusions.json",
+    "endpoint": "submission_score",
+    "seed": 20261012,
+    "excluded_chronology": [
+      "20240620_sweagent_claude3.5sonnet"
+    ]
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "elapsed_seconds": null,
+  "source_hashes": {
+    "experiments/swe-full-replay/run_replay.py": "60b769f097811303458d4320730345eb8ed6fa623c0bbd179cdf8f2e111fe3ca",
+    "experiments/swe-full-replay/results/outcomes.csv": "351943cbddfd695d67c132a755f0b7dbb9a341caf84caf02654e69f22d90e0c4",
+    "experiments/swe-full-replay/results/replay_cohorts.json": "7a6cca23db0009799df6725915fafb61b56b3a96b91f96c84fd491fc4e0bf266",
+    "experiments/historical-replay/replay.py": "a3b603e637d46624456ddf94fcb42a58ad803c18e826938bf76884a934f9eea2",
+    "experiments/batched-faq-replay/batched_faq.py": "f1bb8935bd7631190042c9b34e2e91def5212fbda069c2f4d31679cf36a27206",
+    "experiments/swe-full-replay/results/chronology_exclusions.json": "beb339c92a36e88fd21af16ef28c99a2977fd891606e7ad23a6728b0d5f7f843",
+    "experiments/swe-full-replay/results/audit.json": "e6ce201a3aae9e2f6a8aafc6a8e41f11588cbfc7e9ff26095e135ec2b91d6aaf",
+    "experiments/swe-full-replay/results/conditions.json": "82796a22386207f8f13d5439f5ca5204e41ed54f2bce948f186cc27b6e29ec90"
+  },
+  "output_hashes": {
+    "summary.json": "14052bc6bae0ad946d89afc2bfba5f2bdc39d2c4dc29b40079c8fbad4f491eb2",
+    "history_diagnostics.csv": "b5a88f46b867e6afa1805e2e5f759dae4af1b9d3ee85119b6248b6e13fa1ccff",
+    "factor_fits.csv": "79ba85ad97b6071dee736e91d1fb88afc5c0afd6ef1d1c174196b449a7f42065",
+    "exact_variances.csv": "43657977a5f7bf4bdb86bba1b9841bdeaabad818fb31b1c367e01e05e74f30f7",
+    "normal_diagnostics.csv": "5fb7942228452bb87b092f334f185553fb4dd29391e6a53333f51c66d058893d",
+    "bank_identity.json": "d1da70b62253dd25bf1e2006381cedfd65a2e078ed7b92b2bd7bb8efe3f7b181",
+    "faq_metrics.csv": "448951d2ce91aa77ce486ea876bce2e028a1061667a6f5ecbb35dedb6bbb4910"
+  },
+  "target": "Fixed recorded full-denominator submission resolution; official scoring includes nonresolution of missing/error cases.",
+  "contracts": [
+    "Target outcome column excluded from predictors and power tuning.",
+    "Earlier-only predictor sensitivity excludes conflicting chronology; submission dates are not training checkpoints.",
+    "Historical predictor and factors frozen for full and random500 banks; each targets its own bank mean.",
+    "SRS samples distinct tasks; FAQ uses with-replacement draws with reused fixed labels.",
+    "Normal intervals are approximate; no live stochastic-success or cost-saving guarantee."
+  ],
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "completion": {
+    "status": "All computations and tables complete; final metadata export recovered after writer failure",
+    "original_export_error": "ValueError: relative CLI source path was not in absolute repository subpath during manifest source hashing, after all CSV and bank identity writes.",
+    "repair": "No measurements rerun or overwritten. Validated complete expected output counts, reconstructed executed runner hash by reversing the sole writer correction, then wrote this missing manifest.",
+    "writer_change": {
+      "old": "str(p.relative_to(ROOT))",
+      "new": "str(p.resolve().relative_to(ROOT))",
+      "executed_runner_sha256": "60b769f097811303458d4320730345eb8ed6fa623c0bbd179cdf8f2e111fe3ca",
+      "corrected_runner_sha256": "23f3e87a540a509a4671430c58a15885751878c274a8bb169af9f75685509976"
+    },
+    "validated_row_counts": {
+      "exact_variances.csv": 4644,
+      "normal_diagnostics.csv": 540,
+      "history_diagnostics.csv": 36,
+      "faq_metrics.csv": 120,
+      "factor_fits.csv": 5
+    },
+    "relative_path_manifest_smoke": "passed with fixed writer",
+    "runtime_note": "Elapsed time was not saved before metadata export failed."
+  }
+}

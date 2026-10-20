@@ -1,0 +1,94 @@
+{
+  "audit_date": "2026-10-12",
+  "status": "data audit complete; no FAQ or model inference run",
+  "benchmark_version": "DeepSWE v1.1",
+  "leaderboard_generated_at": "2026-09-22T06:27:15.860279+00:00",
+  "counts": {
+    "tasks": 113,
+    "trials": 31617,
+    "configurations": 70,
+    "models": 28,
+    "scored_trials": 31462,
+    "excluded_trials": 155,
+    "complete_four_configurations": 37,
+    "complete_four_models": 22,
+    "raw_reward_complete_configurations": 34
+  },
+  "official_leaderboard_matches": 70,
+  "sources": [
+    {
+      "url": "https://deepswe.datacurve.ai/artifacts/v1.1/trials.json",
+      "sha256": "310cb428fe8914cff21b8edcb0b17256884efca55666bd6d6646d223c77d2ce6",
+      "bytes": 51023870
+    },
+    {
+      "url": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+      "sha256": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
+      "bytes": 94758
+    },
+    {
+      "url": "https://api.github.com/repos/datacurve-ai/deep-swe/git/trees/0b9fabbb63b9104d678fe965e1632f2dd9eaa2ea?recursive=1",
+      "revision": "0b9fabbb63b9104d678fe965e1632f2dd9eaa2ea",
+      "sha256": "0320b5633f056a9bed7bc26e63306123f5bd35339be86096bbc751e96dcc46de",
+      "bytes": 414478
+    }
+  ],
+  "extractor_sha256": "a5d027d6cb94556ddce37bf87451bb5fdbe4784dbe63f51ff0c93b04f9c5d977",
+  "official_score_contract": "pass@1 is attempt pass rate over scored rollout attempts. pass@4 is tasks with at least one passing rollout divided by tasks attempted. Context-window failures and agent timeouts are scored failures; provider/verifier/network errors are excluded. Efficiency aggregates are over every scored attempt.",
+  "declared_score_rule": "included_in_score=true and explicit outcome pass/fail =>1/0; excluded_error stays missing; no implicit missing-to-zero",
+  "matrix_target": "Equal-task mean of four fixed recorded scored outcomes; no true-probability claim",
+  "attempt_ordinal": "Within each task/config sorted by started_at then trial_name; not shared run identities. Source run_attempt preserved separately when present.",
+  "caveats": [
+    "No Muse Wonder or Wonder Full in this September snapshot.",
+    "Configuration combines model and reasoning effort; multiple efforts are not independent historical models.",
+    "Future validation should leave all efforts of the target model out of historical fitting.",
+    "Complete cohort selection uses all observed outcome availability; conditional retrospective population, not prospective deployment.",
+    "Five GPT-6 Astra effort configurations use verified_openai_handoff; others use trial_summary.",
+    "All70 observed-task means weight tasks equally; published attempt-pooled rates can differ when attempts per task are unequal.",
+    "Cost values are publisher estimates and may be repriced; not invoices or measured savings.",
+    "113 tasks give more historical models and repeated attempts, not a larger task population.",
+    "Source says after fairness filtering; omitted upstream trials cannot be reconstructed here."
+  ],
+  "output_files": {
+    "all_observed_task_means.csv": {
+      "bytes": 31628,
+      "sha256": "c0e63c418493acce7766b7658e2d850caed9f232a6d586a671ec0f44693cf8ed"
+    },
+    "cohorts.json": {
+      "bytes": 7214,
+      "sha256": "7899e62e790809894a42e5d2c5f3c42eb74e52d31e98dd2497b123ce1c842603"
+    },
+    "complete_four_attempts.csv": {
+      "bytes": 49963,
+      "sha256": "7b7e70eccd41e0c725c54acef7e59a1a37f3b851ada6f2021aa79fe20492883a"
+    },
+    "complete_four_raw_rewards.csv": {
+      "bytes": 83396,
+      "sha256": "809d4cf931edde8d426cfe6fbc587bd82d1f1d266ed60dc6795c965b76db2fec"
+    },
+    "complete_four_task_means.csv": {
+      "bytes": 18039,
+      "sha256": "ab7ffb8e8ab0c8eaf901b399887ffbf0c5b6afacda361529d4bd9405dbde93f4"
+    },
+    "conditions.csv": {
+      "bytes": 12689,
+      "sha256": "617832e864433de51e17bcb3a4115dd4eea2accdcfbf538509a6364e713b1a2a"
+    },
+    "conditions.json": {
+      "bytes": 57206,
+      "sha256": "7e41180a2758653a2d0ce99b3a75545c02e6ec76322a1bd27bf135dd11aaa97a"
+    },
+    "raw_reward_complete_task_means.csv": {
+      "bytes": 21229,
+      "sha256": "a45830056f37297387fa3ec751d34c9e5b76508134b09e8c7e3ffd61585ab5f1"
+    },
+    "scored_attempt_counts.csv": {
+      "bytes": 21767,
+      "sha256": "731eaf39027295ddb71596dc737c0ef963de2620896eb83501f583fbc2381f90"
+    },
+    "trials.csv.gz": {
+      "bytes": 1970039,
+      "sha256": "e4091825d668e93de231f69aba195fd8bbea0658fbf79a21e729f55043611d92"
+    }
+  }
+}

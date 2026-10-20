@@ -1,0 +1,49 @@
+{
+  "date_local": "2026-10-11",
+  "date_utc": "2026-10-12",
+  "config": {
+    "rank": 4,
+    "epochs": 2000,
+    "factor_seed": 858,
+    "learning_rate": 0.01,
+    "weight_decay": 0.1,
+    "beta0": 1.0,
+    "rho": 0.5,
+    "gamma": 0.5,
+    "tau": 0.1,
+    "budget": 100,
+    "repetitions": 1000,
+    "simulation_seed": 20261011,
+    "batch_sizes": [
+      1,
+      5,
+      20,
+      100
+    ],
+    "split": "leave_one_model_out",
+    "include_policy_ablations": true,
+    "schedule_ablation": true,
+    "rng_layout": "precomputed repetitions x budget; paired uniforms across methods"
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "elapsed_seconds": 99.34509416716173,
+  "input_hashes": {
+    "experiments/batched-faq-replay/batched_faq.py": "f1bb8935bd7631190042c9b34e2e91def5212fbda069c2f4d31679cf36a27206",
+    "experiments/historical-replay/results/swe_v2_outcomes.csv": "b6c7a26df9b681811f1de6a360a07292a5b11c99920f3cb2794e5fd25f72b947",
+    "experiments/historical-replay/results/swe_v2_costs.csv": "2813ac6b4c6e3d5527f2db62b95147ee8ef4bbaa9fb24cff9e0b74b090aa2ccb",
+    "vendor/efficiently-evaluating-llms/faq_final.py": "487339aaf35deacba7a6c83b726ed624f25f914a3490fec96fa81f92acd6dbe7",
+    "vendor/efficiently-evaluating-llms/factor_models_final.py": "b18af862e95811a87deea21ce4151f14799f06ae27fad39e01111a05cd89f947"
+  },
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "target": "realized fixed binary outcome bank of each held-out model",
+  "limitations": [
+    "Historical model rows are cross-sectional, not a chronological checkpoint series.",
+    "Historical and target tasks deliberately overlap; target model labels are hidden until queried.",
+    "Prespecified rank and policy settings differ from paper's validation and are not tuned on target models.",
+    "Same scaffold version does not establish every prompt/serving setting or task revision matches.",
+    "Cached duplicate costs are retrospective accounting proxies, not measured live savings.",
+    "Exact unbiasedness does not give exact normal confidence coverage."
+  ]
+}

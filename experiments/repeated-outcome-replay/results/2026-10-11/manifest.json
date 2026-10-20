@@ -1,0 +1,339 @@
+{
+  "date_local": "2026-10-11",
+  "date_utc": "2026-10-12",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "question": "How much uncertainty comes from selecting tasks versus selecting recorded attempts within tasks?",
+  "estimand": "Mean of the fixed observed N=1319 task x M=128 binary-attempt bank for each model. c/128 is not treated as a true success probability.",
+  "sampling": "SRSWOR n tasks; independently SRSWOR r recorded binary attempts within each selected task.",
+  "computation": "Exact design variances from success counts; no Monte Carlo replay, model inference, or new downloads.",
+  "protocols": {
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "apply_chat_template": false,
+    "max_model_len": 4096,
+    "max_gen_toks": 3584
+  },
+  "models": [
+    "delphi-1e21-3.4B-base",
+    "delphi-1e21-mid-p33m67",
+    "delphi-1e22-9.7B-base",
+    "delphi-2e19-837M-base",
+    "delphi-2e19-mid-p33m67",
+    "delphi-2e20-1.9B-base",
+    "delphi-2e20-mid-p33m67",
+    "delphi-3e18-447M-base",
+    "delphi-3e18-mid-p33m67",
+    "delphi-3e19-998M-base",
+    "delphi-3e19-mid-p33m67",
+    "delphi-3e20-2.5B-base",
+    "delphi-3e20-mid-p33m67",
+    "delphi-9e18-550M-base",
+    "delphi-9e18-mid-p33m67",
+    "delphi-9e19-1.4B-base",
+    "delphi-9e19-mid-p33m67"
+  ],
+  "source_audit": "experiments/historical-replay/results/delphi_pass128_feasibility.json",
+  "archive_sha256": "df59148d257d00e1609aed3991e0f8353ba7938a4b616d6c202d2379aa65d401",
+  "archive_url": "https://huggingface.co/datasets/penfever/delphi-rl-scaling-laws-6279-evals/resolve/39739677eab9c8532bd9e91338b24e9e37d4e03d/delphi-rl-scaling-laws-6279_evals_2026-06-20.tar.gz",
+  "revision": "39739677eab9c8532bd9e91338b24e9e37d4e03d",
+  "input_sha256": {
+    "experiments/repeated-outcome-replay/analyze.py": "b48050001fbb53862041228dcd8b353b71bd16a6201c9e0838e0c4c0252d213f",
+    "experiments/historical-replay/results/delphi_pass128_feasibility.json": "f48cb7af9e07d847d4d4680f193910419e7e8a86a3f9e78512d84ef31c4a8b7d"
+  },
+  "cross_model_identity_caveat": "Archived driver uses unshuffled GSM8K test order; every gold sequence matches 1319 doc_ids in independently hashed Stage-E anchor. Prompt/doc hashes absent in this archive, so identity remains inferred, not cryptographically established.",
+  "outcome": "Flexible extraction success counts; formatting-sensitive low base-model scores; not a Harbor agent benchmark.",
+  "sources": [
+    {
+      "model": "delphi-1e21-3.4B-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-1e21-3.4B-base/samples.jsonl",
+      "sample_sha256": "034dbf8d2184f2a6f28a02ff25030d6982cb43ee675012d0bfacb19bd433f4bc",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.0196349033358605,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-1e21-mid-p33m67",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-1e21-mid-p33m67/samples.jsonl",
+      "sample_sha256": "8bc71dc398890652e1c0791e2b5a14cd583e7f989f919ae6bab7b979107371ad",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.07425132676269901,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-1e22-9.7B-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-1e22-9.7B-base/samples.jsonl",
+      "sample_sha256": "bfdf5b3545d1572551beb66dab24e989d9292c4c9ad4a5b11b01b883ef0631a3",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.023721806292645944,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-2e19-837M-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-2e19-837M-base/samples.jsonl",
+      "sample_sha256": "5597e96f965ac12a239c2a70647236f12e01e9930936c2a3c4c1350ca92910ec",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.01758552880970432,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-2e19-mid-p33m67",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-2e19-mid-p33m67/samples.jsonl",
+      "sample_sha256": "da183d7e48be9f6285792516cc33cbfc64ab5a5cb6459a57d78c864a2657aae7",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.020914281652767246,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-2e20-1.9B-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-2e20-1.9B-base/samples.jsonl",
+      "sample_sha256": "7c1149b3e9489d86ffa2f46b86a5ad381a704d25a9564b7984356d2101a9cf5b",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.01940982752084913,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-2e20-mid-p33m67",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-2e20-mid-p33m67/samples.jsonl",
+      "sample_sha256": "64779b1888d3ab557427c125f0b5c61221879348ff9e59cebb01dcd1add6ff08",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.04463016489764973,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-3e18-447M-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-3e18-447M-base/samples.jsonl",
+      "sample_sha256": "c1bb57c42b90c84d50d6c936681fd321a570dbad93d2f6fe61c4420239feeb7e",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.016910301364670206,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-3e18-mid-p33m67",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-3e18-mid-p33m67/samples.jsonl",
+      "sample_sha256": "67bd1198ce7a95c67d8f894d1eb52b544c09d3d7815c1dca21e850a347381496",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.01752037528430629,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-3e19-998M-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-3e19-998M-base/samples.jsonl",
+      "sample_sha256": "f81e0bf890296c4115e3816a4a3fa64412925f8b584647ab75c6b7c980be182b",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.019137367323730097,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-3e19-mid-p33m67",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-3e19-mid-p33m67/samples.jsonl",
+      "sample_sha256": "7a58160cad101d6c0a5502cfe6d3134a21f26cff33c6abb5e30022b0307a9fb0",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.0233960386656558,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-3e20-2.5B-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-3e20-2.5B-base/samples.jsonl",
+      "sample_sha256": "49a544d31692871c0efad08495dd343b2b4f17504acc6bd1262a3090d9beed00",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.019480904094010616,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-3e20-mid-p33m67",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-3e20-mid-p33m67/samples.jsonl",
+      "sample_sha256": "776603a4a7203d3b6836687aefa9a52095e77cc3925bce6c2821c350ceee6f40",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.045554160348749054,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-9e18-550M-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-9e18-550M-base/samples.jsonl",
+      "sample_sha256": "6fffb384c52f847d1e4f43e1173349f2f2cd39d6bda296101df464fe6153de1f",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.01770991281273692,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-9e18-mid-p33m67",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-9e18-mid-p33m67/samples.jsonl",
+      "sample_sha256": "a6361303aabd606030155c144aec9f7d5e163a1f2430a1010a5b1b80ddf4ef54",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.019119598180439727,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-9e19-1.4B-base",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-9e19-1.4B-base/samples.jsonl",
+      "sample_sha256": "bce67e07acfafdd408c03570ce7e366f02d9e9228b8373bebecde89737db824c",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.018408832448824866,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    },
+    {
+      "model": "delphi-9e19-mid-p33m67",
+      "rows": 1319,
+      "generations_per_item": 128,
+      "member": "rl-scaling-laws-6279/pass_at_k_sft_evals/gsm8k/delphi-9e19-mid-p33m67/samples.jsonl",
+      "sample_sha256": "567ae3dc6b951aac21ad01a19ff4e83622526084615a80706208fde22aa64bd6",
+      "gold_sequence_matches_doc_id_anchor": true,
+      "flexible_pass1": 0.03225099507202426,
+      "aggregate_matches": true,
+      "protocol": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "apply_chat_template": false,
+        "max_model_len": 4096,
+        "max_gen_toks": 3584
+      }
+    }
+  ],
+  "paid_model_calls": 0,
+  "cloud_jobs": 0
+}

@@ -1,0 +1,789 @@
+{
+  "repositories": [
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-all-puzzles-sandboxes-traces-terminus-2-with-98076364",
+      "revision": "9e6ac7968f8dcc9cc30ec00f7ddc2ea2d3f9b97d",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-ad-38783680",
+      "revision": "c157ba3c58925c81d6e65f0676085b07c287dbb5",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-cu-51740102",
+      "revision": "6c8f8f8a1dfafb062b0712259e6677b0cf36dd07",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-le-31775051",
+      "revision": "b922bc3ac985e064c3727b7f1ede7f1bc70a089d",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-le-74722620",
+      "revision": "51e3aede6e632f67fd3dc7469cfe5f204a1087e4",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-le-88900172",
+      "revision": "e0862dc1eceb29556d143240974f4554b7cffc40",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-nu-55985456",
+      "revision": "3585aa4f3adad00b4bd5dcdf9029c99c2888af89",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-nu-96061793",
+      "revision": "41793d4b87c0b8ded56306d3b19942ad0c0db59d",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-wa-38540745",
+      "revision": "5c9883e52bce10314c08dc2b5416f9362f1365a9",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-code-contests-sandboxes-traces-terminus-2-we-24569160",
+      "revision": "a7dc8f30500b09a0ccf3cc3681c71828e13fd2be",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-freelancer-embedding-mean-instruction-filter-98944794",
+      "revision": "c518baaae5796f0878539386220e98af4759de79",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-freelancer-projects-0-3k-traces-20251118-123724",
+      "revision": "d7fdf2f502ce99f7979f77cfd6cdba66f5d4f2a6",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-freelancer-t256s-32ep-qwen3-8b-20251118-115225",
+      "revision": "f9f0ebbd2911aeb6c9992fb6aa52b3a167fc5303",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-freelancer-t512s-32ep-qwen3-8b-20251118-115226",
+      "revision": "a7df5bedf56222a3efb4111d25e077d3a914ea7d",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-nl2bash-glm-4-6-traces-qwen3-8b-20251118-115226",
+      "revision": "a43e1cc0c1c92ad2794973fb23a858bd17590e3b",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-staqc-ot3-100k-code-subset-traces-terminus-2-46534476",
+      "revision": "4d6bbfd6612a80122933a0ff2b0b79846c945c7b",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-staqc-sandboxes-traces-terminus-2-qwen3-1-7b-83139412",
+      "revision": "19888b180816e0fe752357d0d359d8aa538ab5e6",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-staqc-sandboxes-traces-terminus-2-qwen3-14b-44444868",
+      "revision": "dd6c88d90813104d84070a0abed875f2f377cb88",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent-staqc-sandboxes-traces-terminus-2-qwen3-8b-b-71411252",
+      "revision": "908f24bb05dc46ad93f3fcf607e75c8ca5b45fdb",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-dcagent2-taskmaster2-glm-4-6-32ep-32k-20251118-115226",
+      "revision": "0d738cdb06bc7577c76557618038259e5c17410d",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-penfever-nl2bash-16ep-restore-hp-20251117-141800",
+      "revision": "119cb060e25acd9e63353d34224d23e9cc8bdd83",
+      "rows": 258,
+      "trials": 258,
+      "tasks": 86,
+      "models": [
+        "penfever/nl2bash-16ep-restore-hp"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 86
+      },
+      "outcomes": {
+        "": 258
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-penfever-nl2bash-1ep-restore-hp-20251117-135640",
+      "revision": "5024d2e7802d0470d3a69818ae0ac810d8c2e185",
+      "rows": 255,
+      "trials": 255,
+      "tasks": 85,
+      "models": [
+        "penfever/nl2bash-1ep-restore-hp"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 85
+      },
+      "outcomes": {
+        "": 255
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-penfever-nl2bash-1ep-restore-hp-20251118-115227",
+      "revision": "5b410d1ef30177e46fcf516e3043b57948d3a03f",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-penfever-nl2bash-2ep-restore-hp-20251117-143822",
+      "revision": "298d2342e1593c8dbc2103576dc1eec06789674d",
+      "rows": 258,
+      "trials": 258,
+      "tasks": 86,
+      "models": [
+        "penfever/nl2bash-2ep-restore-hp"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 86
+      },
+      "outcomes": {
+        "": 258
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-penfever-nl2bash-32ep-restore-hp-20251117-152500",
+      "revision": "8452676d8c52fa3cfaeaedf974f5d80458fafe51",
+      "rows": 258,
+      "trials": 258,
+      "tasks": 86,
+      "models": [
+        "penfever/nl2bash-32ep-restore-hp"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 86
+      },
+      "outcomes": {
+        "": 258
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-penfever-nl2bash-4ep-restore-hp-20251117-144759",
+      "revision": "1a815ef678edd5f93f495d2d2067cc4070faafb5",
+      "rows": 258,
+      "trials": 258,
+      "tasks": 86,
+      "models": [
+        "penfever/nl2bash-4ep-restore-hp"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 86
+      },
+      "outcomes": {
+        "": 258
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/dcagent2-terminal-bench-2-penfever-nl2bash-8ep-restore-hp-20251117-132206",
+      "revision": "782b7aa4defaf81b18ee31f4f67291bc4a5c78e8",
+      "rows": 258,
+      "trials": 258,
+      "tasks": 86,
+      "models": [
+        "penfever/nl2bash-8ep-restore-hp"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 86
+      },
+      "outcomes": {
+        "": 258
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_beta1_0.91__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "ba6de6cd5111d7b67a26772fb7d78bc8957662e2",
+      "rows": 2228,
+      "trials": 265,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_beta1_0.91__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 87,
+        "2": 2
+      },
+      "outcomes": {
+        "0.0": 69,
+        "AgentTimeoutError": 129,
+        "SummarizationTimeoutError": 48,
+        "1.0": 19
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_beta1_0.93__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "5c105265cf562537d8c6399da70eac992f7f785f",
+      "rows": 2156,
+      "trials": 265,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_beta1_0.93__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 88,
+        "1": 1
+      },
+      "outcomes": {
+        "AgentTimeoutError": 120,
+        "1.0": 18,
+        "0.0": 81,
+        "SummarizationTimeoutError": 46
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_beta1_0.95__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "16b29af3debc40815579102ab3085b95698d4a0e",
+      "rows": 2368,
+      "trials": 264,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_beta1_0.95__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 87,
+        "2": 1,
+        "1": 1
+      },
+      "outcomes": {
+        "AgentTimeoutError": 129,
+        "0.0": 80,
+        "1.0": 23,
+        "SummarizationTimeoutError": 32
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_beta2_0.95__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "bb10927bc471005ea65bea0e822dd5128ddf4264",
+      "rows": 1969,
+      "trials": 266,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_beta2_0.95__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 88,
+        "2": 1
+      },
+      "outcomes": {
+        "0.0": 78,
+        "AgentTimeoutError": 125,
+        "SummarizationTimeoutError": 41,
+        "1.0": 22
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_beta2_0.998__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "a37a0cd9e6b23f270571896315fa29219d1bd196",
+      "rows": 2284,
+      "trials": 267,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_beta2_0.998__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 89
+      },
+      "outcomes": {
+        "AgentTimeoutError": 134,
+        "0.0": 79,
+        "SummarizationTimeoutError": 38,
+        "1.0": 16
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_epochs4__Qwen3-8B_DCAgent2_terminal_bench_2-traces",
+      "revision": "aa10a388fc42f1a55ee387acf0358e8bbcf76bbf",
+      "rows": 0,
+      "trials": 0,
+      "tasks": 0,
+      "models": [],
+      "attempts_per_task_histogram": {},
+      "outcomes": {},
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_gn5e-2__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "bde58b72efc7616bdecb0381d0b0b37561ed7f74",
+      "rows": 3665,
+      "trials": 267,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_gn5e-2__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 89
+      },
+      "outcomes": {
+        "0.0": 116,
+        "AgentTimeoutError": 121,
+        "SummarizationTimeoutError": 21,
+        "1.0": 9
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_gn5e-4__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "a53d3cbfa8f118ef1b79aff24218e7259e894e9c",
+      "rows": 2728,
+      "trials": 265,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_gn5e-4__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 87,
+        "2": 2
+      },
+      "outcomes": {
+        "SummarizationTimeoutError": 35,
+        "0.0": 83,
+        "1.0": 20,
+        "AgentTimeoutError": 127
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_lr1e-3__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "83aa9deb058a636fde630c30beb721956fd59aef",
+      "rows": 4291,
+      "trials": 267,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_lr1e-3__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 89
+      },
+      "outcomes": {
+        "0.0": 100,
+        "AgentTimeoutError": 146,
+        "SummarizationTimeoutError": 13,
+        "1.0": 8
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_lr1e-4__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "d93c339b79e292ca3fab469f1bfda7b3adf92a52",
+      "rows": 2343,
+      "trials": 266,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_lr1e-4__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 88,
+        "2": 1
+      },
+      "outcomes": {
+        "AgentTimeoutError": 123,
+        "0.0": 87,
+        "SummarizationTimeoutError": 35,
+        "1.0": 21
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_lr1e-6__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "81aa32e31e8fc6ad43d5c2cdc8b2edcccf898934",
+      "rows": 2507,
+      "trials": 267,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_lr1e-6__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 89
+      },
+      "outcomes": {
+        "0.0": 64,
+        "AgentTimeoutError": 156,
+        "SummarizationTimeoutError": 36,
+        "1.0": 11
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_warmup0.005__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "2750d26ffdc2c12a788e9da3072a57b474164bec",
+      "rows": 2145,
+      "trials": 265,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_warmup0.005__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 88,
+        "1": 1
+      },
+      "outcomes": {
+        "AgentTimeoutError": 114,
+        "SummarizationTimeoutError": 50,
+        "0.0": 83,
+        "1.0": 18
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_warmup0.15__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "1925ffa375e68ea2b780010fbe10a1e060831620",
+      "rows": 2216,
+      "trials": 264,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_warmup0.15__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 87,
+        "2": 1,
+        "1": 1
+      },
+      "outcomes": {
+        "0.0": 75,
+        "AgentTimeoutError": 132,
+        "1.0": 21,
+        "SummarizationTimeoutError": 36
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_warmup0__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "5eba61d076a42f8f82c3744b984f4384cad6e707",
+      "rows": 2353,
+      "trials": 265,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_warmup0__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 88,
+        "1": 1
+      },
+      "outcomes": {
+        "0.0": 84,
+        "SummarizationTimeoutError": 38,
+        "AgentTimeoutError": 119,
+        "1.0": 24
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_wd0.02__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "c8dec3cbc4390bf2cdf673fc2a80e6ae90005c15",
+      "rows": 2018,
+      "trials": 267,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_wd0.02__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 89
+      },
+      "outcomes": {
+        "1.0": 25,
+        "0.0": 69,
+        "AgentTimeoutError": 126,
+        "SummarizationTimeoutError": 47
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_wd0.04__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "c6d288e1da36be0971ed016e538e8f7d24a9f308",
+      "rows": 2272,
+      "trials": 265,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_wd0.04__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 87,
+        "2": 2
+      },
+      "outcomes": {
+        "AgentTimeoutError": 138,
+        "0.0": 64,
+        "1.0": 22,
+        "SummarizationTimeoutError": 41
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_wd0.08__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "2ba2d3bda32409de18ca3f1a15f543debd7a48e4",
+      "rows": 2193,
+      "trials": 266,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_wd0.08__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 88,
+        "2": 1
+      },
+      "outcomes": {
+        "0.0": 84,
+        "AgentTimeoutError": 126,
+        "SummarizationTimeoutError": 39,
+        "1.0": 17
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_wd0__Qwen3-8B_DCAgent2_terminal_bench_2",
+      "revision": "54c05dc91cad6dce081df7bdc4cc8de11b7f2818",
+      "rows": 2068,
+      "trials": 267,
+      "tasks": 89,
+      "models": [
+        "hosted_vllm/laion/100k_wd0__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 89
+      },
+      "outcomes": {
+        "AgentTimeoutError": 117,
+        "1.0": 25,
+        "SummarizationTimeoutError": 45,
+        "0.0": 80
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-laion_100k_wd1e-3__Qwen3-8B_DCAgent2_terminal_bench_2-traces",
+      "revision": "087b3e92f2a0569cc9bec0a23cf4a2822cba8083",
+      "rows": 669,
+      "trials": 205,
+      "tasks": 87,
+      "models": [
+        "hosted_vllm/laion/100k_wd1e-3__Qwen3-8B"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 37,
+        "2": 44,
+        "1": 6
+      },
+      "outcomes": {
+        "0.0": 46,
+        "SummarizationTimeoutError": 19,
+        "AgentTimeoutError": 122,
+        "1.0": 18
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval-terminal-bench-2.0-gpt-5-nano-2025-08-07-20260113_145348-traces",
+      "revision": "3dc4cdf2daae4c45ba013de035c08508e55a251c",
+      "rows": 330,
+      "trials": 258,
+      "tasks": 86,
+      "models": [
+        "gpt-5-nano-2025-08-07"
+      ],
+      "attempts_per_task_histogram": {
+        "3": 86
+      },
+      "outcomes": {
+        "0.0": 92,
+        "AgentTimeoutError": 151,
+        "1.0": 15
+      },
+      "conflicting_trials": 0
+    },
+    {
+      "repo": "DCAgent2/eval__openthoughts-tblite__qwen3-8b__lambda-traces",
+      "revision": "e5084bcfa57dc251f4b3146e6a9f1d8fc143ef70",
+      "rows": 6032,
+      "trials": 567,
+      "tasks": 99,
+      "models": [
+        "hosted_vllm/1772909677354172",
+        "hosted_vllm/1772975489854999"
+      ],
+      "attempts_per_task_histogram": {
+        "6": 79,
+        "5": 14,
+        "4": 5,
+        "3": 1
+      },
+      "outcomes": {
+        "0.0": 477,
+        "AgentTimeoutError": 41,
+        "0.495": 1,
+        "0.3333333333333333": 2,
+        "1.0": 27,
+        "0.3333": 1,
+        "0.5": 4,
+        "0.3334": 2,
+        "0.20999999999999996": 1,
+        "0.6667": 1,
+        "0.36346153846153845": 1,
+        "0.21999999999999997": 1,
+        "0.21499999999999997": 1,
+        "0.47300000000000003": 1,
+        "0.335": 2,
+        "0.4666666666666666": 1,
+        "0.7404166666666667": 1,
+        "0.22": 1,
+        "0.25": 1
+      },
+      "conflicting_trials": 0
+    }
+  ],
+  "downloaded_bytes": 1545473565,
+  "ablation_bank": {
+    "repositories": 18,
+    "models": 18,
+    "trials": 4723,
+    "shared_tasks": 87,
+    "shared_tasks_with_numeric_score": 17
+  }
+}

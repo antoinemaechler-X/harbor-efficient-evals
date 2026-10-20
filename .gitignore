@@ -16,3 +16,11 @@ experiments/harbor-tb4/results/
 experiments/harbor-tb4/audit-*/integration/sources/
 experiments/harbor-tb4/audit-*/official/react-success/
 experiments/harbor-tb4/audit-*/official/*-trajectory.json
+
+# Additional downloaded audit material: keep the local evidence, publish summaries.
+experiments/harbor-tb4/audit-*/official/coq-success/
+experiments/harbor-tb4/audit-*/official/task-archives/
+experiments/harbor-tb4/audit-*/official/js/
+experiments/harbor-tb4/audit-*/official/*.html
+experiments/harbor-tb4/audit-*/official/*-flight.txt
+experiments/harbor-tb4/audit-*/live/runtime-source.json

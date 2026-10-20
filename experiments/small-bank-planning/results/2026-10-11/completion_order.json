@@ -1,0 +1,26 @@
+{
+  "labels": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "durations_synthetic_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "population_score": 0.5,
+  "assigned": 3,
+  "first_completed": 2,
+  "equally_likely_subsets": 20,
+  "complete_cohort_mean": 0.5,
+  "first_two_completed_mean": 0.275,
+  "first_two_completed_bias": -0.22499999999999998,
+  "interpretation": "Synthetic exact enumeration, not measured Harbor latency."
+}

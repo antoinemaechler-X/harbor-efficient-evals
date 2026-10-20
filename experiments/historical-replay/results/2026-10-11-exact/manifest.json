@@ -1,0 +1,12 @@
+{
+  "seed": 20261011,
+  "repetitions": 2000,
+  "date_local": "2026-10-11",
+  "method": "Hypergeometric two-tail inversion, Bonferroni across fixed historical strata",
+  "guarantee": "Fixed-budget coverage at least95% under stated uniform-within-stratum finite-bank design; no stopping guarantee",
+  "sources": {
+    "experiments/historical-replay/exact_interval_replay.py": "f369d1fc03238dc48507b26990bd7cd2b1703d2321b7257b884a7bd41b790b6f",
+    "experiments/historical-replay/results/swe_v2_outcomes.csv": "b6c7a26df9b681811f1de6a360a07292a5b11c99920f3cb2794e5fd25f72b947",
+    "experiments/statistical-audits/exact_binary_audit.py": "318f6a8f4f7f7bd49690e0bc0483002e2b74164e80ccc6078bf7f84c8a8c79a2"
+  }
+}

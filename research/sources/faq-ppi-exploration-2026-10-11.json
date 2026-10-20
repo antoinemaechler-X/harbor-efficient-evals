@@ -1,0 +1,62 @@
+{
+  "observed_at_utc": "2026-10-12T01:11:23.105872+00:00",
+  "local_date": "2026-10-11",
+  "documents": [
+    {
+      "url": "https://arxiv.org/pdf/2601.20251v3",
+      "version": "v3",
+      "cache_path": "research/cache/faq-v3.pdf",
+      "pdf_bytes": 1794747,
+      "pdf_sha256": "ee031072a6b7f8d21d766dc5ab99f28dc59a72ee8e7cede3b38c437ccdf5928c",
+      "text_cache_path": "research/cache/faq-v3.txt",
+      "text_sha256": "769eb79a9182749e405c764bd9a2c1a24d92685f43a595ab1514fd4c16cb9175",
+      "reading_depth": "Eq2, Eq9, Theorem3.1, A.4; prior oracle A.5 preserved",
+      "downloaded_this_session": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2301.09633v4",
+      "version": "v4",
+      "cache_path": "research/cache/ppi-v4.pdf",
+      "pdf_bytes": 4833991,
+      "pdf_sha256": "a16bf2c108fea9f559d00708c731d29d673c1dcce5d4acfd65e64a694b7ae17a",
+      "text_cache_path": "research/cache/ppi-v4.txt",
+      "text_sha256": "28c7951e936df826ac46deefce20ebd98f3b3d5ab715069a4281382c2673bdba",
+      "reading_depth": "mean-estimation warmup and general rectifier theorem; nonasymptotic vs asymptotic options",
+      "downloaded_this_session": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2311.01453v2",
+      "version": "v2",
+      "cache_path": "research/cache/ppi-plus-plus-v2.pdf",
+      "pdf_bytes": 748566,
+      "pdf_sha256": "5c9dc26aa1a537785d34b1d690a7387cf21e0493f0a3f945905dc556d30e70bd",
+      "text_cache_path": "research/cache/ppi-plus-plus-v2.txt",
+      "text_sha256": "aa854fa90ea34fe5de00e2da04acb421ca07d20c7843df5705921638d3f0469a",
+      "reading_depth": "mean specialization, Corollary1, power tuning Section6/Proposition2",
+      "downloaded_this_session": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2309.16598v3",
+      "version": "v3",
+      "cache_path": "research/cache/cross-ppi-v3.pdf",
+      "pdf_bytes": 18407780,
+      "pdf_sha256": "c564cc165f36c935a6ade6451e80066c6f49b396b8e15079952ecf02dc3db3f2",
+      "text_cache_path": "research/cache/cross-ppi-v3.txt",
+      "text_sha256": "da2ecf4c7e3da03934d4340313de59f9b5be6d30c9df0725f90d5aec0a85882b",
+      "reading_depth": "mean estimator Eq4, unbiasedness, stability assumption1 and Theorem1",
+      "downloaded_this_session": true
+    }
+  ],
+  "code": {
+    "url": "https://github.com/skbwu/efficiently-evaluating-llms",
+    "commit": "10f05caa56ee553f2a3e31195a7313e13922a71b",
+    "path": "vendor/efficiently-evaluating-llms/faq_final.py",
+    "sha256": "487339aaf35deacba7a6c83b726ed624f25f914a3490fec96fa81f92acd6dbe7"
+  },
+  "failed_fetches": [
+    {
+      "url": "https://arxiv.org/pdf/2311.01453v3",
+      "reason": "404; corrected to verified existing v2, not used as evidence"
+    }
+  ]
+}

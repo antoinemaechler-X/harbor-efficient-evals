@@ -1,0 +1,20 @@
+[Unit]
+Description=Budget-guarded native Harbor TB4 evaluation
+After=docker.service network-online.target
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/harbor-evals
+EnvironmentFile=/etc/harbor/openrouter.env
+ExecStart=/usr/bin/python3 /opt/harbor-evals/run_cloud.py
+ExecStopPost=/usr/sbin/shutdown -h +2
+TimeoutStartSec=infinity
+TimeoutStopSec=90
+KillMode=mixed
+StandardOutput=append:/opt/harbor-evals/results/runner.log
+StandardError=append:/opt/harbor-evals/results/runner.log
+
+[Install]
+WantedBy=multi-user.target

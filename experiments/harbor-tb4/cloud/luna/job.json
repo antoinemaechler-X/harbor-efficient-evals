@@ -1,0 +1,39 @@
+{
+  "job_name": "luna-codex-tb4-cloud",
+  "jobs_dir": "/opt/harbor-luna/results/jobs",
+  "n_attempts": 1,
+  "n_concurrent_trials": 5,
+  "timeout_multiplier": 1.0,
+  "environment": {
+    "type": "docker",
+    "delete": true
+  },
+  "agents": [
+    {
+      "name": "codex",
+      "model_name": "openai/gpt-6-luna",
+      "kwargs": {
+        "version": "0.159.0",
+        "reasoning_effort": "max"
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "name": "terminal-bench/terminal-bench",
+      "version": "4.0.0",
+      "task_names": [
+        "terminal-bench/session-window-debug",
+        "terminal-bench/wal-recovery-ordering",
+        "terminal-bench/bun-sourcemap-leak",
+        "terminal-bench/embedding-drift-monitor",
+        "terminal-bench/vllm-deepseek-streaming",
+        "terminal-bench/react-lead-form",
+        "terminal-bench/nextjs-performance",
+        "terminal-bench/risk-scorer-replay",
+        "terminal-bench/production-planning",
+        "terminal-bench/rs-archive-clone"
+      ]
+    }
+  ]
+}

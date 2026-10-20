@@ -1,0 +1,46 @@
+{
+  "created_at_utc": "2026-10-12T01:17:35.890239+00:00",
+  "date_local": "2026-10-11",
+  "runtime_seconds": 0.28173291706480086,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "config": {
+    "total_labels": 100,
+    "pilot_sizes": [
+      0,
+      10,
+      25,
+      50
+    ],
+    "repetitions": 2000,
+    "first_repetition_seed": 202610110000,
+    "last_repetition_seed": 202610111999,
+    "rng": "numpy.default_rng/PCG64",
+    "sampling": "SRS pilot; SRS residual sample from remaining bank; common permutations across methods",
+    "split": "leave_one_model_out; historical coefficient nested leave-one-historical-model",
+    "slope_range": [
+      0,
+      1
+    ],
+    "zero_predictor_variance_fallback": 0,
+    "target": "realized finite-bank mean",
+    "intervals": "fixed-budget Wald approximation only"
+  },
+  "input_sha256": {
+    "experiments/faq-math-audit/two_stage_replay.py": "f11d65344d649f70a23ada33b5ed5830b881e44a8bd4d7297fb5970ac2fe8842",
+    "experiments/historical-replay/results/swe_v2_outcomes.csv": "b6c7a26df9b681811f1de6a360a07292a5b11c99920f3cb2794e5fd25f72b947",
+    "experiments/historical-replay/results/swe_v2_costs.csv": "2813ac6b4c6e3d5527f2db62b95147ee8ef4bbaa9fb24cff9e0b74b090aa2ccb",
+    "experiments/historical-replay/results/swe_download_manifest.json": "42099156183b2b5957781c0eb08e35e6d2ddee6a824eaeb21bcdcaa42d6b2e54",
+    "experiments/historical-replay/results/swe_source_audit.json": "a13a74b498a13bcdd3a7edf1f59cfa3e5d09c88947d56bc5c93e8b2274f899ea"
+  },
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "limitations": [
+    "Cross-sectional public model history, not chronological checkpoints.",
+    "Task-ID and scaffold-version alignment does not prove all serving/task revisions match.",
+    "Conditional exact-variance diagnostics use full target outcomes after selection, never for tuning.",
+    "Recorded historical costs are a replay proxy, not measured live savings.",
+    "Pilot learns a slope; a constant intercept cancels out of remainder correction.",
+    "An exactly unbiased variance estimator does not make its normal interval finite-sample valid."
+  ]
+}

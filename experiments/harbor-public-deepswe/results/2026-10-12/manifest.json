@@ -1,0 +1,269 @@
+{
+  "fetched_at_utc": "2026-10-12T18:58:22.019944+00:00",
+  "source_script_sha256": "13fde7cf254521fa6b9489db724fa6cea7744f7db7e0ec3190011d3a37f6d584",
+  "sources": [
+    {
+      "url": "https://hub.harborframework.com/jobs/cd7d8de6-c152-48de-9840-b22bbea96d99?page=1&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/pi-page1.html",
+      "bytes": 179031,
+      "sha256": "406aadf3ae08920bacc824da56cb1c422008249b5ce374d83638b363661d57d6"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/cd7d8de6-c152-48de-9840-b22bbea96d99?page=2&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/pi-page2.html",
+      "bytes": 178706,
+      "sha256": "ec420fc960d2a767fce56f9176567da32fb5893e41a359849ecf7ac7adf52a62"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/cd7d8de6-c152-48de-9840-b22bbea96d99?page=3&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/pi-page3.html",
+      "bytes": 178845,
+      "sha256": "babbb05e499d9fe5a87cd0da4876cd942f6388bc51ef67eee2704a352561228c"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/cd7d8de6-c152-48de-9840-b22bbea96d99?page=4&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/pi-page4.html",
+      "bytes": 105813,
+      "sha256": "e073f81aae1f8b71bfaa94b04e31926baa65aeeb863e0c6763b17039be6e068a"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/e20ecafd-695a-417c-90f5-35fd36d2786f?page=1&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/codex-page1.html",
+      "bytes": 185438,
+      "sha256": "ea5d6000dbc1723b738ec4c5e81104d1226086b47b8f06fc33b3905e35ccc330"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/e20ecafd-695a-417c-90f5-35fd36d2786f?page=2&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/codex-page2.html",
+      "bytes": 186001,
+      "sha256": "8ef1b38e5c6b7dd4277d0e06117ff682f3c6f607d4d2320cb4523d2109c33597"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/e20ecafd-695a-417c-90f5-35fd36d2786f?page=3&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/codex-page3.html",
+      "bytes": 186133,
+      "sha256": "dbdaed24de75d403b64871835f8d56509ac1f1809835ee3d528f4b341cc518f1"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/e20ecafd-695a-417c-90f5-35fd36d2786f?page=4&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/codex-page4.html",
+      "bytes": 109014,
+      "sha256": "9a6b458503f46e7a666980a9c21a901d7284d86be4f80ef6dac37415a37a9371"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/2311ca63-2929-49eb-ba0c-0084ef31ba8b?page=1&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/unreal-agent-page1.html",
+      "bytes": 191978,
+      "sha256": "d136a5bdbfcd8e0d2adbd5b5e7c264c4aeb99b6d429c0eb6945e84c8584638fc"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/2311ca63-2929-49eb-ba0c-0084ef31ba8b?page=2&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/unreal-agent-page2.html",
+      "bytes": 191755,
+      "sha256": "6197efc7a7e35b2e167a44395cb3ec8a06579410ef5127fd833a8042d3683848"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/2311ca63-2929-49eb-ba0c-0084ef31ba8b?page=3&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/unreal-agent-page3.html",
+      "bytes": 192011,
+      "sha256": "fff6422e2c7504a01322257ff91a7b67fc175730094bbfede90f3243e514c0ae"
+    },
+    {
+      "url": "https://hub.harborframework.com/jobs/2311ca63-2929-49eb-ba0c-0084ef31ba8b?page=4&tab=trials",
+      "path": "research/cache/harbor-public-deepswe-2026-10-12/unreal-agent-page4.html",
+      "bytes": 111221,
+      "sha256": "338beb1d6336506d2c81d1a224696feb8e801d269448998b078888e4a55c15e2"
+    }
+  ],
+  "jobs": [
+    {
+      "scaffold": "pi",
+      "job_id": "cd7d8de6-c152-48de-9840-b22bbea96d99",
+      "job_name": "20260916-deepswe-pi-astra-xhigh-modal",
+      "n_trials": 339,
+      "n_tasks": 113,
+      "repeats_per_task": 3,
+      "model_names": [
+        "gpt-6-astra"
+      ],
+      "agent_versions": [
+        "0.85.1"
+      ],
+      "status_counts": {
+        "completed": 339
+      },
+      "error_counts": {
+        "null": 339
+      },
+      "scored_binary_labels": 339,
+      "binary_successes": 236,
+      "binary_mean_observed": 0.696165191740413,
+      "duration_count": 339,
+      "mean_trial_minutes": 15.632999572025566,
+      "median_trial_minutes": 14.109110883333333,
+      "min_trial_minutes": 2.1515898333333334,
+      "max_trial_minutes": 60.998749966666665,
+      "job_elapsed_hours": 13.807220601944444,
+      "cost_count": 339,
+      "recorded_cost_total_usd": 1583.7514875,
+      "public_config": {
+        "agents": [
+          {
+            "name": "baselines:Pi",
+            "kwargs": {
+              "thinking": "xhigh"
+            },
+            "model_name": "openai/gpt-6-astra",
+            "extra_allowed_hosts": [
+              "api.openai.com"
+            ]
+          }
+        ],
+        "datasets": [
+          {
+            "ref": "sha256:5affcd534fd90ac85d202d4c63f8b35ddc942140afdd5d60014a21365440a2f5",
+            "name": "datacurve/deep-swe-1-1"
+          }
+        ],
+        "n_attempts": 3,
+        "n_concurrent_trials": 12,
+        "environment": {
+          "type": "modal"
+        }
+      }
+    },
+    {
+      "scaffold": "codex",
+      "job_id": "e20ecafd-695a-417c-90f5-35fd36d2786f",
+      "job_name": "20260916-deepswe-codex-astra-xhigh-modal",
+      "n_trials": 339,
+      "n_tasks": 113,
+      "repeats_per_task": 3,
+      "model_names": [
+        "gpt-6-astra"
+      ],
+      "agent_versions": [
+        "0.154.0",
+        "0.155.1"
+      ],
+      "status_counts": {
+        "completed": 339
+      },
+      "error_counts": {
+        "null": 338,
+        "VerifierTimeoutError": 1
+      },
+      "scored_binary_labels": 338,
+      "binary_successes": 234,
+      "binary_mean_observed": 0.6923076923076923,
+      "duration_count": 339,
+      "mean_trial_minutes": 13.138216314700097,
+      "median_trial_minutes": 12.26782785,
+      "min_trial_minutes": 6.2273953833333335,
+      "max_trial_minutes": 44.27373978333333,
+      "job_elapsed_hours": 114.42045261972221,
+      "cost_count": 339,
+      "recorded_cost_total_usd": 1651.651003,
+      "public_config": {
+        "agents": [
+          {
+            "name": "baselines:Codex",
+            "kwargs": {
+              "web_search": "disabled",
+              "reasoning_effort": "xhigh"
+            },
+            "model_name": "openai/gpt-6-astra",
+            "extra_allowed_hosts": [
+              "api.openai.com"
+            ]
+          }
+        ],
+        "datasets": [
+          {
+            "ref": "sha256:5affcd534fd90ac85d202d4c63f8b35ddc942140afdd5d60014a21365440a2f5",
+            "name": "datacurve/deep-swe-1-1"
+          }
+        ],
+        "n_attempts": 3,
+        "n_concurrent_trials": 12,
+        "environment": {
+          "type": "modal"
+        }
+      }
+    },
+    {
+      "scaffold": "unreal-agent",
+      "job_id": "2311ca63-2929-49eb-ba0c-0084ef31ba8b",
+      "job_name": "20260916-deepswe-unreal-agent-astra-xhigh-53dc601-modal",
+      "n_trials": 339,
+      "n_tasks": 113,
+      "repeats_per_task": 3,
+      "model_names": [
+        "gpt-6-astra"
+      ],
+      "agent_versions": [
+        "53dc60128fecf21b55ab10bfcfc51af221a8903a"
+      ],
+      "status_counts": {
+        "completed": 339
+      },
+      "error_counts": {
+        "null": 339
+      },
+      "scored_binary_labels": 339,
+      "binary_successes": 244,
+      "binary_mean_observed": 0.7197640117994101,
+      "duration_count": 339,
+      "mean_trial_minutes": 13.060885438348084,
+      "median_trial_minutes": 12.07361035,
+      "min_trial_minutes": 5.508679983333334,
+      "max_trial_minutes": 39.84199641666667,
+      "job_elapsed_hours": 113.92439550055556,
+      "cost_count": 0,
+      "recorded_cost_total_usd": null,
+      "public_config": {
+        "agents": [
+          {
+            "name": "harness_harbor.agent:UnrealAgent",
+            "kwargs": {
+              "bundle": "/home/nice/ur2/harness-bench/bundles/53dc601",
+              "thinking_level": "xhigh"
+            },
+            "model_name": "openai/gpt-6-astra",
+            "extra_allowed_hosts": [
+              "api.openai.com"
+            ]
+          }
+        ],
+        "datasets": [
+          {
+            "ref": "sha256:5affcd534fd90ac85d202d4c63f8b35ddc942140afdd5d60014a21365440a2f5",
+            "name": "datacurve/deep-swe-1-1"
+          }
+        ],
+        "n_attempts": 3,
+        "n_concurrent_trials": 12,
+        "environment": {
+          "type": "modal"
+        }
+      }
+    }
+  ],
+  "identical_task_ids": true,
+  "total_trials": 1017,
+  "total_source_bytes": 1995946,
+  "caveats": [
+    "One model, three different scaffolds; not a multi-base-model history.",
+    "Three logical task repetitions per job; execution_attempt is retry metadata, not a cross-job replicate index.",
+    "binary_reward comes from named reward metric, not display_reward (default f2p).",
+    "Missing binary rewards remain blank; never converted to zero.",
+    "Task means target these three saved repetitions, not fresh-run expected success.",
+    "Trial duration includes the recorded trial lifecycle, not pure model inference time.",
+    "Same dataset digest is checked at job-config level; per-trial locks/content hashes not downloaded.",
+    "Historical recorded costs are not new spending; no job launched."
+  ],
+  "outputs": {
+    "trials.csv": "695acfb65769704297ef81dce7be1683cb23eb121af3433535b3324edcf9347e",
+    "task_means.csv": "8f7a7f2b484b245d619231a5f3e5406068d617f68adb136444688f615a3e7680"
+  }
+}

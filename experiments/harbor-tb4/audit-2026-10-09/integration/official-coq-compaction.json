@@ -1,0 +1,32 @@
+{
+  "file": "experiments/harbor-tb4/audit-2026-10-09/official/coq-success/agent/sessions/2026/09/29/rollout-2026-09-29T18-37-29-01a0ee75-247c-79e0-b5c3-a7bbec38c908.jsonl",
+  "compacted_records": [],
+  "response_item_compactions": [],
+  "turn_contexts": [
+    {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "comp_hash": "3000"
+    }
+  ],
+  "event_counts": {
+    "('session_meta', None)": 1,
+    "('event_msg', 'task_started')": 1,
+    "('response_item', 'message')": 10,
+    "('world_state', None)": 1,
+    "('turn_context', None)": 1,
+    "('event_msg', 'item_completed')": 642,
+    "('response_item', 'reasoning')": 414,
+    "('response_item', 'custom_tool_call')": 223,
+    "('token_usage_record', None)": 224,
+    "('response_item', 'custom_tool_call_output')": 223,
+    "('event_msg', 'token_count')": 224,
+    "('event_msg', 'task_complete')": 1
+  },
+  "maximum_single_request_total_tokens": 223320,
+  "final_accumulated_input_tokens": 33641871,
+  "usable_context_window": 258400,
+  "interpretation": "No official compaction observed: accumulated input_tokens sum history repeatedly and do not measure active context. This sampled long official success stays below the 244800 default auto-compaction threshold."
+}

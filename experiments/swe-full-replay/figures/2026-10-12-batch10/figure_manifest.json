@@ -1,0 +1,26 @@
+{
+  "numpy": "2.5.4",
+  "matplotlib": "3.11.2",
+  "protocol_sha256": "b4d98ed91fba183791c2be5e4e2c9fbbd56e45c2a021a099477d0840644ad02d",
+  "source_sha256": "c1e0f41b417e530f99dcf91b88817387231036348f2bfe29ac276a9f1e1e0b92",
+  "files": {
+    "per_target_curves.svg": "6939f73f6db1168234ebec142f4ff7d5c247ce5c05d411cce0988e61b2ebadb8",
+    "accounting_and_size.png": "d07c601e46d36191da589c0a965b391a7f723d2a3ab64917e2ad4211e180f32e",
+    "estimator_equations.png": "0c73ffc6729ff060502a285ed86b83f48a220d9e665e8340d427b23cd251f01b",
+    "confidence_tradeoff.svg": "922db8b29f69538e26804686f28308a9ae05e13c7b633971539682e206443913",
+    "plot_metrics.json": "3cffaab745571b2ccc94c8e2f7bf16e127484b861cc8970418625c4f9dfa55a7",
+    "confidence_tradeoff.png": "3111f630b90c406fa9c6d28333a133f99e9ade5919949cb48e4bc270816872e2",
+    "estimator_equations.svg": "b8012b86117120935665c01f0ab23b43513ed14d8ec2cad87c43dfb954bb276f",
+    "accounting_and_size.svg": "d2890de343541ad8689bdaee726b6f7ac4b18c49859c54b4d24a475536d1d44f",
+    "per_target_curves.png": "49d8df60aa49cfaa0ff59041098617d4dc63d8f5a598b9c11ba7ee451b3e854e",
+    "paper_style_efficiency.png": "ada2d6f0b706b5998a27121a114c5eb75f785b92351685856c4dd6340b6b8dae",
+    "accuracy_curves.svg": "6a5de52a06110a0c6e5feb13b02edb5fdec3414ae113082540956d24627cad9b",
+    "cold_start.svg": "fc507ce5ae4a1cf2698fa1ba6db200c086b1bdf392744df00a925370673686fe",
+    "bound_equation.png": "9b3bda848921a47d5390b18ddbf7a6a22415b34a6325b1f170c8b4eca57348c6",
+    "bound_equation.svg": "e52dcd779a4529951a59666cb1f1ebd87a65f24160ec72ed47a9936a277800b8",
+    "cold_start.png": "80c02a1b6a450575dc31a0bef90ce574d02acf19c5e69a1b32abfa1caf0b13d7",
+    "paper_style_efficiency.svg": "4a97bc080c158a67ba795807f2ac0d23f773ef1b9832d8360ae7e8e00e5c5dd9",
+    "accuracy_curves.png": "c60cd3b6c9c0943de463e7d8786dd7a5dd04d0bb830986ae02813a8f542bff33",
+    "plot_metrics.csv": "e31be00d80bc4fc0a3801c126ceaccfbbec13d320dbbdddf7e66010570c67a32"
+  }
+}

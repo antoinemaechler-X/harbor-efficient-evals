@@ -1,0 +1,358 @@
+{
+  "created_at_utc": "2026-10-12T01:12:18.812078+00:00",
+  "python_version": "3.14.6",
+  "script_sha256": "feb0615024ea016153dd3bed7b7a1b9760387f8d4d2bfcf1f186747e98174ea3",
+  "method": "Exact finite path/subset enumeration or exact binomial sum; floating-point arithmetic, no Monte Carlo.",
+  "seed": null,
+  "paid_calls": 0,
+  "predictable_batching": {
+    "labels": [
+      0,
+      0,
+      1
+    ],
+    "initial_predictions": [
+      0.2,
+      0.7,
+      0.6
+    ],
+    "budget": 4,
+    "uniform_mixture": 0.2,
+    "cases": [
+      {
+        "probability_mass": 1.0000000000000002,
+        "target": 0.3333333333333333,
+        "expectation": 0.33333333333333337,
+        "bias": 5.551115123125783e-17,
+        "variance": 0.017253770410252056,
+        "mean_estimated_variance_increment_sample": 0.017253770410252056,
+        "mean_estimated_variance_faq_eq9_unclipped": -0.012229182736621819,
+        "probability_faq_eq9_negative": 0.3671689809774107,
+        "batch_size": 1
+      },
+      {
+        "probability_mass": 1.0000000000000004,
+        "target": 0.3333333333333333,
+        "expectation": 0.3333333333333334,
+        "bias": 1.1102230246251565e-16,
+        "variance": 0.027764064297156776,
+        "mean_estimated_variance_increment_sample": 0.02776406429715678,
+        "mean_estimated_variance_faq_eq9_unclipped": -0.002801220938770598,
+        "probability_faq_eq9_negative": 0.2995256888687944,
+        "batch_size": 2
+      },
+      {
+        "probability_mass": 1.0000000000000004,
+        "target": 0.3333333333333333,
+        "expectation": 0.33333333333333354,
+        "bias": 2.220446049250313e-16,
+        "variance": 0.049345004226193145,
+        "mean_estimated_variance_increment_sample": 0.04934500422619315,
+        "mean_estimated_variance_faq_eq9_unclipped": 0.03685756695034167,
+        "probability_faq_eq9_negative": 0.10308869938282637,
+        "batch_size": 4
+      }
+    ],
+    "leakage": {
+      "labels": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "initial_predictions": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "budget": 2,
+      "target": 0.25,
+      "predictable_estimator_expectation": 0.25,
+      "same_draw_memorization_expectation": 0.5593750000000001,
+      "same_draw_memorization_bias": 0.30937500000000007
+    }
+  },
+  "rare_residual_coverage": {
+    "bank_size": 89,
+    "incorrect_predictions": 1,
+    "predictor": "All-zero predictor on a fixed bank with exactly one positive label; uniform with-replacement draws.",
+    "not_a_claim": "This is a PAI stress case, not trained FAQ replay or a contradiction of the asymptotic theorem's positive limiting variance assumption.",
+    "cases": [
+      {
+        "budget": 10,
+        "zero_observed_residual_probability": 0.8931546323772784,
+        "nominal_coverage": 0.95,
+        "actual_coverage_faq_eq9_wald": 0.106684921868412,
+        "actual_coverage_increment_sample_wald": 0.10684219693750548,
+        "expected_unclipped_width_faq_eq9_wald": 0.0404082939285763,
+        "true_estimator_standard_deviation": 0.03333122915548612
+      },
+      {
+        "budget": 20,
+        "zero_observed_residual_probability": 0.7977251973369914,
+        "nominal_coverage": 0.95,
+        "actual_coverage_faq_eq9_wald": 0.20220794190809294,
+        "actual_coverage_increment_sample_wald": 0.20220794190809294,
+        "expected_unclipped_width_faq_eq9_wald": 0.04022247164433248,
+        "true_estimator_standard_deviation": 0.023568738161127
+      },
+      {
+        "budget": 40,
+        "zero_observed_residual_probability": 0.6363654904663419,
+        "nominal_coverage": 0.95,
+        "actual_coverage_faq_eq9_wald": 0.36354959948900706,
+        "actual_coverage_increment_sample_wald": 0.36354959948900706,
+        "expected_unclipped_width_faq_eq9_wald": 0.03835231547015684,
+        "true_estimator_standard_deviation": 0.01666561457774306
+      },
+      {
+        "budget": 89,
+        "zero_observed_residual_probability": 0.3658029722926502,
+        "nominal_coverage": 0.95,
+        "actual_coverage_faq_eq9_wald": 0.6336696345117331,
+        "actual_coverage_increment_sample_wald": 0.6336696345117331,
+        "expected_unclipped_width_faq_eq9_wald": 0.0337788339703923,
+        "true_estimator_standard_deviation": 0.011172653397216304
+      }
+    ]
+  },
+  "balanced_rare_residual_coverage": {
+    "bank_size": 89,
+    "positive_labels": 45,
+    "false_negative_predictions": 1,
+    "true_mean": 0.5056179775280899,
+    "prediction_mean": 0.4943820224719101,
+    "nominal_coverage": 0.95,
+    "method": "Exact multinomial sum, uniform with-replacement draws, binary near-perfect frozen predictor.",
+    "cases": [
+      {
+        "budget": 10,
+        "probability_mass": 0.9999999999999993,
+        "actual_coverage_faq_eq9_clamped_wald": 0.09552339523867663,
+        "actual_coverage_increment_sample_wald": 0.10684219693750552,
+        "probability_faq_eq9_negative": 0.895355459418356,
+        "zero_observed_residual_probability": 0.8931546323772784
+      },
+      {
+        "budget": 20,
+        "probability_mass": 0.9999999999999992,
+        "actual_coverage_faq_eq9_clamped_wald": 0.18424648256336387,
+        "actual_coverage_increment_sample_wald": 0.20220794190809288,
+        "probability_faq_eq9_negative": 0.8053059259749797,
+        "zero_observed_residual_probability": 0.7977251973369914
+      },
+      {
+        "budget": 40,
+        "probability_mass": 0.9999999999999994,
+        "actual_coverage_faq_eq9_clamped_wald": 0.3428922053596811,
+        "actual_coverage_increment_sample_wald": 0.3635495994890066,
+        "probability_faq_eq9_negative": 0.6479664288208308,
+        "zero_observed_residual_probability": 0.6363654904663419
+      },
+      {
+        "budget": 89,
+        "probability_mass": 0.9999999999999958,
+        "actual_coverage_faq_eq9_clamped_wald": 0.6308085526092712,
+        "actual_coverage_increment_sample_wald": 0.6336696345117321,
+        "probability_faq_eq9_negative": 0.3535616849288087,
+        "zero_observed_residual_probability": 0.3658029722926502
+      }
+    ]
+  },
+  "power_tuning": {
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "predictors": {
+      "informative": [
+        0.05,
+        0.1,
+        0.15,
+        0.4,
+        0.6,
+        0.8,
+        0.85,
+        0.95
+      ],
+      "inverted": [
+        0.95,
+        0.9,
+        0.85,
+        0.6,
+        0.4,
+        0.2,
+        0.15,
+        0.05
+      ],
+      "weak": [
+        0.1,
+        0.9,
+        0.2,
+        0.8,
+        0.3,
+        0.7,
+        0.4,
+        0.6
+      ]
+    },
+    "sample_size": 3,
+    "number_srs_subsets": 56,
+    "oracle_is_diagnostic_not_deployable": true,
+    "cases": [
+      {
+        "predictor": "informative",
+        "mode": "classical",
+        "oracle_clipped_weight": 1.0,
+        "mean_weight": 0.0,
+        "expectation": 0.5,
+        "bias": 0.0,
+        "variance": 0.05952380952380952,
+        "mse": 0.05952380952380952,
+        "frozen_weight_variance_formula_averaged": 0.059523809523809514
+      },
+      {
+        "predictor": "informative",
+        "mode": "unit_weight",
+        "oracle_clipped_weight": 1.0,
+        "mean_weight": 1.0,
+        "expectation": 0.49999999999999994,
+        "bias": -5.551115123125783e-17,
+        "variance": 0.02436755952380952,
+        "mse": 0.02436755952380952,
+        "frozen_weight_variance_formula_averaged": 0.02436755952380952
+      },
+      {
+        "predictor": "informative",
+        "mode": "oracle_clipped_weight",
+        "oracle_clipped_weight": 1.0,
+        "mean_weight": 1.0,
+        "expectation": 0.49999999999999994,
+        "bias": -5.551115123125783e-17,
+        "variance": 0.02436755952380952,
+        "mse": 0.02436755952380952,
+        "frozen_weight_variance_formula_averaged": 0.02436755952380952
+      },
+      {
+        "predictor": "informative",
+        "mode": "same_sample_fitted_weight",
+        "oracle_clipped_weight": 1.0,
+        "mean_weight": 0.7720747863842579,
+        "expectation": 0.5010946792052845,
+        "bias": 0.001094679205284499,
+        "variance": 0.053191832114625685,
+        "mse": 0.05319303043718817,
+        "frozen_weight_variance_formula_averaged": 0.03193862639775926
+      },
+      {
+        "predictor": "inverted",
+        "mode": "classical",
+        "oracle_clipped_weight": 0.0,
+        "mean_weight": 0.0,
+        "expectation": 0.5,
+        "bias": 0.0,
+        "variance": 0.05952380952380952,
+        "mse": 0.05952380952380952,
+        "frozen_weight_variance_formula_averaged": 0.059523809523809514
+      },
+      {
+        "predictor": "inverted",
+        "mode": "unit_weight",
+        "oracle_clipped_weight": 0.0,
+        "mean_weight": 1.0,
+        "expectation": 0.49999999999999994,
+        "bias": -5.551115123125783e-17,
+        "variance": 0.1493675595238095,
+        "mse": 0.1493675595238095,
+        "frozen_weight_variance_formula_averaged": 0.14936755952380953
+      },
+      {
+        "predictor": "inverted",
+        "mode": "oracle_clipped_weight",
+        "oracle_clipped_weight": 0.0,
+        "mean_weight": 0.0,
+        "expectation": 0.5,
+        "bias": 0.0,
+        "variance": 0.05952380952380952,
+        "mse": 0.05952380952380952,
+        "frozen_weight_variance_formula_averaged": 0.059523809523809514
+      },
+      {
+        "predictor": "inverted",
+        "mode": "same_sample_fitted_weight",
+        "oracle_clipped_weight": 0.0,
+        "mean_weight": 0.0,
+        "expectation": 0.5,
+        "bias": 0.0,
+        "variance": 0.05952380952380952,
+        "mse": 0.05952380952380952,
+        "frozen_weight_variance_formula_averaged": 0.059523809523809514
+      },
+      {
+        "predictor": "weak",
+        "mode": "classical",
+        "oracle_clipped_weight": 0.8333333333333333,
+        "mean_weight": 0.0,
+        "expectation": 0.5,
+        "bias": 0.0,
+        "variance": 0.05952380952380952,
+        "mse": 0.05952380952380952,
+        "frozen_weight_variance_formula_averaged": 0.059523809523809514
+      },
+      {
+        "predictor": "weak",
+        "mode": "unit_weight",
+        "oracle_clipped_weight": 0.8333333333333333,
+        "mean_weight": 1.0,
+        "expectation": 0.5,
+        "bias": 0.0,
+        "variance": 0.047619047619047616,
+        "mse": 0.047619047619047616,
+        "frozen_weight_variance_formula_averaged": 0.047619047619047616
+      },
+      {
+        "predictor": "weak",
+        "mode": "oracle_clipped_weight",
+        "oracle_clipped_weight": 0.8333333333333333,
+        "mean_weight": 0.8333333333333333,
+        "expectation": 0.5,
+        "bias": 0.0,
+        "variance": 0.04712301587301587,
+        "mse": 0.04712301587301587,
+        "frozen_weight_variance_formula_averaged": 0.04712301587301588
+      },
+      {
+        "predictor": "weak",
+        "mode": "same_sample_fitted_weight",
+        "oracle_clipped_weight": 0.8333333333333333,
+        "mean_weight": 0.5931868361213446,
+        "expectation": 0.532764086029789,
+        "bias": 0.032764086029788975,
+        "variance": 0.05896518875716501,
+        "mse": 0.06003867409053242,
+        "frozen_weight_variance_formula_averaged": 0.051918732060122944
+      }
+    ]
+  },
+  "crossfit_finite_bank": {
+    "labels": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "sample_size": 2,
+    "fold_count": 2,
+    "ordered_samples": 12,
+    "target": 0.25,
+    "naive_full_bank_imputation_expectation": 0.3125,
+    "training_labels_exact_remainder_correction_expectation": 0.25
+  }
+}

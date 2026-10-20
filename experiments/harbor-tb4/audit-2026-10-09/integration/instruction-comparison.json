@@ -1,0 +1,104 @@
+[
+  {
+    "trial": "bun-sourcemap-leak__nxXdw9e",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "48524392be65b45b3bdea9454b1d9a6a1e65879df06540e50aa5c3bbd9e32195"
+  },
+  {
+    "trial": "embedding-drift-monitor__yBChP7w",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "d4f21b68bc1110420b92696fc284f293ee86460c7f1b976cdeb6a8ba322c2b93"
+  },
+  {
+    "trial": "nextjs-performance__ZNm4EUe",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "b538e182cc473922015ae532d4a39c9335ea9de7274408d6ed9437cb19753085"
+  },
+  {
+    "trial": "production-planning__iFQE4om",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "27484dcd10cd4513faf70ad4c7e43fe1a94659bb360d35f4ac64fb1f0d60193d"
+  },
+  {
+    "trial": "react-lead-form__hrnVVaG",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "a641eb2dc96bcc40e3465d93367329dcd069c6a66b0768c5b12c85e569afb461"
+  },
+  {
+    "trial": "risk-scorer-replay__HGpoGPa",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "27178a5409547573e519707a89c0a8a28f9eaeb7801f6ca4fa23202de0350483"
+  },
+  {
+    "trial": "rs-archive-clone__AgkJjyb",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "013c166239a56569fba9d72613e3b9804388cf006b08cb592d5b4be761448aab"
+  },
+  {
+    "trial": "session-window-debug__cnWL3GS",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "eeb8079a151c0f1f2c4f1e1b5bbbfbfa10af68d126b249e2af186a57c7fa725e"
+  },
+  {
+    "trial": "vllm-deepseek-streaming__b9PxUzV",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "4aeacc6319cce0b0c5d7a4cd2864abf316dc9a5baae88956b8dfe176ed773793"
+  },
+  {
+    "trial": "wal-recovery-ordering__a9f6L5A",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "e2c07dffa2ca51e6970635fa10d488423a96d1f31bce279c1e3ecf6cc23ade67"
+  },
+  {
+    "trial": "coq-block-bound__7wrqs4o",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "f4b1d0b73a3add6688318e1f732703b5099dc844910cd88de420ed3b2ec88226"
+  },
+  {
+    "trial": "fin-saccr-rwa__jZaz7Ey",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "6978bfebf8924457f1005b8e1bf1264007334b5f6741e116535416d8c2455b70"
+  },
+  {
+    "trial": "freecad-platform-drawing__7X6stfS",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "157b5310eca6c18db530692f1e1ec892bb59a6551f7829316a0daa85c2621717"
+  },
+  {
+    "trial": "layout-config-recreation2__9rJytTy",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "5f3b38e66383c0547c31f6f850651cbe20401ba422b20bfaf9655ceefd801ee0"
+  },
+  {
+    "trial": "mp-checkpoint-consolidation__qm4eK8i",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "00331ae42776231ad409a76ad972b635ab8804d81c597fdaadb05a16cde93fd6"
+  },
+  {
+    "trial": "react-lead-form__JzjyFtN",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "a641eb2dc96bcc40e3465d93367329dcd069c6a66b0768c5b12c85e569afb461"
+  },
+  {
+    "trial": "react-lead-form__pjGVMe6",
+    "matches_native_minus_canary": true,
+    "rollout_line": 9,
+    "instruction_sha256": "a641eb2dc96bcc40e3465d93367329dcd069c6a66b0768c5b12c85e569afb461"
+  }
+]

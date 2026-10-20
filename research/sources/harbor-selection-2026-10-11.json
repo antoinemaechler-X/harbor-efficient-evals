@@ -1,0 +1,235 @@
+{
+  "observed_local_date": "2026-10-11",
+  "timezone": "America/Los_Angeles",
+  "recorded_at_utc": "2026-10-12T01:13:27.621819+00:00",
+  "scope": "Offline Harbor selection contract prototype; no live execution or paid/model calls",
+  "repositories": [
+    {
+      "name": "harbor",
+      "url": "https://github.com/harbor-framework/harbor",
+      "commit": "17d91f43ffad95d265ed0e32a35d93bc85083516",
+      "current_upstream_head_verified": false,
+      "head_check_limitation": "git ls-remote failed DNS; no upstream source freshness claim"
+    },
+    {
+      "name": "efficiently-evaluating-llms",
+      "url": "https://github.com/skbwu/efficiently-evaluating-llms",
+      "commit": "10f05caa56ee553f2a3e31195a7313e13922a71b"
+    }
+  ],
+  "web_checks": [
+    {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/main/CONTRIBUTING.md",
+      "status": "read via web on 2026-10-11 local",
+      "observation": "Policy still asks for human first/last drafts and design RFC before interfaces/core changes; this does not verify current code HEAD"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/main/src/harbor/models/job/plan.py",
+      "status": "fetch failed; path also absent in local pin",
+      "resolution": "Found actual pinned implementation in src/harbor/job_plan.py"
+    }
+  ],
+  "inspected_files": [
+    {
+      "path": "vendor/harbor/src/harbor/job_plan.py",
+      "sha256": "36b894058ecc08a9c86c6c50acf2f773c8a307e9c8e866eb71e38310e39c553b"
+    },
+    {
+      "path": "vendor/harbor/src/harbor/job.py",
+      "sha256": "bb1071e2db578efca424a6f84aa77060a98006db9fe070deaeb2e95c285b05db"
+    },
+    {
+      "path": "vendor/harbor/src/harbor/models/job/config.py",
+      "sha256": "bc52e7daca07ab492158cda4d2a6ac9a63093146f452068d79752633c087dbd8"
+    },
+    {
+      "path": "vendor/harbor/src/harbor/models/job/lock.py",
+      "sha256": "b22ee0fb2941d0455f088a98071d285e88e0a12f6fbfba276b02e5df43f5a4da"
+    },
+    {
+      "path": "vendor/harbor/src/harbor/models/trial/config.py",
+      "sha256": "829d4dbd802ce913ccb1f29f149f5ad83ebb52d6c5e0fb1fb9456790f266f4c2"
+    },
+    {
+      "path": "vendor/harbor/src/harbor/models/trial/result.py",
+      "sha256": "66130539641e97e6f07569a5264c2d2d2ffda962a68b0be13255a1f8539edcb7"
+    },
+    {
+      "path": "vendor/harbor/CONTRIBUTING.md",
+      "sha256": "f937accbd372ea8c1ad426d7c1ab53edd9de44ae4c18da36af1b27c1fbd0943a"
+    },
+    {
+      "path": "vendor/efficiently-evaluating-llms/faq_final.py",
+      "sha256": "487339aaf35deacba7a6c83b726ed624f25f914a3490fec96fa81f92acd6dbe7"
+    }
+  ],
+  "prototype_files": [
+    {
+      "path": "experiments/harbor-selection-prototype/selection.py",
+      "sha256": "57617c49791ff83b3dfa835e72837ff24fc53ae6f8a9f5b9a1bfe14e7e65796b"
+    },
+    {
+      "path": "experiments/harbor-selection-prototype/test_selection.py",
+      "sha256": "8a1c839cb9d52402667065809d5f50223a90ff886891029f4b24054d5859d8c7"
+    },
+    {
+      "path": "experiments/harbor-selection-prototype/demo.py",
+      "sha256": "4e9dbac278617faaa35ba94bd0c240fbea225cc138436a4771f7d35c133ca0f2"
+    },
+    {
+      "path": "experiments/harbor-selection-prototype/fixtures/manifest.json",
+      "sha256": "4912b883bcf217a19ffe48c0b79b740fba207e09870066d3f4caeb1148cf1916"
+    },
+    {
+      "path": "experiments/harbor-selection-prototype/fixtures/target-outcomes.json",
+      "sha256": "1c31012e6288e86b8beeee1a49654cf8299e6fa52af67170f14d3aeed37ee6c2"
+    }
+  ],
+  "validation": {
+    "python_version": "3.14.6",
+    "dependencies": "Python standard library only",
+    "prototype_unittest": {
+      "command": "python3 -m unittest discover -s experiments/harbor-selection-prototype -p 'test_*.py'",
+      "passed": 16,
+      "failed": 0
+    },
+    "exact_estimator_check": {
+      "binary_banks": 8,
+      "draw_sequences_per_bank": 9,
+      "estimator_implementation_used": true
+    },
+    "exact_bound_check": {
+      "binary_banks": 4,
+      "draw_sequences_per_bank": 256
+    },
+    "cli_flow": {
+      "commands": [
+        "plan",
+        "dispatch",
+        "observe for each of 6 unique selected units",
+        "report"
+      ],
+      "status": "passed; generated report equals saved report-v2.json"
+    },
+    "existing_statistical_audits_system_python": {
+      "status": "dependency error before tests",
+      "error": "ModuleNotFoundError: No module named 'numpy'"
+    },
+    "existing_statistical_audits_bundled_python": {
+      "status": "passed",
+      "tests": 5,
+      "numpy": "2.3.5"
+    }
+  },
+  "result": "experiments/harbor-selection-prototype/results/synthetic-demo-2026-10-11/report-v2.json",
+  "prototype_files_stage": "Initial pre-adapter snapshot; final source hashes below.",
+  "initial_snapshot_limitations": [
+    "Synthetic fixture only; no claim of real evaluation savings",
+    "Frozen FAQ importance correction and simple proposals only; factor model and adaptive active-learning policy not implemented",
+    "Native Harbor executor/lock adapter and stochastic rerun target not implemented",
+    "Current upstream code HEAD not verified"
+  ],
+  "adapter_follow_up": {
+    "recorded_at_utc": "2026-10-12T01:20:48.461031+00:00",
+    "tests_passed": 22,
+    "tests_failed": 0,
+    "runtime": "Python 3.12.14 bundled runtime, standard-library prototype",
+    "files": [
+      {
+        "path": "experiments/harbor-selection-prototype/selection.py",
+        "sha256": "33057b999557ccaeb0cadc3ae05cc0f7ec695e20a466d0490281bb10dd1db62b"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/harbor_adapter.py",
+        "sha256": "d132a8c1d9056dca04a8c00b3b1e4f389836602ca59bb7ca82bf80a9fa98b67d"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/test_harbor_adapter.py",
+        "sha256": "d17a804ab818d544c995c474d787528713bca4df16b16c912c16973a133a5787"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/ADAPTER.md",
+        "sha256": "c5658b7e07eb1b6c2e50e16152da30c4920e902f6fd9d100108cee0930f63577"
+      }
+    ],
+    "result": "experiments/harbor-selection-prototype/results/harbor-schema-demo-v2-2026-10-11/report.json",
+    "details": "Resolved JSON identity mapping implemented; no installed-Harbor or live-executor validation."
+  },
+  "limitations": [
+    "Synthetic task/outcome fixtures; no measured live savings",
+    "Selection engine uses supplied fixed predictions; adaptive FAQ replay is a separate component",
+    "Actual pinned-source schema roundtrip and JobPlan construction verified; native exported lock metadata lacks source commit under installed0.24.0 dependency runtime and is correctly rejected",
+    "Loaded-source versus installed-distribution identity policy and live executor integration remain unresolved; no jobs/trials/agents/environments were started",
+    "Stochastic rerun target remains unsupported",
+    "Current upstream HEAD not verified"
+  ],
+  "actual_runtime_follow_up": {
+    "recorded_at_utc": "2026-10-12T01:34:19.057009+00:00",
+    "result": "experiments/harbor-selection-prototype/results/actual-runtime-2026-10-11/validation.json",
+    "checks": {
+      "actual_JobPlan_from_resolved": "passed, two already-local task fixtures",
+      "actual_pydantic_models": "passed: JobLock, TrialLock, TrialConfig, TrialResult",
+      "expanded_schema_adapter_roundtrip": "passed, on synthetic outcome fixtures",
+      "native_export_adapter": {
+        "reason": "Adapter only supports JobLock schema 3 at the inspected Harbor commit",
+        "status": "rejected"
+      },
+      "native_per_trial_config_lock_consistency": "passed"
+    },
+    "source_commit": "17d91f43ffad95d265ed0e32a35d93bc85083516",
+    "source_verification": "Git HEAD equals pin; four actual imported planner/schema files match recorded inspection hashes. Direct local git-show blob check timed out during setup and was not used as evidence.",
+    "python": "3.13.5",
+    "installed_dependency_runtime": {
+      "dirhash": "0.5.0",
+      "harbor": "0.24.0",
+      "pathspec": "1.1.1",
+      "platformdirs": "4.12.4",
+      "pydantic": "2.14.0",
+      "shortuuid": "1.0.13"
+    },
+    "native_harbor_lock_info": {
+      "git_commit_hash": null,
+      "is_editable": false,
+      "version": "0.24.0"
+    },
+    "files": [
+      {
+        "path": "experiments/harbor-selection-prototype/validate_runtime.py",
+        "sha256": "e760381fe89c8f806a87f7755f4f3cb68f6c854ae3168c74bc49d7cb9fe16ece"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/ADAPTER.md",
+        "sha256": "7ce4224c5e5a3f2bf82f051a5c44117dffbfe988a4bfc908178f9054a5042bb4"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/README.md",
+        "sha256": "6fa97a41bc466562da662a4426aea46b14c3bfe541a464e221a1e2d8153aa2c2"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/fixtures/runtime-task-0/instruction.md",
+        "sha256": "ad4dded6598f1d13ce34b1d99f2c0db9b02c449c6ee507e4e8be8f50b3dd81c5"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/fixtures/runtime-task-0/task.toml",
+        "sha256": "3af638099026c6840f5a0dc6d55cd845c3116a616e4fd290c08bdca91645902b"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/fixtures/runtime-task-1/instruction.md",
+        "sha256": "ad4dded6598f1d13ce34b1d99f2c0db9b02c449c6ee507e4e8be8f50b3dd81c5"
+      },
+      {
+        "path": "experiments/harbor-selection-prototype/fixtures/runtime-task-1/task.toml",
+        "sha256": "5f2e05a5252fe1e62ee1fc889780cb219aed6614bad71c68b0fc49ccdbc5021d"
+      }
+    ],
+    "execution": {
+      "agents_instantiated": 0,
+      "environments_instantiated": 0,
+      "installs": 0,
+      "jobs_started": 0,
+      "network_calls": 0,
+      "trials_started": 0
+    },
+    "source_module_bytes_unchanged": true
+  }
+}

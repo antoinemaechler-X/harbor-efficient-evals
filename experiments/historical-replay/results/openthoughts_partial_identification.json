@@ -1,0 +1,441 @@
+{
+  "source": "experiments/data-audits/results/openthoughts_trials.csv",
+  "source_sha256": "3ba2f2f0fcd8645b05fdf307582fe52b99f3a8fc00127274aff10dac649bad18",
+  "estimand": "Equal-task mean of recorded attempt scores on 87 shared task names; unscored results bounded in [0,1].",
+  "warning": "Task names do not establish revision identity. Bounds leave timeout semantics unresolved; numeric-only mean targets a selected subset.",
+  "models": 18,
+  "all_attempts": 4723,
+  "shared_task_names": [
+    "adaptive-rejection-sampler",
+    "bn-fit-modify",
+    "break-filter-js-from-html",
+    "build-cython-ext",
+    "build-pmars",
+    "caffe-cifar-10",
+    "cancel-async-tasks",
+    "chess-best-move",
+    "circuit-fibsqrt",
+    "cobol-modernization",
+    "code-from-image",
+    "compile-compcert",
+    "configure-git-webserver",
+    "constraints-scheduling",
+    "count-dataset-tokens",
+    "crack-7z-hash",
+    "custom-memory-heap-crash",
+    "db-wal-recovery",
+    "distribution-search",
+    "dna-assembly",
+    "dna-insert",
+    "extract-elf",
+    "extract-moves-from-video",
+    "feal-differential-cryptanalysis",
+    "feal-linear-cryptanalysis",
+    "filter-js-from-html",
+    "financial-document-processor",
+    "fix-code-vulnerability",
+    "fix-git",
+    "fix-ocaml-gc",
+    "gcode-to-text",
+    "git-leak-recovery",
+    "git-multibranch",
+    "gpt2-codegolf",
+    "headless-terminal",
+    "hf-model-inference",
+    "install-windows-3.11",
+    "kv-store-grpc",
+    "large-scale-text-editing",
+    "largest-eigenval",
+    "llm-inference-batching-scheduler",
+    "log-summary-date-ranges",
+    "mailman",
+    "make-doom-for-mips",
+    "make-mips-interpreter",
+    "mcmc-sampling-stan",
+    "merge-diff-arc-agi-task",
+    "model-extraction-relu-logits",
+    "modernize-scientific-stack",
+    "mteb-leaderboard",
+    "mteb-retrieve",
+    "multi-source-data-merger",
+    "nginx-request-logging",
+    "openssl-selfsigned-cert",
+    "overfull-hbox",
+    "password-recovery",
+    "path-tracing",
+    "path-tracing-reverse",
+    "polyglot-c-py",
+    "polyglot-rust-c",
+    "portfolio-optimization",
+    "protein-assembly",
+    "prove-plus-comm",
+    "pypi-server",
+    "pytorch-model-cli",
+    "pytorch-model-recovery",
+    "qemu-alpine-ssh",
+    "qemu-startup",
+    "query-optimize",
+    "raman-fitting",
+    "regex-log",
+    "reshard-c4-data",
+    "rstan-to-pystan",
+    "sam-cell-seg",
+    "sanitize-git-repo",
+    "schemelike-metacircular-eval",
+    "sparql-university",
+    "sqlite-db-truncate",
+    "sqlite-with-gcov",
+    "torch-pipeline-parallelism",
+    "torch-tensor-parallelism",
+    "train-fasttext",
+    "tune-mjcf",
+    "video-processing",
+    "vulnerable-secret",
+    "winning-avg-corewars",
+    "write-compressor"
+  ],
+  "by_model": [
+    {
+      "model": "hosted_vllm/laion/100k_beta1_0.91__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 260,
+      "observed_numeric_attempts": 88,
+      "unknown_attempts": 172,
+      "equal_task_lower_bound": 0.07279693486590037,
+      "equal_task_upper_bound": 0.735632183908046,
+      "numeric_only_attempt_mean": 0.2159090909090909,
+      "outcome_counts": {
+        "0.0": 69,
+        "AgentTimeoutError": 129,
+        "SummarizationTimeoutError": 43,
+        "1.0": 19
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_beta1_0.91__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_beta1_0.93__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 259,
+      "observed_numeric_attempts": 98,
+      "unknown_attempts": 161,
+      "equal_task_lower_bound": 0.06896551724137931,
+      "equal_task_upper_bound": 0.6934865900383143,
+      "numeric_only_attempt_mean": 0.1836734693877551,
+      "outcome_counts": {
+        "AgentTimeoutError": 120,
+        "1.0": 18,
+        "0.0": 80,
+        "SummarizationTimeoutError": 41
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_beta1_0.93__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_beta1_0.95__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 259,
+      "observed_numeric_attempts": 102,
+      "unknown_attempts": 157,
+      "equal_task_lower_bound": 0.0842911877394636,
+      "equal_task_upper_bound": 0.685823754789272,
+      "numeric_only_attempt_mean": 0.21568627450980393,
+      "outcome_counts": {
+        "AgentTimeoutError": 129,
+        "0.0": 80,
+        "SummarizationTimeoutError": 28,
+        "1.0": 22
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_beta1_0.95__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_beta2_0.95__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 260,
+      "observed_numeric_attempts": 99,
+      "unknown_attempts": 161,
+      "equal_task_lower_bound": 0.0842911877394636,
+      "equal_task_upper_bound": 0.7049808429118775,
+      "numeric_only_attempt_mean": 0.2222222222222222,
+      "outcome_counts": {
+        "0.0": 77,
+        "AgentTimeoutError": 125,
+        "SummarizationTimeoutError": 36,
+        "1.0": 22
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_beta2_0.95__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_beta2_0.998__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 261,
+      "observed_numeric_attempts": 93,
+      "unknown_attempts": 168,
+      "equal_task_lower_bound": 0.06130268199233716,
+      "equal_task_upper_bound": 0.7049808429118775,
+      "numeric_only_attempt_mean": 0.17204301075268819,
+      "outcome_counts": {
+        "AgentTimeoutError": 134,
+        "0.0": 77,
+        "SummarizationTimeoutError": 34,
+        "1.0": 16
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_beta2_0.998__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_gn5e-2__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 261,
+      "observed_numeric_attempts": 123,
+      "unknown_attempts": 138,
+      "equal_task_lower_bound": 0.034482758620689655,
+      "equal_task_upper_bound": 0.5632183908045977,
+      "numeric_only_attempt_mean": 0.07317073170731707,
+      "outcome_counts": {
+        "0.0": 114,
+        "AgentTimeoutError": 121,
+        "SummarizationTimeoutError": 17,
+        "1.0": 9
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_gn5e-2__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_gn5e-4__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 260,
+      "observed_numeric_attempts": 103,
+      "unknown_attempts": 157,
+      "equal_task_lower_bound": 0.07662835249042145,
+      "equal_task_upper_bound": 0.6819923371647509,
+      "numeric_only_attempt_mean": 0.1941747572815534,
+      "outcome_counts": {
+        "SummarizationTimeoutError": 30,
+        "0.0": 83,
+        "AgentTimeoutError": 127,
+        "1.0": 20
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_gn5e-4__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_lr1e-3__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 261,
+      "observed_numeric_attempts": 105,
+      "unknown_attempts": 156,
+      "equal_task_lower_bound": 0.03065134099616858,
+      "equal_task_upper_bound": 0.6283524904214559,
+      "numeric_only_attempt_mean": 0.0761904761904762,
+      "outcome_counts": {
+        "0.0": 97,
+        "AgentTimeoutError": 144,
+        "1.0": 8,
+        "SummarizationTimeoutError": 12
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_lr1e-3__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_lr1e-4__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 260,
+      "observed_numeric_attempts": 107,
+      "unknown_attempts": 153,
+      "equal_task_lower_bound": 0.08045977011494253,
+      "equal_task_upper_bound": 0.6704980842911877,
+      "numeric_only_attempt_mean": 0.19626168224299065,
+      "outcome_counts": {
+        "AgentTimeoutError": 122,
+        "SummarizationTimeoutError": 31,
+        "0.0": 86,
+        "1.0": 21
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_lr1e-4__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_lr1e-6__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 261,
+      "observed_numeric_attempts": 75,
+      "unknown_attempts": 186,
+      "equal_task_lower_bound": 0.0421455938697318,
+      "equal_task_upper_bound": 0.7547892720306514,
+      "numeric_only_attempt_mean": 0.14666666666666667,
+      "outcome_counts": {
+        "0.0": 64,
+        "AgentTimeoutError": 155,
+        "SummarizationTimeoutError": 31,
+        "1.0": 11
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_lr1e-6__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_warmup0.005__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 259,
+      "observed_numeric_attempts": 100,
+      "unknown_attempts": 159,
+      "equal_task_lower_bound": 0.06896551724137931,
+      "equal_task_upper_bound": 0.685823754789272,
+      "numeric_only_attempt_mean": 0.18,
+      "outcome_counts": {
+        "AgentTimeoutError": 114,
+        "0.0": 82,
+        "SummarizationTimeoutError": 45,
+        "1.0": 18
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_warmup0.005__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_warmup0.15__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 259,
+      "observed_numeric_attempts": 96,
+      "unknown_attempts": 163,
+      "equal_task_lower_bound": 0.08045977011494253,
+      "equal_task_upper_bound": 0.7126436781609196,
+      "numeric_only_attempt_mean": 0.21875,
+      "outcome_counts": {
+        "0.0": 75,
+        "AgentTimeoutError": 132,
+        "1.0": 21,
+        "SummarizationTimeoutError": 31
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_warmup0.15__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_warmup0__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 259,
+      "observed_numeric_attempts": 107,
+      "unknown_attempts": 152,
+      "equal_task_lower_bound": 0.09195402298850575,
+      "equal_task_upper_bound": 0.6819923371647509,
+      "numeric_only_attempt_mean": 0.22429906542056074,
+      "outcome_counts": {
+        "0.0": 83,
+        "SummarizationTimeoutError": 33,
+        "AgentTimeoutError": 119,
+        "1.0": 24
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_warmup0__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_wd0.02__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 261,
+      "observed_numeric_attempts": 93,
+      "unknown_attempts": 168,
+      "equal_task_lower_bound": 0.09578544061302682,
+      "equal_task_upper_bound": 0.739463601532567,
+      "numeric_only_attempt_mean": 0.26881720430107525,
+      "outcome_counts": {
+        "1.0": 25,
+        "0.0": 68,
+        "AgentTimeoutError": 126,
+        "SummarizationTimeoutError": 42
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_wd0.02__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_wd0.04__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 260,
+      "observed_numeric_attempts": 85,
+      "unknown_attempts": 175,
+      "equal_task_lower_bound": 0.0842911877394636,
+      "equal_task_upper_bound": 0.7586206896551724,
+      "numeric_only_attempt_mean": 0.25882352941176473,
+      "outcome_counts": {
+        "AgentTimeoutError": 138,
+        "0.0": 63,
+        "SummarizationTimeoutError": 37,
+        "1.0": 22
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_wd0.04__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_wd0.08__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 260,
+      "observed_numeric_attempts": 100,
+      "unknown_attempts": 160,
+      "equal_task_lower_bound": 0.06513409961685823,
+      "equal_task_upper_bound": 0.6819923371647509,
+      "numeric_only_attempt_mean": 0.17,
+      "outcome_counts": {
+        "0.0": 83,
+        "AgentTimeoutError": 126,
+        "SummarizationTimeoutError": 34,
+        "1.0": 17
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_wd0.08__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_wd0__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 261,
+      "observed_numeric_attempts": 104,
+      "unknown_attempts": 157,
+      "equal_task_lower_bound": 0.09578544061302681,
+      "equal_task_upper_bound": 0.6973180076628352,
+      "numeric_only_attempt_mean": 0.2403846153846154,
+      "outcome_counts": {
+        "AgentTimeoutError": 117,
+        "SummarizationTimeoutError": 40,
+        "1.0": 25,
+        "0.0": 79
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_wd0__Qwen3-8B_DCAgent2_terminal_bench_2"
+      ]
+    },
+    {
+      "model": "hosted_vllm/laion/100k_wd1e-3__Qwen3-8B",
+      "tasks": 87,
+      "attempts": 205,
+      "observed_numeric_attempts": 64,
+      "unknown_attempts": 141,
+      "equal_task_lower_bound": 0.0842911877394636,
+      "equal_task_upper_bound": 0.7892720306513411,
+      "numeric_only_attempt_mean": 0.28125,
+      "outcome_counts": {
+        "0.0": 46,
+        "1.0": 18,
+        "SummarizationTimeoutError": 19,
+        "AgentTimeoutError": 122
+      },
+      "source_repositories": [
+        "DCAgent2/eval-laion_100k_wd1e-3__Qwen3-8B_DCAgent2_terminal_bench_2-traces"
+      ]
+    }
+  ]
+}

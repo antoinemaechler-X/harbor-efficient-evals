@@ -1,0 +1,512 @@
+{
+  "exact_at100": [
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "uniform_srs",
+      "targets": 15,
+      "rows": 15,
+      "mean_exact_rmse_pp": 4.200639661480935,
+      "mean_exact_variance": 0.0017828182545418343,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "historical_unit_srs",
+      "targets": 15,
+      "rows": 15,
+      "mean_exact_rmse_pp": 3.004378460019717,
+      "mean_exact_variance": 0.0009090343212011945,
+      "median_variance_ratio": 0.49683283149325297
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "historical_power_srs",
+      "targets": 15,
+      "rows": 15,
+      "mean_exact_rmse_pp": 2.998443026659401,
+      "mean_exact_variance": 0.0009057852505246736,
+      "median_variance_ratio": 0.5006608374346333
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "uniform_srs",
+      "targets": 15,
+      "rows": 300,
+      "mean_exact_rmse_pp": 3.915009224787337,
+      "mean_exact_variance": 0.0015482617501670008,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "historical_unit_srs",
+      "targets": 15,
+      "rows": 300,
+      "mean_exact_rmse_pp": 2.7956479658720226,
+      "mean_exact_variance": 0.000787369710850272,
+      "median_variance_ratio": 0.4965196966372559
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "historical_power_srs",
+      "targets": 15,
+      "rows": 300,
+      "mean_exact_rmse_pp": 2.790282279986678,
+      "mean_exact_variance": 0.0007845682013111532,
+      "median_variance_ratio": 0.49599017790112065
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "uniform_srs",
+      "targets": 12,
+      "rows": 12,
+      "mean_exact_rmse_pp": 4.316544981674371,
+      "mean_exact_variance": 0.0018781888617255028,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "historical_unit_srs",
+      "targets": 12,
+      "rows": 12,
+      "mean_exact_rmse_pp": 3.1625164894056215,
+      "mean_exact_variance": 0.001006638332746145,
+      "median_variance_ratio": 0.521035797716833
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "historical_power_srs",
+      "targets": 12,
+      "rows": 12,
+      "mean_exact_rmse_pp": 3.1797204781806245,
+      "mean_exact_variance": 0.0010177054735090046,
+      "median_variance_ratio": 0.5287639578344587
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "uniform_srs",
+      "targets": 12,
+      "rows": 240,
+      "mean_exact_rmse_pp": 4.020945760338809,
+      "mean_exact_variance": 0.001629482030728123,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "historical_unit_srs",
+      "targets": 12,
+      "rows": 240,
+      "mean_exact_rmse_pp": 2.940518197818253,
+      "mean_exact_variance": 0.0008709077768596681,
+      "median_variance_ratio": 0.5238053876493997
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "historical_power_srs",
+      "targets": 12,
+      "rows": 240,
+      "mean_exact_rmse_pp": 2.9564198763499494,
+      "mean_exact_variance": 0.0008800051387370132,
+      "median_variance_ratio": 0.5353522150904038
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "uniform_srs",
+      "targets": 4,
+      "rows": 4,
+      "mean_exact_rmse_pp": 3.842570895224657,
+      "mean_exact_variance": 0.0015022356973481102,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "historical_unit_srs",
+      "targets": 4,
+      "rows": 4,
+      "mean_exact_rmse_pp": 3.175278020076158,
+      "mean_exact_variance": 0.001019569174365311,
+      "median_variance_ratio": 0.6884354573492117
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "historical_power_srs",
+      "targets": 4,
+      "rows": 4,
+      "mean_exact_rmse_pp": 3.0632808749335654,
+      "mean_exact_variance": 0.0009596167941665161,
+      "median_variance_ratio": 0.6219173999627747
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "uniform_srs",
+      "targets": 4,
+      "rows": 80,
+      "mean_exact_rmse_pp": 3.5480343772250107,
+      "mean_exact_variance": 0.0012818753507014028,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "historical_unit_srs",
+      "targets": 4,
+      "rows": 80,
+      "mean_exact_rmse_pp": 2.9262172526735046,
+      "mean_exact_variance": 0.000867733867735471,
+      "median_variance_ratio": 0.6861874621992917
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "historical_power_srs",
+      "targets": 4,
+      "rows": 80,
+      "mean_exact_rmse_pp": 2.824049648859643,
+      "mean_exact_variance": 0.0008171518389894189,
+      "median_variance_ratio": 0.6296545378767143
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "uniform_srs",
+      "targets": 1,
+      "rows": 1,
+      "mean_exact_rmse_pp": 4.655060898793129,
+      "mean_exact_variance": 0.002166959197147269,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "historical_unit_srs",
+      "targets": 1,
+      "rows": 1,
+      "mean_exact_rmse_pp": 3.973012020932302,
+      "mean_exact_variance": 0.0015784824518472575,
+      "median_variance_ratio": 0.728432013821616
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "historical_power_srs",
+      "targets": 1,
+      "rows": 1,
+      "mean_exact_rmse_pp": 4.0234477699656646,
+      "mean_exact_variance": 0.0016188131957641683,
+      "median_variance_ratio": 0.7470436904835509
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "uniform_srs",
+      "targets": 1,
+      "rows": 20,
+      "mean_exact_rmse_pp": 4.298662020082426,
+      "mean_exact_variance": 0.001848036873747495,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "historical_unit_srs",
+      "targets": 1,
+      "rows": 20,
+      "mean_exact_rmse_pp": 3.6759690594041246,
+      "mean_exact_variance": 0.0013519382765531064,
+      "median_variance_ratio": 0.7219433349399965
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "historical_power_srs",
+      "targets": 1,
+      "rows": 20,
+      "mean_exact_rmse_pp": 3.7174030935489086,
+      "mean_exact_variance": 0.0013822432717606596,
+      "median_variance_ratio": 0.7415318587836699
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "uniform_srs",
+      "targets": 3,
+      "rows": 3,
+      "mean_exact_rmse_pp": 3.9549627305881137,
+      "mean_exact_variance": 0.0015831863338500543,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "historical_unit_srs",
+      "targets": 3,
+      "rows": 3,
+      "mean_exact_rmse_pp": 3.408659677450459,
+      "mean_exact_variance": 0.0011667095341232243,
+      "median_variance_ratio": 0.6743490461485064
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "bank": "full",
+      "method": "historical_power_srs",
+      "targets": 3,
+      "rows": 3,
+      "mean_exact_rmse_pp": 3.2664844795871124,
+      "mean_exact_variance": 0.001081543387119732,
+      "median_variance_ratio": 0.6861732231465871
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "uniform_srs",
+      "targets": 3,
+      "rows": 60,
+      "mean_exact_rmse_pp": 3.615434562784118,
+      "mean_exact_variance": 0.0013236440881763528,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "historical_unit_srs",
+      "targets": 3,
+      "rows": 60,
+      "mean_exact_rmse_pp": 3.1296505264984655,
+      "mean_exact_variance": 0.000984759118236473,
+      "median_variance_ratio": 0.7141654978962133
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "bank": "random_500",
+      "method": "historical_power_srs",
+      "targets": 3,
+      "rows": 60,
+      "mean_exact_rmse_pp": 2.993861469363064,
+      "mean_exact_variance": 0.0009093964818280369,
+      "median_variance_ratio": 0.6918104799620832
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "uniform_srs",
+      "targets": 1,
+      "rows": 1,
+      "mean_exact_rmse_pp": 4.503373115999327,
+      "mean_exact_variance": 0.0020280369421905487,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "historical_unit_srs",
+      "targets": 1,
+      "rows": 1,
+      "mean_exact_rmse_pp": 3.6981140835838615,
+      "mean_exact_variance": 0.0013676047775201302,
+      "median_variance_ratio": 0.6743490461485064
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "bank": "full",
+      "method": "historical_power_srs",
+      "targets": 1,
+      "rows": 1,
+      "mean_exact_rmse_pp": 3.769808620513694,
+      "mean_exact_variance": 0.0014211457035299363,
+      "median_variance_ratio": 0.7007494163271556
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "uniform_srs",
+      "targets": 1,
+      "rows": 20,
+      "mean_exact_rmse_pp": 4.1259280551287425,
+      "mean_exact_variance": 0.001702592384769539,
+      "median_variance_ratio": 1.0
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "historical_unit_srs",
+      "targets": 1,
+      "rows": 20,
+      "mean_exact_rmse_pp": 3.419407701669618,
+      "mean_exact_variance": 0.001169698997995992,
+      "median_variance_ratio": 0.6942796330828198
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "bank": "random_500",
+      "method": "historical_power_srs",
+      "targets": 1,
+      "rows": 20,
+      "mean_exact_rmse_pp": 3.4718848397837467,
+      "mean_exact_variance": 0.0012055835450603095,
+      "median_variance_ratio": 0.7082698310665783
+    }
+  ],
+  "matched_size_at100": [
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "method": "uniform_srs",
+      "random500_to_full_mean_variance_ratio": 0.8684349883801745
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "method": "historical_unit_srs",
+      "random500_to_full_mean_variance_ratio": 0.8661605975557057
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "leave_condition_out",
+      "method": "historical_power_srs",
+      "random500_to_full_mean_variance_ratio": 0.8661746267746072
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "method": "uniform_srs",
+      "random500_to_full_mean_variance_ratio": 0.8675815643114337
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "method": "historical_unit_srs",
+      "random500_to_full_mean_variance_ratio": 0.865164526850275
+    },
+    {
+      "cohort": "declared_single_attempt",
+      "scenario": "earlier_submissions_only",
+      "method": "historical_power_srs",
+      "random500_to_full_mean_variance_ratio": 0.8646952990267345
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "method": "uniform_srs",
+      "random500_to_full_mean_variance_ratio": 0.8533117359441608
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "method": "historical_unit_srs",
+      "random500_to_full_mean_variance_ratio": 0.8510789552613157
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "leave_condition_out",
+      "method": "historical_power_srs",
+      "random500_to_full_mean_variance_ratio": 0.8515397437361062
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "method": "uniform_srs",
+      "random500_to_full_mean_variance_ratio": 0.8528249522097026
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "method": "historical_unit_srs",
+      "random500_to_full_mean_variance_ratio": 0.8564797631870837
+    },
+    {
+      "cohort": "swe_agent_family",
+      "scenario": "earlier_submissions_only",
+      "method": "historical_power_srs",
+      "random500_to_full_mean_variance_ratio": 0.8538621228054453
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "method": "uniform_srs",
+      "random500_to_full_mean_variance_ratio": 0.8360633615106211
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "method": "historical_unit_srs",
+      "random500_to_full_mean_variance_ratio": 0.8440482308876595
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "leave_condition_out",
+      "method": "historical_power_srs",
+      "random500_to_full_mean_variance_ratio": 0.8408321780320427
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "method": "uniform_srs",
+      "random500_to_full_mean_variance_ratio": 0.8395273031518419
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "method": "historical_unit_srs",
+      "random500_to_full_mean_variance_ratio": 0.8552902250875436
+    },
+    {
+      "cohort": "amazon_releases",
+      "scenario": "earlier_submissions_only",
+      "method": "historical_power_srs",
+      "random500_to_full_mean_variance_ratio": 0.8483180451278154
+    }
+  ],
+  "faq": [],
+  "note": "Equal weight per target and subbank; selected targets are correlated submissions, not independent model replicates."
+}

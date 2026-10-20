@@ -1,0 +1,47 @@
+{
+  "job_name": "qwen-tb4-cloud",
+  "jobs_dir": "/opt/harbor-evals/results/jobs",
+  "n_attempts": 1,
+  "n_concurrent_trials": 5,
+  "timeout_multiplier": 1.0,
+  "environment": {
+    "type": "docker",
+    "delete": true
+  },
+  "agents": [
+    {
+      "name": "terminus-2",
+      "model_name": "openrouter/qwen/qwen3-coder",
+      "kwargs": {
+        "llm_call_kwargs": {
+          "extra_body": {
+            "provider": {
+              "max_price": {
+                "prompt": 0.35,
+                "completion": 2.0
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "name": "terminal-bench/terminal-bench",
+      "version": "4.0.0",
+      "task_names": [
+        "terminal-bench/session-window-debug",
+        "terminal-bench/wal-recovery-ordering",
+        "terminal-bench/bun-sourcemap-leak",
+        "terminal-bench/embedding-drift-monitor",
+        "terminal-bench/vllm-deepseek-streaming",
+        "terminal-bench/react-lead-form",
+        "terminal-bench/nextjs-performance",
+        "terminal-bench/risk-scorer-replay",
+        "terminal-bench/production-planning",
+        "terminal-bench/rs-archive-clone"
+      ]
+    }
+  ]
+}

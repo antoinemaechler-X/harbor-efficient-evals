@@ -1,0 +1,55 @@
+{
+  "cost_unit": "model_cost_usd_only",
+  "history": {
+    "artifact_sha256": "de40fd80c852ae5485f9edf99bba422534ea8a7abd9dedaccee4431a01cc6cdb",
+    "predictor": "synthetic-fixture-only",
+    "target_labels_excluded": true
+  },
+  "protocol": {
+    "adapter": "pinned-harbor-json-v1",
+    "bindings": {
+      "task-0__fixture": {
+        "agent_name": "oracle",
+        "config_sha256": "51607513b0f5a48d1e10da9883a43193ba79092b916d1d7132e843052267fe81",
+        "model_name": null,
+        "trial_lock_sha256": "e6f7df7e1bd33003482125382f81936ef4805b911ce7985c0e4ad2bc7f6e44ba"
+      },
+      "task-1__fixture": {
+        "agent_name": "oracle",
+        "config_sha256": "f8fa3ad09111bbe12527cb8cb6748455f5e6f683751e7c148720e371638408d5",
+        "model_name": null,
+        "trial_lock_sha256": "0cb76700e30d7a05af8fc0791ef1e38e02cf7ace52782610ffd8d7c4cb173bee"
+      }
+    },
+    "duplicate_semantics": "cache_one_fixed_outcome_per_resolved_trial",
+    "expected_agent_version": "synthetic-fixture-v1",
+    "harbor_commit": "17d91f43ffad95d265ed0e32a35d93bc85083516",
+    "job_lock_sha256": "79efda42f55fb9f49913fb28c080aa4ac4bb251078dc8d8b004654ed1a7e25ac",
+    "reward_key": "reward",
+    "timeout_policy": "missing_target_outcome"
+  },
+  "schema_version": 1,
+  "target": "fixed_task_attempt_bank_mean",
+  "units": [
+    {
+      "attempt_id": "task-0__fixture",
+      "harbor_task": {
+        "path": "/SYNTHETIC-NONEXECUTABLE/task-0"
+      },
+      "prediction": 0.3,
+      "prior_cost": 0.1,
+      "task_digest": "b57faf0d30745f909da0b46434db928d66be86910420ff45b9146ef9ac7b8814",
+      "unit_id": "task-0__fixture"
+    },
+    {
+      "attempt_id": "task-1__fixture",
+      "harbor_task": {
+        "path": "/SYNTHETIC-NONEXECUTABLE/task-1"
+      },
+      "prediction": 0.7,
+      "prior_cost": 0.1,
+      "task_digest": "3c3be97f7d1ed7b25bdf0ed144c0c5d84e6565683f7a9b62d5ef17aa3b8ed144",
+      "unit_id": "task-1__fixture"
+    }
+  ]
+}

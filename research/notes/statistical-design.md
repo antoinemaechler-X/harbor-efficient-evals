@@ -12,6 +12,52 @@ Fix the agent, including model, prompt/scaffold, tools, environment, sampling se
 
 Sampling uncertainty, run-to-run variation, and between-task generalization uncertainty are different quantities. An exact finite-bank interval collapses at a census of the stored bank; an interval for stochastic success or a task population need not.
 
+### Small-bank planning: exact calculations, 11 October 2026
+
+The [small-bank planning experiment](../../experiments/small-bank-planning/README.md)
+inverts the existing equal-tailed hypergeometric interval at every possible
+observed count. For **89 fixed binary outcomes**, uniform sampling without
+replacement needs **75 tasks** before this particular 95% interval has full
+width at most 0.10 for *every* possible observed count. Width at most 0.05 needs
+85 tasks. For 100 outcomes the corresponding counts are 79 and 94. These are
+fixed-budget properties of a classical baseline, **not lower bounds for all
+history-assisted methods**, and not evidence about TB4's task count or labels.
+The interval need not be centered on the sample mean; “full width 0.10” is the
+precise claim. [Full table](../../experiments/small-bank-planning/results/2026-10-11/precision_thresholds.csv).
+
+For stochastic attempts, suppose task j has success probability p_j, and m_j
+is a prediction fixed before observing this target run. Select n distinct
+tasks uniformly and run r independent attempts per selected task. For
+\(\widehat\mu=\bar m+\overline{(\bar Y-m)}_S\), the exact variance is
+
+\[
+\operatorname{Var}(\widehat\mu)
+=\frac{1-n/N}{n}S_{p-m}^{2}
++\frac{1}{nrN}\sum_{j=1}^{N}p_j(1-p_j),
+\quad
+S_{p-m}^{2}=\frac{1}{N-1}\sum_j[(p_j-m_j)-\overline{p-m}]^2.
+\]
+
+The law of total variance separates task sampling from attempt noise. An oracle
+m=p removes the first term, but the residual-corrected estimator still pays the
+second. At a census with N=89 and p_j=0.5, one attempt/task has standard error
+0.053; three attempts/task reduce it to 0.031. The associated normal reference
+half-widths are about 0.104 and 0.060, respectively; these are scale illustrations,
+not promised confidence bounds. Five exact tests, including enumeration of
+every sampled subset and Bernoulli outcome on a small bank, verify the formula.
+Correlated attempts or shared infrastructure shocks require covariance terms.
+
+Regression monitoring can be a better use case than estimating an absolute
+score very precisely, but its decision target matters. If exactly four of 89
+fixed tasks changed, observing at least one changed task with probability 95%
+requires 47 uniform distinct draws; at 17 draws, the chance of missing all four
+is 42.1%. This follows from
+\(\Pr(\text{miss all})=\binom{N-k}{n}/\binom{N}{n}\).
+It is a detection calculation for a specified changed subset, **not a generic
+significance test for a net score regression**: improvements can offset failures,
+and fresh attempt noise can mimic changes.
+[Change-detection table](../../experiments/small-bank-planning/results/2026-10-11/change_detection.csv).
+
 A score at budget B means the result of the specified policy at B. A verifier failure or timeout at B is not automatically censored: it can be the actual outcome of that bounded-budget policy. Stopping at an earlier audit checkpoint creates an unobserved counterfactual outcome at B. A success-time survival model changes the target and cannot identify behavior beyond all observed budgets without extra assumptions.
 
 ## 2. One-checkpoint randomized continuation
@@ -102,6 +148,26 @@ Limitations: fixed strata and fixed horizon; binary outcomes; equal audit probab
 
 This is a strong simple baseline precisely because it can handle rare errors without an asymptotic approximation. Improvements must be measured against it, rather than only against naive normal intervals.
 
+**11 October follow-up:** the public replay showed that adding separate
+Bonferroni bounds wastes substantial width, even with only two strata. A
+standard joint Neyman construction improves this: for each candidate pair
+\((K_1,K_2)\), enumerate the joint hypergeometric observation law, reject the
+least likely outcomes by likelihood ratio to the unrestricted maximum
+likelihood, and accept boundary ties so rejection probability is at most 0.05.
+Invert the accepted pairs and project onto \((K_1+K_2)/N\), taking the interval
+hull. The projection covers whenever the full pair is covered. Historical
+partitions and sample sizes must be fixed before current labels are observed.
+
+For two 250-task strata and 50 observations each, an exhaustive independent
+combinatorial audit of all 63,001 possible count pairs gives minimum projected
+coverage 95.0217%. Exact expected full widths across eleven held-out SWE targets
+are 15.435 points, versus 16.281 for exact SRS and 20.059 for two Bonferroni
+strata; eight targets benefit. Numerical guards, rational tiny-bank tests, and
+the [complete coverage audit](../../experiments/historical-replay/results/2026-10-11-joint-exact/validation.json)
+support the implementation. These modest gains do not establish optimal width,
+simultaneous model-comparison validity, stopped-time coverage, or measured live
+savings. [Code and exact expectation tables](../../experiments/historical-replay/README.md).
+
 For general bounded outcomes and fixed independent audit coins, the prototype also implements a Hoeffding interval. Its conservative range bound for a non-census coordinate is \(\max(m_i,1-m_i)/\pi_i\). It is finite-sample valid for the stated fixed design but often too wide to be useful. Neither prototype interval is an anytime-valid confidence sequence.
 
 ## 5. Combining task selection and continuation
@@ -137,6 +203,21 @@ Predictors and sampling policies may adapt to earlier observed results, but infe
 Repeatedly examining a fixed-n Wald interval and stopping when it is narrow is not a valid substitute for a confidence sequence. For anytime claims, specify the filtration, the conditional target, the allowed range or variance process, and how cost/time stopping enters the argument. A lower probability bound protects identifiability but may make generic bounds very wide.
 
 Asynchrony adds a separate selection problem: fast-completing outcomes may differ systematically from pending outcomes. Taking a mean of whatever has finished by the stopping time can be biased. A first implementation should dispatch randomized batches, wait for all required outcomes in each batch, and count all in-flight expense. More aggressive scheduling needs a delayed-feedback proof and explicit treatment of pending/censored work.
+
+**Exact check, 11 October 2026:** consider six fixed tasks with labels
+(0,0,0,1,1,1) and completion times (1,2,3,4,5,6). Select three uniformly.
+Averaging all three gives expectation 0.5. Averaging only the first two to finish
+gives **0.275**, even though initial selection was perfectly randomized. The
+[20-subset enumeration](../../experiments/small-bank-planning/results/2026-10-11/completion_order.json)
+isolates this bias without simulation noise. Durations are synthetic.
+
+A statistical batch need not force a resource scheduler to idle. A frozen plan
+can feed a shared work queue continuously, while reports require all planned
+outcomes and preserve the original draw probabilities. Adapting the next plan
+after a completed cohort is a separate decision from filling worker slots.
+Stopping after fast results, cancelling pending tasks based on those results,
+or replacing failed infrastructure attempts requires additional inference and
+outcome rules; a count of completed jobs is not an inclusion probability.
 
 ## 8. What a long trace can and cannot identify
 

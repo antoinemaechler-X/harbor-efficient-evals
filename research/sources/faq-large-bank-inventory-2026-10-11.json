@@ -1,0 +1,72 @@
+{
+  "recorded_at_utc": "2026-10-12T02:20:46.962113+00:00",
+  "date_local": "2026-10-11",
+  "repository_commit": "10f05caa56ee553f2a3e31195a7313e13922a71b",
+  "source_url": "https://github.com/skbwu/efficiently-evaluating-llms/tree/10f05caa56ee553f2a3e31195a7313e13922a71b/data/processed",
+  "paper": "https://arxiv.org/abs/2601.20251v3",
+  "method": "Read M1.csv and M2.csv directly from each existing ZIP using csv.reader; count rows excluding header and subtract the three metadata columns from header width. No extraction or source code execution. Archive hashes computed afterward.",
+  "records": [
+    {
+      "archive": "vendor/efficiently-evaluating-llms/data/processed/mmlu-pro.zip",
+      "sha256": "8e4e34cfb86659d3acae896aba56d01fc51ed5f8751077c33dd74b969054a874",
+      "archive_bytes": 29899569,
+      "questions": 12032,
+      "metadata_columns": [
+        "model",
+        "created_date",
+        "sha"
+      ],
+      "members": [
+        {
+          "name": "M1.csv",
+          "data_rows": 2212,
+          "csv_columns": 12035,
+          "uncompressed_bytes": 106303983,
+          "zip_crc32": 1802608583
+        },
+        {
+          "name": "M2.csv",
+          "data_rows": 2213,
+          "csv_columns": 12035,
+          "uncompressed_bytes": 106350858,
+          "zip_crc32": 3781455684
+        }
+      ]
+    },
+    {
+      "archive": "vendor/efficiently-evaluating-llms/data/processed/bbh+gpqa+ifeval+math+musr.zip",
+      "sha256": "550498f5e894e31a8acfd54becbc880f5ef4c58435ef205c60c472db1d4e871d",
+      "archive_bytes": 24138585,
+      "questions": 9574,
+      "metadata_columns": [
+        "model",
+        "created_date",
+        "sha"
+      ],
+      "members": [
+        {
+          "name": "M1.csv",
+          "data_rows": 2211,
+          "csv_columns": 9577,
+          "uncompressed_bytes": 85151826,
+          "zip_crc32": 1965014719
+        },
+        {
+          "name": "M2.csv",
+          "data_rows": 2212,
+          "csv_columns": 9577,
+          "uncompressed_bytes": 85189051,
+          "zip_crc32": 1354211742
+        }
+      ]
+    }
+  ],
+  "status": "Local availability and dimensions verified; batching replay on these larger banks remains planned, not completed.",
+  "limitations": [
+    "Row counts are model-result rows, not independently verified unique model families.",
+    "This inventory did not validate every label value, model-family independence, split leakage, or cost data.",
+    "Conventional question-level LLM evaluations, not multi-step Harbor agent trajectories."
+  ],
+  "paid_model_calls": 0,
+  "downloads": 0
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-12",
+  "verified_at_utc": "2026-10-12T20:36:57.458484+00:00",
+  "tests": {
+    "swe_ppi_comparison": 9,
+    "deepswe_extractor": 5,
+    "statistical_audits": 5
+  },
+  "runtime_note": "SystemPython lacksNumPy; statistical suite passes using bundledPython3.12/NumPy2.3.5. No projectdependency installation.",
+  "additional_checks": [
+    "PPI completedoutputhashes",
+    "Harbor1017trials/1016labels/onepreservedmissing andoutputhashes",
+    "ProgramBench25x200/20missing/4980numeric andoutputhashes"
+  ],
+  "paid_model_calls": 0,
+  "new_cloud_jobs": 0,
+  "artifacts": {
+    "research/notes/faq-oracle-check.md": "c7fa86b7e8072b6544335ff6fb93ce3f3f65c9a14e337bfbb5f3a200d202687c",
+    "research/notes/literature.md": "db40febff39c6285cc6d275f1f279aff91748e16a1fd9bfc5a6331b25dfa2346",
+    "research/notes/experiments-and-data.md": "214be6a6977d8648f94cb8b489008e8b021626295dcfec878b578a50e041910d",
+    "research/notes/evaluation-data-sources.md": "dee15645032790f4801a0f29a87a24daa6b46a3dbe64529e29f8ba10689ae720",
+    "research/sources/muse-wonder-benchmark-audit-2026-10-12.json": "69a5ec97f9e50b0a0fa14845d766e9e49453e6dba2617bd10634d3eb790ea088",
+    "research/sources/muse-harbor-inventory-2026-10-12.json": "5bc71e129ab8db47f4c46ae25456792b9d31893a5a1f7cf2dc1d6ac54d69fc49",
+    "experiments/swe-ppi-comparison/results/2026-10-12-matched/completion.json": "c98acac7904228e8f0d6508c3e5eeaaed2c3ff00e86a5c48b099e70fe57eb104",
+    "experiments/deepswe-public-replay/results/2026-10-12-audit/audit.json": "ae84fd0c1735c62864c61dc7efbbcef1dbd7b3a9e8b32b51470433bb9a8c69c9",
+    "experiments/harbor-public-deepswe/results/2026-10-12/manifest.json": "d297ab6e62148316b560138b6dcdd1a91c567151836181f64eff474b3096df2a",
+    "experiments/programbench-public-audit/results/2026-10-12/audit.json": "afe7230fb6d82b7263dfc1884f6dedd6d4d675f3d6eb96d5e13aa9a82b3d63ab"
+  },
+  "not_done": [
+    "No new FAQ replay on DeepSWE or ProgramBench",
+    "ProgramBenchsubmission/attempt/version audit incomplete",
+    "No MuseWonder per-task outcome column found",
+    "No live Harbor executor integration"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project": "harbor-efficient-evals-261008",
+  "zone": "us-central1-a",
+  "instance": "harbor-tb4-qwen",
+  "machine_type": "e2-custom-12-49152",
+  "concurrency": 5,
+  "max_runtime_seconds": 64800,
+  "auto_stop": true,
+  "result_directory": "/opt/harbor-evals/results",
+  "local_results": "experiments/harbor-tb4/results/cloud/results",
+  "status_at_launch": "running",
+  "model_budget_usd": 4,
+  "prior_local_model_cost_usd": 0.2442637,
+  "current_status": "stopped_after_verified_retrieval",
+  "final_trace_files": 311
+}

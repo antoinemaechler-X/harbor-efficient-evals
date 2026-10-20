@@ -1,0 +1,222 @@
+{
+  "algorithm": "frozen-faq-correction-v1",
+  "dispatch_batches": [
+    [
+      "task-2",
+      "task-1"
+    ],
+    [
+      "task-0",
+      "task-4"
+    ],
+    [
+      "task-5",
+      "task-3"
+    ]
+  ],
+  "draws": [
+    {
+      "draw_index": 0,
+      "mean_prediction": 0.525,
+      "prediction": 0.4,
+      "q": 0.20814985961351323,
+      "uniform_draw": 0.4918515708045137,
+      "unit_id": "task-2"
+    },
+    {
+      "draw_index": 1,
+      "mean_prediction": 0.525,
+      "prediction": 0.4,
+      "q": 0.20814985961351323,
+      "uniform_draw": 0.4957538123280337,
+      "unit_id": "task-2"
+    },
+    {
+      "draw_index": 2,
+      "mean_prediction": 0.525,
+      "prediction": 0.85,
+      "q": 0.16075167772879437,
+      "uniform_draw": 0.27893327962494785,
+      "unit_id": "task-1"
+    },
+    {
+      "draw_index": 3,
+      "mean_prediction": 0.525,
+      "prediction": 0.1,
+      "q": 0.140386155331405,
+      "uniform_draw": 0.04000505326798387,
+      "unit_id": "task-0"
+    },
+    {
+      "draw_index": 4,
+      "mean_prediction": 0.525,
+      "prediction": 0.4,
+      "q": 0.20814985961351323,
+      "uniform_draw": 0.479936689415454,
+      "unit_id": "task-2"
+    },
+    {
+      "draw_index": 5,
+      "mean_prediction": 0.525,
+      "prediction": 0.65,
+      "q": 0.20353647254378482,
+      "uniform_draw": 0.6894242094057993,
+      "unit_id": "task-4"
+    },
+    {
+      "draw_index": 6,
+      "mean_prediction": 0.525,
+      "prediction": 0.65,
+      "q": 0.20353647254378482,
+      "uniform_draw": 0.7053962339862097,
+      "unit_id": "task-4"
+    },
+    {
+      "draw_index": 7,
+      "mean_prediction": 0.525,
+      "prediction": 0.65,
+      "q": 0.20353647254378482,
+      "uniform_draw": 0.7617626612729557,
+      "unit_id": "task-4"
+    },
+    {
+      "draw_index": 8,
+      "mean_prediction": 0.525,
+      "prediction": 0.4,
+      "q": 0.20814985961351323,
+      "uniform_draw": 0.3452848435727709,
+      "unit_id": "task-2"
+    },
+    {
+      "draw_index": 9,
+      "mean_prediction": 0.525,
+      "prediction": 0.95,
+      "q": 0.11110540545174041,
+      "uniform_draw": 0.9487787087171964,
+      "unit_id": "task-5"
+    },
+    {
+      "draw_index": 10,
+      "mean_prediction": 0.525,
+      "prediction": 0.2,
+      "q": 0.17607042933076222,
+      "uniform_draw": 0.6048646757800958,
+      "unit_id": "task-3"
+    },
+    {
+      "draw_index": 11,
+      "mean_prediction": 0.525,
+      "prediction": 0.65,
+      "q": 0.20353647254378482,
+      "uniform_draw": 0.8593715587869156,
+      "unit_id": "task-4"
+    }
+  ],
+  "manifest": {
+    "cost_unit": "synthetic_units",
+    "history": {
+      "artifact_sha256": "1d8ea92d6dbe1262f3650653aab5edb8cde80df737c51031e96cacb1578c0799",
+      "predictor": "synthetic-handwritten-fixture-v1",
+      "target_labels_excluded": true
+    },
+    "protocol": {
+      "agent": "none/offline-only",
+      "attempt_semantics": "one preassigned frozen outcome per task; duplicates cache that outcome",
+      "benchmark": "synthetic-six-task-bank",
+      "cost_scope": "synthetic all-in units; not USD or wall time",
+      "fixture": true,
+      "harness": "none/offline-only",
+      "target_model": "none/offline-only",
+      "task_revision": "synthetic-v1",
+      "timeout_policy": "missing_target_outcome",
+      "verifier": "fixed-binary-fixture-v1"
+    },
+    "schema_version": 1,
+    "target": "fixed_task_attempt_bank_mean",
+    "units": [
+      {
+        "attempt_id": "fixture-fixed-attempt-1",
+        "harbor_task": {
+          "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-0"
+        },
+        "prediction": 0.1,
+        "prior_cost": 1,
+        "task_digest": "dac778b11a3f33f8f665c95825a35af76ac99e0a48c165bacb0b090409a8dcde",
+        "unit_id": "task-0"
+      },
+      {
+        "attempt_id": "fixture-fixed-attempt-1",
+        "harbor_task": {
+          "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-1"
+        },
+        "prediction": 0.85,
+        "prior_cost": 4,
+        "task_digest": "704301c67132dc8af03138c69c9545841978c4dbb382d39886495ae052bb3051",
+        "unit_id": "task-1"
+      },
+      {
+        "attempt_id": "fixture-fixed-attempt-1",
+        "harbor_task": {
+          "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-2"
+        },
+        "prediction": 0.4,
+        "prior_cost": 2,
+        "task_digest": "2bf9a66b4b9b334a20f3a27072bc39d37e4f7d501062d0d0191f68e904e9dbf9",
+        "unit_id": "task-2"
+      },
+      {
+        "attempt_id": "fixture-fixed-attempt-1",
+        "harbor_task": {
+          "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-3"
+        },
+        "prediction": 0.2,
+        "prior_cost": 8,
+        "task_digest": "dd8596849f928dce560d075bd6af83353dae15a026ce49ba5039c2f0764c2b50",
+        "unit_id": "task-3"
+      },
+      {
+        "attempt_id": "fixture-fixed-attempt-1",
+        "harbor_task": {
+          "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-4"
+        },
+        "prediction": 0.65,
+        "prior_cost": 3,
+        "task_digest": "a55edbdbf6c95ffa11420cc6d85e9e03620d9c801e972ab0dc09b4013be63539",
+        "unit_id": "task-4"
+      },
+      {
+        "attempt_id": "fixture-fixed-attempt-1",
+        "harbor_task": {
+          "path": "NONEXECUTABLE-SYNTHETIC-FIXTURE/task-5"
+        },
+        "prediction": 0.95,
+        "prior_cost": 6,
+        "task_digest": "ed3afd070f519aaccaef00675f1d106ea08eae14805b883a7951ba09e7636fbd",
+        "unit_id": "task-5"
+      }
+    ]
+  },
+  "manifest_sha256": "a106018101814d9646796c4febfc43551bb2411457a35e8b1b00d5013f70968c",
+  "plan_id": "a588a7beea920dd8a57a7f16e3ba9404ed2d2a511bae0b57e3840b7ce9666bae",
+  "predictor_sha256": "79f1a35e559173a7b6e09a72e1ea6520c2526b441c6a66b18c87810b0661113c",
+  "protocol_sha256": "621503c8a7de4e07e8e185b8683246f6ca5ba3616ce66297bf29a1508085e5ef",
+  "q": [
+    0.140386155331405,
+    0.16075167772879437,
+    0.20814985961351323,
+    0.17607042933076222,
+    0.20353647254378482,
+    0.11110540545174041
+  ],
+  "schema_version": 1,
+  "selection": {
+    "alpha": 0.05,
+    "batch_size": 2,
+    "budget_draws": 12,
+    "policy": "uncertainty",
+    "rng": "python.random.Random/MT19937/random-v1",
+    "seed": 20261011,
+    "semantics": "iid_with_replacement_cached_fixed_labels",
+    "uniform_mix": 0.2
+  }
+}

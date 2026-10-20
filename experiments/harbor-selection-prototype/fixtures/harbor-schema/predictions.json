@@ -1,0 +1,17 @@
+{
+  "history": {
+    "artifact_sha256": "de40fd80c852ae5485f9edf99bba422534ea8a7abd9dedaccee4431a01cc6cdb",
+    "predictor": "synthetic-fixture-only",
+    "target_labels_excluded": true
+  },
+  "by_trial_name": {
+    "task-0__fixture": {
+      "prediction": 0.3,
+      "prior_cost": 0.1
+    },
+    "task-1__fixture": {
+      "prediction": 0.7,
+      "prior_cost": 0.1
+    }
+  }
+}

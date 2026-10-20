@@ -1,0 +1,87 @@
+{
+  "date": "2026-10-12",
+  "status": "published_heatmap_extracted_not_submission_reproduction",
+  "n_tasks": 200,
+  "n_conditions": 25,
+  "n_numeric_cells": 4980,
+  "n_missing_cells": 20,
+  "complete_conditions": [
+    "Muse Spark 1.3 (max)",
+    "GPT-5.6 Sol (xhigh)",
+    "Claude Opus 4.8 (xhigh)",
+    "Claude Opus 4.7",
+    "Claude Opus 4.6",
+    "GPT 5.5",
+    "Claude Sonnet 4.6",
+    "GPT 5.4",
+    "Gemini 3 Flash",
+    "Claude Haiku 4.5",
+    "GPT 5.4 mini",
+    "GPT 5 mini"
+  ],
+  "counts": {
+    "Claude Opus 5 (xhigh)": 198,
+    "Muse Spark 1.3 (max)": 200,
+    "Muse Spark 1.3 (xhigh)": 199,
+    "GPT-5.6 Sol (xhigh)": 200,
+    "GPT 5.5 (xhigh)": 199,
+    "GPT 5.5 (high)": 199,
+    "Gemini 3.6 Flash": 198,
+    "GPT-5.6 Sol": 197,
+    "Claude Opus 4.8 (xhigh)": 200,
+    "GLM-5.2": 199,
+    "Gemini 3.7 Flash": 199,
+    "Muse Spark 1.2 (xhigh)": 198,
+    "Claude Opus 4.7 (xhigh)": 199,
+    "Muse Spark 1.1 (xhigh)": 198,
+    "Gemini 3.5 Flash": 198,
+    "Claude Opus 4.7": 200,
+    "Claude Opus 4.6": 200,
+    "GPT 5.5": 200,
+    "Claude Sonnet 4.6": 200,
+    "GPT 5.4": 200,
+    "Gemini 3.1 Pro": 199,
+    "Gemini 3 Flash": 200,
+    "Claude Haiku 4.5": 200,
+    "GPT 5.4 mini": 200,
+    "GPT 5 mini": 200
+  },
+  "sources": [
+    {
+      "url": "https://programbench.com/tasks/",
+      "path": "research/cache/programbench-audit-2026-10-12/tasks.html",
+      "sha256": "006da794f880c9e57492685c6cacbbaeba6bc593528164ee234763edd7140a55"
+    },
+    {
+      "url": "https://api.github.com/repos/ProgramBench/submissions/git/trees/c19e570f64719c8326ccdcc7af803447cb89d1a6?recursive=1",
+      "path": "research/cache/programbench-audit-2026-10-12/submissions-tree.json",
+      "sha256": "4a6c4237cc4560e4af6e90d0456e9fc486bba60dc17afb787fbaa0efee4a808f"
+    },
+    {
+      "url": "https://github.com/ProgramBench/submissions/blob/c19e570f64719c8326ccdcc7af803447cb89d1a6/scripts/compile_leaderboard.py",
+      "path": "research/cache/programbench-audit-2026-10-12/registry/scripts/compile_leaderboard.py",
+      "sha256": "23cf0b73c6a06a24ad44ca11111bde147244bdae4860f334de9190efc07ade72"
+    },
+    {
+      "url": "https://github.com/ProgramBench/submissions/blob/c19e570f64719c8326ccdcc7af803447cb89d1a6/README.md",
+      "path": "research/cache/programbench-audit-2026-10-12/registry/README.md",
+      "sha256": "f370a15cd4836016c8b8a00b90a54e76bc3b2e3de5b4c694651d26a5e5d40f24"
+    }
+  ],
+  "source_script_sha256": "a2559416c3b1ff41b98edc33a609e7f8c0f992f0c381dcb76aeb6c52f97fc2d1",
+  "conditions_contain_muse_wonder": false,
+  "paid_model_calls": 0,
+  "limitations": [
+    "Published partial test-pass rates are thresholded at>=.95 for a candidate near-resolved endpoint, matching the registry definition.",
+    "The20missingcellsremainblank; official200denominator treats missing submissions as unsuccessful, but their causes are not audited here.",
+    "Manifest/attempt identity, mini-swe-agent versions and ignored-test changes still need auditing before FAQ replay.",
+    "Condition labels include reasoning levels and model aliases; group-held-out model families are needed.",
+    "No trial timestamps were verified; no measured mean runtime is available from this extraction.",
+    "No raw per-test reports, trajectories or executable evaluation were run.",
+    "The documented website data/leaderboard.json path returned404; extraction uses the actual published heatmap."
+  ],
+  "outputs": {
+    "near_resolved_observed.csv": "f6c0338b272f4af08151c2589ed6c61cf22e55bf6582012204594de3986fce97",
+    "partial_observed.csv": "e092f6316de19d4199c1c52e509d7ff272ba5e13919426b8aa7618512ea569a7"
+  }
+}

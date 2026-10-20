@@ -1,0 +1,432 @@
+{
+  "observed_date": "2026-10-12",
+  "status": "Completed source and outcome availability audit; no paid calls or model execution",
+  "release_url": "https://research.meta.ai/blog/muse-wonder",
+  "release_verified": "Primary Meta HTML and linked13page model card fetched; web tool errors worked around by ordinary public HTTP, not authentication bypass",
+  "scope": "Benchmarks named in Meta release plus PSI constituents; excludes general nonagentic health/index metrics",
+  "source_urls": {
+    "meta_model_card": "https://research.meta.ai/static/muse-wonder-model-card",
+    "aa_methodology": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+    "finance_methodology": "https://www.vals.ai/benchmarks/fabv2",
+    "harvey_leaderboard": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+    "automation_leaderboard": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+    "gdp_paper": "https://arxiv.org/html/2607.11192v1",
+    "gdp_harness": "https://github.com/surge-ai/gdp-pdf/tree/7a72a514a6ab19c90babb00adc817e4ae86b9c1b",
+    "ale_paper": "https://arxiv.org/html/2606.05405v1",
+    "ale_trace_access": "https://agents-last-exam.org/trace-access",
+    "jobbench_protocol": "https://github.com/Job-Bench/job-bench-eval/blob/660b33a86ed032559df0b2fdc1ad38cf7ceb83f3/eval/README.md",
+    "jobbench_leaderboard": "https://job-bench.github.io/",
+    "draco_paper": "https://arxiv.org/html/2602.11685v1",
+    "draco_data": "https://huggingface.co/datasets/perplexity-ai/draco/tree/ce076749809027649ebd331bcb70f42bf720d387"
+  },
+  "downloaded_source_records": [
+    {
+      "name": "meta-release",
+      "url": "https://research.meta.ai/blog/muse-wonder",
+      "bytes": 332283,
+      "sha256": "f3fe1a9257624dd6385f52191ac8fd55eaefefb8c0ea34cd24369a027b01a283"
+    },
+    {
+      "name": "meta-news",
+      "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+      "bytes": 497445,
+      "sha256": "da86156fef4cfe349b0a91af3e5187871ce6c9cebf7475b1c08c782f5689b880"
+    },
+    {
+      "name": "deepswe-tree",
+      "url": "https://api.github.com/repos/datacurve-ai/deep-swe/git/trees/main?recursive=1",
+      "bytes": 414478,
+      "sha256": "0320b5633f056a9bed7bc26e63306123f5bd35339be86096bbc751e96dcc46de",
+      "revision": "0b9fabbb63b9104d678fe965e1632f2dd9eaa2ea"
+    },
+    {
+      "name": "gdp-tree",
+      "url": "https://api.github.com/repos/surge-ai/gdp-pdf/git/trees/main?recursive=1",
+      "bytes": 5424,
+      "sha256": "4dac9bef134dac7eb991ca21b65cd595c06caf83334f787057f7c6c0ac08b820",
+      "revision": "7a72a514a6ab19c90babb00adc817e4ae86b9c1b"
+    },
+    {
+      "name": "automation-tree",
+      "url": "https://api.github.com/repos/zapier/AutomationBench/git/trees/main?recursive=1",
+      "bytes": 165658,
+      "sha256": "d594845c7b12e28e6a29ed4d92ad99ad124cbbdd27a34f1d0b641f04e90cf747",
+      "revision": "4a8e1061254004d9dac807054eed33fad7d1ff14"
+    },
+    {
+      "name": "finance-tree",
+      "url": "https://api.github.com/repos/vals-ai/finance-agent-v2/git/trees/main?recursive=1",
+      "bytes": 5056,
+      "sha256": "26081434b92ae25f1b3944f1efd46583e32dfc3e67871500ce7e7f353aabc144",
+      "revision": "502aab6fdaa3fb9294905c7453f89882baa8d39b"
+    },
+    {
+      "name": "gdp-hf",
+      "url": "https://huggingface.co/api/datasets/surgeai/GDP.pdf",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "name": "model-card",
+      "url": "https://research.meta.ai/static/muse-wonder-model-card",
+      "bytes": 384723,
+      "sha256": "63e19276146bc146f1a14a2534360b9712641918f617ca432ef1443991f4edce",
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "deepswe-site",
+      "url": "https://deepswe.datacurve.ai/",
+      "bytes": 268036,
+      "sha256": "14436c31be1e50a0b62171e4aee4dd0ae0ce66b1e390af89c7e6e095ad59f1f1",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "gdp-board",
+      "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+      "bytes": 202774,
+      "sha256": "cf1ba5f47ef6747280001d1898783981725f55275fbb621a2e3db4f68b8d409f",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "gdp-task-code",
+      "url": "https://raw.githubusercontent.com/surge-ai/gdp-pdf/7a72a514a6ab19c90babb00adc817e4ae86b9c1b/src/gdp_pdf/task.py",
+      "bytes": 2236,
+      "sha256": "2a16e38dcc3ab3ca953cad85edbd5af4268968d81a51e12df435fc2293b1844d",
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "name": "finance-readme",
+      "url": "https://raw.githubusercontent.com/vals-ai/finance-agent-v2/502aab6fdaa3fb9294905c7453f89882baa8d39b/README.md",
+      "bytes": 3543,
+      "sha256": "c38c3a0e4931a606ee0379ae75989759999e976d10b983447a713fdfa607c08f",
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "name": "automation-readme",
+      "url": "https://raw.githubusercontent.com/zapier/AutomationBench/4a8e1061254004d9dac807054eed33fad7d1ff14/README.md",
+      "bytes": 9260,
+      "sha256": "4c5452dec0abe00ad4dd9e1543709817c563486c1f53088c0adc9fafb609093a",
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "name": "automation-changelog",
+      "url": "https://raw.githubusercontent.com/zapier/AutomationBench/4a8e1061254004d9dac807054eed33fad7d1ff14/CHANGELOG.md",
+      "bytes": 918,
+      "sha256": "76728984302e35177fae39a3486f6f24187d60b2f22e0f312a5d5e43576c850d",
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "name": "deepswe-artifact-js",
+      "url": "https://deepswe.datacurve.ai/assets/use-artifact-2-rKxgO5.js",
+      "bytes": 9680,
+      "sha256": "7b4503cf6ad9842e2d2abbe32ba984ccb41015790493890db22a258701f43fcc"
+    },
+    {
+      "name": "deepswe-leaderboard-js",
+      "url": "https://deepswe.datacurve.ai/assets/live-leaderboard-CaEuLhJQ.js",
+      "bytes": 25152,
+      "sha256": "7c74213a0c904b0e4b3d2fcdf429560fd99a02efd5492b9516fc90a7d58babf1"
+    },
+    {
+      "name": "deepswe-blog",
+      "url": "https://deepswe.datacurve.ai/blog/deepswe",
+      "bytes": 373406,
+      "sha256": "48e117bd6689790dd112bfbe6cbcd44846ee748a9d783c1ee927ec5a0ac5f883"
+    },
+    {
+      "name": "deepswe-tasks-readme",
+      "url": "https://raw.githubusercontent.com/datacurve-ai/deep-swe/0b9fabbb63b9104d678fe965e1632f2dd9eaa2ea/tasks/README.md",
+      "bytes": 12,
+      "sha256": "dbcc210d7f4962499db6d4cfa18658e26d05ee700c962a811cac911f095e22fd"
+    },
+    {
+      "name": "deepswe-example-toml",
+      "url": "https://raw.githubusercontent.com/datacurve-ai/deep-swe/0b9fabbb63b9104d678fe965e1632f2dd9eaa2ea/tasks/abs-module-cache-flags/task.toml",
+      "bytes": 1470,
+      "sha256": "bb44f3275fde199bbe5d6706630a5c6140cfe5beb66e49f2c391fa548bd974e6"
+    },
+    {
+      "name": "deepswe-release-v1-1",
+      "url": "https://deepswe.datacurve.ai/artifacts/v1.1/release.json",
+      "bytes": 562,
+      "sha256": "0b77963ed8c54ef40c5f744ade178b54bfae2662ed94f9235cee85eb542bdc85"
+    },
+    {
+      "name": "deepswe-leaderboard-v1-1",
+      "url": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+      "bytes": 94758,
+      "sha256": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019"
+    },
+    {
+      "name": "deepswe-trials-v1-1",
+      "url": "https://deepswe.datacurve.ai/artifacts/v1.1/trials.json",
+      "bytes": 51023870,
+      "sha256": "310cb428fe8914cff21b8edcb0b17256884efca55666bd6d6646d223c77d2ce6"
+    },
+    {
+      "name": "ale-tree",
+      "url": "https://api.github.com/repos/rdi-berkeley/agents-last-exam/git/trees/main?recursive=1",
+      "bytes": 419366,
+      "sha256": "83cd5611701dede4d71c058e61f8aa649f7674a16cadee0eff5b78365ab29b59",
+      "revision": "d9abc0734b56ea34116c5bfcbdd0b808269ab9e2"
+    },
+    {
+      "name": "jobbench-tree",
+      "url": "https://api.github.com/repos/Job-Bench/job-bench-eval/git/trees/main?recursive=1",
+      "bytes": 12714,
+      "sha256": "5074f8741c67b4c51dd7bbb433dd8e3e696651bd7266ea6cd63209d7c6253ee7",
+      "revision": "660b33a86ed032559df0b2fdc1ad38cf7ceb83f3"
+    },
+    {
+      "name": "jobbench-site-tree",
+      "url": "https://api.github.com/repos/Job-Bench/job-bench.github.io/git/trees/main?recursive=1",
+      "bytes": 19787,
+      "sha256": "881b43c5ea5fe7432ed358a642aeb2bfd880586998a6d1b9c9622c96938aebf6",
+      "revision": "b0b47aebe2aaede691537035dcafc9bdda072b4b"
+    },
+    {
+      "name": "draco-hf",
+      "url": "https://huggingface.co/api/datasets/perplexity-ai/draco",
+      "bytes": 1378,
+      "sha256": "5c82e6383052508b774ef4af5acd80de5a9aef71bb6146d02ce30ed7ce9aa5ca"
+    },
+    {
+      "name": "aa-methodology",
+      "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+      "bytes": 965635,
+      "sha256": "d55104311697a50ff9e850f7b7fb61df647c6fed6407b9abf83946e148b5eaa7"
+    },
+    {
+      "name": "deepswe-main-js",
+      "url": "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+      "bytes": 1837405,
+      "sha256": "92c0b7c55446f4510f91c3f25e671becc51e422d9e18868324b896d7a0513699"
+    }
+  ],
+  "benchmarks": [
+    {
+      "name": "DeepSWE",
+      "version": "1.1",
+      "n_tasks": 113,
+      "task_scope": "91 repositories, five languages",
+      "time_limit_seconds": null,
+      "time_limit_note": "Pinned example task abs-module-cache-flags has agent timeout10800s and verifier1800s; this audit did not verify every task cap or historic leaderboard overrides.",
+      "metric": "Publisher scored attempt pass@1; balanced four-attempt cohort equals mean over task means",
+      "outcome_availability": "downloaded_public_multimodel_bank",
+      "counts": {
+        "trials": 31617,
+        "configurations": 70,
+        "models": 28,
+        "scored": 31462,
+        "excluded_errors": 155,
+        "complete_four_configurations": 37,
+        "complete_four_models": 22,
+        "raw_reward_complete_configurations": 34
+      },
+      "saved_audit": "experiments/deepswe-public-replay/results/2026-10-12-audit/audit.json",
+      "publication_snapshot": "2026-09-22T06:27:15.860279+00:00",
+      "wonder_outcomes": false,
+      "source_urls": [
+        "https://deepswe.datacurve.ai/artifacts/v1.1/trials.json",
+        "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json"
+      ]
+    },
+    {
+      "name": "Harvey LAB-AA",
+      "version": "1.1; AA private dataset1.1.0",
+      "n_tasks": 120,
+      "repeats": 1,
+      "turn_limit": 200,
+      "time_limit_seconds": null,
+      "metric": "Hallucination-gated share of three judges passing all criteria, averaged across tasks",
+      "outcome_availability": "Private scored tasks; public aggregate leaderboard and five illustrative examples, no complete public outcome bank verified",
+      "source_keys": [
+        "harvey_leaderboard",
+        "aa_methodology"
+      ]
+    },
+    {
+      "name": "Vals Finance Agent",
+      "version": "2",
+      "n_tasks": 450,
+      "public_samples": 27,
+      "licensed_validation_samples": 450,
+      "repeats": 3,
+      "time_limit_seconds": 7200,
+      "timeout_outcome": "Zero if answer not produced within limit",
+      "metric": "Dealbreaker-gated weighted partial credit; All-Pass separate",
+      "outcome_availability": "Private test; public27questions and harness, no scored model-by-task bank in inspected18file repository",
+      "source_keys": [
+        "finance_methodology"
+      ]
+    },
+    {
+      "name": "AutomationBench-AA",
+      "version": "AutomationBench dataset1.0.6",
+      "n_tasks": 657,
+      "repeats": 1,
+      "turn_limit": 50,
+      "time_limit_seconds": null,
+      "metric_in_meta_card": "Strict workflow pass@1 (all end-state assertions)",
+      "aa_default_headline": "Fraction of objectives achieved; any guardrail violation or error zeros task",
+      "public_alternative": {
+        "tasks": 600,
+        "unscored_simple_tasks": 200,
+        "public_repo_revision": "4a8e1061254004d9dac807054eed33fad7d1ff14"
+      },
+      "outcome_availability": "AA scored split private; public Zapier tasks and10aggregate baseline rows, no stored outcome bank in inspected repository tree",
+      "source_keys": [
+        "meta_model_card",
+        "automation_leaderboard",
+        "aa_methodology"
+      ]
+    },
+    {
+      "name": "Agents' Last Exam",
+      "version": "Meta105-task Linux evaluation; exact task revision not stated in card",
+      "n_tasks": 105,
+      "time_limit_seconds": null,
+      "time_limit_note": "Original ALE paper appendixD.2 uses five-hour cap then grades available artifacts; not independently verified as Meta105-task override. Paper103-task ALE-CLI and150public pool must not be conflated with105.",
+      "metric": "Native task reward in[0,1]",
+      "outcome_availability": "Public tasks/framework; public trace link redirects to Cloudflare Turnstile verification; no download or bypass attempted; complete matrix not verified",
+      "source_keys": [
+        "meta_model_card",
+        "ale_paper",
+        "ale_trace_access"
+      ]
+    },
+    {
+      "name": "GDP.pdf",
+      "version": "Surge implementation cited by Meta; July2026 paper v1",
+      "n_tasks": 100,
+      "repeats": 5,
+      "time_limit_seconds": null,
+      "metric": "All rubric criteria pass; mean criterion pass also available",
+      "outcome_availability": "Public harness and aggregate results; linked surgeai/GDP.pdf HF page/API returned401 anonymously; no outcome files in16file harness repository",
+      "protocol_caveat": "Surge rawPDF/Gemini3.5Flash judge differs from AA parsedtext+images/GPT5.6Luna judge. Single-turn no-tool evaluation, not an agent rollout.",
+      "source_keys": [
+        "meta_model_card",
+        "gdp_paper",
+        "gdp_harness",
+        "aa_methodology"
+      ]
+    },
+    {
+      "name": "JobBench",
+      "version": "main split65; current public runner revision660b33a86ed032559df0b2fdc1ad38cf7ceb83f3",
+      "n_tasks": 65,
+      "occupations": 35,
+      "time_limit_seconds": null,
+      "time_limit_note": "Current runner defaults:OpenCode7200s,ClaudeCode/Codex3600s. Meta card does not state exact override.",
+      "metric": "Equal-task mean normalized weighted rubric score; current judgeGrok4.3",
+      "outcome_availability": "Public tasks/harness and model/occupation aggregate table; no verified complete task-level bank in inspected eval repo. Website repo contains leaderboard JSON not downloaded/audited.",
+      "source_keys": [
+        "jobbench_protocol",
+        "jobbench_leaderboard"
+      ]
+    },
+    {
+      "name": "DRACO",
+      "version": "Paper2602.11685v1; HF revisionce076749809027649ebd331bcb70f42bf720d387",
+      "n_tasks": 100,
+      "time_limit_seconds": null,
+      "metric": "Normalized weighted criterion score; criteria pass rate distinct",
+      "outcome_availability": "HF public100questions plusrubrics; files onlyREADME/LICENSE/test.jsonl/.gitattributes, no model outcome matrix",
+      "repeats_note": "Paper reports five independent JUDGE runs per output; do not interpret as five agent attempts. Meta internal harness/browser+code differs from original systems.",
+      "source_keys": [
+        "draco_paper",
+        "draco_data",
+        "meta_model_card"
+      ]
+    },
+    {
+      "name": "OSWorld",
+      "version": "2.1",
+      "n_tasks": 108,
+      "time_limit_seconds": null,
+      "metric": "Mean partial task reward; binary completion secondary",
+      "outcome_availability": "See parent Harbor/protocol audit; exact version differs from OSWorld-Verified361",
+      "source_keys": [
+        "meta_model_card"
+      ],
+      "related_source_ledger": "research/sources/muse-harbor-inventory-2026-10-12.json"
+    },
+    {
+      "name": "Terminal-Bench",
+      "version": "4.0; AA implementation",
+      "n_tasks": 66,
+      "repeats": 3,
+      "turn_limit": 500,
+      "time_limit_seconds": null,
+      "time_limit_note": "AA follows upstream task timeouts; parent verified current66task agent caps8h. Caps are not average runtime.",
+      "outcome_availability": "Public tasks/Harbor package; outcome availability audited separately by parent",
+      "source_keys": [
+        "aa_methodology"
+      ],
+      "related_source_ledger": "research/sources/muse-harbor-inventory-2026-10-12.json"
+    },
+    {
+      "name": "SWE-Marathon",
+      "version": "Harbor tagv1.1, revision2",
+      "n_tasks": 20,
+      "time_limit_seconds": null,
+      "metric": "Project pass@1; mixed vendor harnesses in Meta table",
+      "outcome_availability": "Public package; per-task result audit delegated to parent",
+      "source_keys": [
+        "meta_model_card"
+      ],
+      "related_source_ledger": "research/sources/muse-harbor-inventory-2026-10-12.json"
+    },
+    {
+      "name": "ProgramBench",
+      "version": "Harbor packagev1.0.1,revision2",
+      "n_tasks": 200,
+      "time_limit_seconds": null,
+      "metric": "Fraction of rollouts passing at least95% of behavioral tests",
+      "outcome_availability": "Public task heatmap extracted: 25 conditions by 200 tasks, 4980 numeric cells, 20 missing cells preserved, 12 complete conditions; no Muse Wonder. Raw submission protocol audit incomplete; no replay.",
+      "source_keys": [
+        "meta_model_card"
+      ],
+      "related_source_ledger": "research/sources/muse-harbor-inventory-2026-10-12.json",
+      "matrix_dimensions": {
+        "tasks": 200,
+        "conditions": 25,
+        "numeric_cells": 4980,
+        "missing_cells": 20,
+        "complete_conditions": 12
+      },
+      "saved_audit": "research/sources/programbench-audit-2026-10-12.json",
+      "saved_experiment": "experiments/programbench-public-audit/README.md",
+      "source_url": "https://programbench.com/tasks/",
+      "limitations": [
+        "Threshold at score >= 0.95 matches the pinned registry near-resolved endpoint, but partial scores and missing values remain separately preserved.",
+        "Attempt identity, scaffold versions, ignored-test filtering, preserved website entries and missing-cell causes require audit before replay.",
+        "No measured mean runtime verified. Documented /data/leaderboard.json returned 404; extraction uses actual published heatmap."
+      ]
+    }
+  ],
+  "internal_evaluations": {
+    "names": [
+      "FocusBench",
+      "MemoryBench",
+      "VBT",
+      "Personal Superintelligence Index"
+    ],
+    "availability": "Internal evaluations/composite in model card; no public per-task matrix linked or verified"
+  },
+  "key_findings": [
+    "DeepSWE supplies the strongest newly downloaded multimodel repeated-attempt bank, but only113task population and noWonder inSeptember snapshot.",
+    "Publicbenchmarktasks, aggregateleaderboards, and model-by-task outcomes are distinct deliverables.",
+    "Never merge AA/Surge GDP.pdf protocols, strict/partial AutomationBench metrics, benchmarkversions, or excludederrors.",
+    "Lack of a located publicmatrix is a bounded audit conclusion, not proof no unpublished or gated data exists."
+  ],
+  "related_harbor_outcomes": "experiments/harbor-public-deepswe/results/2026-10-12/manifest.json",
+  "validation": {
+    "extractor_tests": 5,
+    "official_deepswe_scores_reproduced": 70
+  },
+  "cost": {
+    "paid_model_calls": 0,
+    "cloud_experiments": 0,
+    "download_scope": "Public release/card, smallrepositoryinventories/protocols,51MBtrialmetadata; no trajectories or largeimages downloaded"
+  }
+}

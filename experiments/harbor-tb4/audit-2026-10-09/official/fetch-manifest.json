@@ -1,0 +1,89 @@
+{
+  "recorded_at_utc": "2026-10-09T19:13:08.578236+00:00",
+  "sources": [
+    {
+      "file": "submission.json",
+      "url_or_method": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/main/leaderboard/submissions/2026-09-30-openai-gpt-6-luna-max-codex.json",
+      "bytes": 15881,
+      "sha256": "f063aee31d6599b95ebe37341071bc625bf042362b45590db4cc50efbb5cb8a8"
+    },
+    {
+      "file": "submission-pinned.json",
+      "url_or_method": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/6e0a162ac28f078a8082ddfe7cd77134c5c3166f/leaderboard/submissions/2026-09-30-openai-gpt-6-luna-max-codex.json",
+      "bytes": 15881,
+      "sha256": "f063aee31d6599b95ebe37341071bc625bf042362b45590db4cc50efbb5cb8a8"
+    },
+    {
+      "file": "job.html",
+      "url_or_method": "https://hub.harborframework.com/jobs/38bcca13-9ed9-5cf2-a864-d777ae4c76d1",
+      "bytes": 156124,
+      "sha256": "389d260a32619af599955f759b7118fa2776b0941760c0108b4bf02315428603"
+    },
+    {
+      "file": "tbench.html",
+      "url_or_method": "https://www.tbench.ai/",
+      "bytes": 145339,
+      "sha256": "02d3d8c894a9ed9e33f51c8c24c429124a7ffabce588ea9e5f72a289a4b530ca"
+    },
+    {
+      "file": "submission-commits.json",
+      "url_or_method": "https://api.github.com/repos/harbor-framework/terminal-bench/commits?path=leaderboard%2Fsubmissions%2F2026-09-30-openai-gpt-6-luna-max-codex.json&per_page=10",
+      "bytes": 5091,
+      "sha256": "032a7956f0c9ca4796e5a36ab9514b7ff28f3eb9ab6e0e4b97db5b4bc395b66a"
+    },
+    {
+      "file": "pull-2160.json",
+      "url_or_method": "https://api.github.com/repos/harbor-framework/terminal-bench/pulls/2160",
+      "bytes": 17491,
+      "sha256": "242a197a592e7e74a0044a63d35969e52e9ef4972bdce3e14c8823bcd8409047"
+    },
+    {
+      "file": "pull-2166.json",
+      "url_or_method": "https://api.github.com/repos/harbor-framework/terminal-bench/pulls/2166",
+      "bytes": 20198,
+      "sha256": "7b064b5a2dcad4067a6d5705baa4eae474213087be1a29d756d5b8601bd5643b"
+    },
+    {
+      "file": "dataset-tag-4.0.0.json",
+      "url_or_method": "https://ofhuhcpkvzjlejydnvyd.supabase.co/rest/v1/dataset_version_tag (GET, tag=4.0.0, terminal-bench/terminal-bench)",
+      "bytes": 1909,
+      "sha256": "5dd172990a6dae7cde798feff70aa9da0ca9e26ddc7024c793fc7cccabf061c9"
+    },
+    {
+      "file": "dataset-tasks.json",
+      "url_or_method": "https://ofhuhcpkvzjlejydnvyd.supabase.co/rest/v1/dataset_version_task (GET, dataset_version_id=1922072f-a433-429a-8929-350d5e1bcf02)",
+      "bytes": 175774,
+      "sha256": "48616e53e76f0665acc0f4e7c8f9aa22cb9b80a3b3b2a48f84632f340b3218a3"
+    },
+    {
+      "file": "get_job_tasks.json",
+      "url_or_method": "https://ofhuhcpkvzjlejydnvyd.supabase.co/rest/v1/rpc/get_job_tasks (read-only RPC p_job_id=38bcca13-9ed9-5cf2-a864-d777ae4c76d1)",
+      "bytes": 30025,
+      "sha256": "b5a204aaddbee7025981d02bff7db49f75ef072eb6ff6f44f0f60727b411c951"
+    },
+    {
+      "file": "trials-latest.json",
+      "url_or_method": "Derived from public fetchJobTrials Next server action (latest, pages1-4, 100/page); retained source in trial-page*-flight.txt",
+      "bytes": 359885,
+      "sha256": "d52472de9325a98aa3a0054bfc124b1d67cf580761f3cf8f8b2f156d9b85bdaa"
+    },
+    {
+      "file": "retry-attempts.json",
+      "url_or_method": "Derived from public fetchTrialAttempts Next server action for 69 logical trials;70 historical execution rows",
+      "bytes": 84637,
+      "sha256": "6e460f0db55e77e15af7fa6f69da07db09ef0a234d2c5c5b7984522ff9d21236"
+    },
+    {
+      "file": "react-success-files.json",
+      "url_or_method": "https://hub.harborframework.com/api/trials/782b05ed-03b6-51f1-a9f1-634d7770b441/files?jobId=38bcca13-9ed9-5cf2-a864-d777ae4c76d1",
+      "bytes": 2935,
+      "sha256": "d5f35691e73115bd08446ce01981cc12fff48771f51f51c64a7c70834283c8da"
+    },
+    {
+      "file": "coq-success-files.json",
+      "url_or_method": "https://hub.harborframework.com/api/trials/aeab3e7b-1071-5fc1-a2d1-b48ca04758ec/files?jobId=38bcca13-9ed9-5cf2-a864-d777ae4c76d1",
+      "bytes": 1709,
+      "sha256": "074c09357a06127b5897dc7ffdd8ca945443118f01f21845a092f9666c036240"
+    }
+  ]
+}

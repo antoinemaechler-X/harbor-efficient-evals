@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-10-12T02:52:32.021344+00:00",
+  "report_sha256": "a84c3007233754bdaf810d3893aae6f43b8b9c942e30e891cf323bfd3040f570",
+  "sources": {
+    "experiments/swe-full-replay/build_report.py": "d3441c3274028a9129c73dcab6db86594247051cfb02835a1df02631d75c591d",
+    "experiments/swe-full-replay/results/2026-10-12-batch10-study/planned_manifest.json": "b4d98ed91fba183791c2be5e4e2c9fbbd56e45c2a021a099477d0840644ad02d",
+    "experiments/swe-full-replay/results/2026-10-12-batch10-study/completion.json": "7525cfcb8167a2de4a323b1cf8aa1cfe77fecab21967fba42e2ff9c2d8efa955",
+    "experiments/swe-full-replay/figures/2026-10-12-batch10/figure_manifest.json": "660f7ad959158af8fc8a6ee0e064ad374ef3cfcd11aebe5b674951d0f2577a6b",
+    "experiments/swe-full-replay/PAPER_PLOT_PROTOCOL.md": "278eab86610479fbdd33c093bebea683192621b674b45deb4c30820cd55135f2"
+  }
+}

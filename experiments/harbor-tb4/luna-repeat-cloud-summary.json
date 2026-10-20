@@ -1,0 +1,291 @@
+{
+  "status": "completed",
+  "monitor": {
+    "status": "completed",
+    "started_at": 1791561216.191339,
+    "prior_cost_usd": 2.747994505,
+    "limit_usd": 20,
+    "stop_threshold_usd": 19.7,
+    "updated_at": 1791587220.810888,
+    "baseline_usage_usd": 3.155920785,
+    "pid": 1961,
+    "harbor_cloud_cost_usd": 8.19952063,
+    "provider_cloud_cost_usd": 8.203236879999999,
+    "total_tb4_cost_usd": 10.951231384999998,
+    "exit_code": 0,
+    "finished_at": 1791587200.7364528
+  },
+  "trials": [
+    {
+      "job": "luna-easy-tb4",
+      "trial": "coq-block-bound__7wrqs4o",
+      "task": "coq-block-bound",
+      "reward": 1.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T16:09:39.181970Z",
+      "finished_at": "2026-10-09T18:23:19.252265Z"
+    },
+    {
+      "job": "luna-easy-tb4",
+      "trial": "fin-saccr-rwa__jZaz7Ey",
+      "task": "fin-saccr-rwa",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T15:53:41.668724Z",
+      "finished_at": "2026-10-09T16:09:39.172261Z"
+    },
+    {
+      "job": "luna-easy-tb4",
+      "trial": "freecad-platform-drawing__7X6stfS",
+      "task": "freecad-platform-drawing",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T16:47:38.606013Z",
+      "finished_at": "2026-10-09T16:57:45.452400Z"
+    },
+    {
+      "job": "luna-easy-tb4",
+      "trial": "layout-config-recreation2__9rJytTy",
+      "task": "layout-config-recreation2",
+      "reward": 1.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T15:53:41.584592Z",
+      "finished_at": "2026-10-09T17:13:22.849283Z"
+    },
+    {
+      "job": "luna-easy-tb4",
+      "trial": "mp-checkpoint-consolidation__qm4eK8i",
+      "task": "mp-checkpoint-consolidation",
+      "reward": 1.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T15:53:41.659285Z",
+      "finished_at": "2026-10-09T16:47:38.556624Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "react-lead-form__JzjyFtN",
+      "task": "react-lead-form",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T18:23:25.167533Z",
+      "finished_at": "2026-10-09T18:41:19.765929Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "react-lead-form__evNX4qp",
+      "task": "react-lead-form",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T21:43:31.443783Z",
+      "finished_at": "2026-10-09T21:59:50.335440Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "react-lead-form__pjGVMe6",
+      "task": "react-lead-form",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T18:41:19.800636Z",
+      "finished_at": "2026-10-09T18:57:32.885862Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "react-lead-form__qzvwass",
+      "task": "react-lead-form",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T20:43:58.803374Z",
+      "finished_at": "2026-10-09T20:58:48.837342Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "react-lead-form__u3jkKUk",
+      "task": "react-lead-form",
+      "reward": 1.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T19:38:28.338295Z",
+      "finished_at": "2026-10-09T19:57:15.242729Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "risk-scorer-replay__CX5QX6v",
+      "task": "risk-scorer-replay",
+      "reward": 1.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T20:58:48.856350Z",
+      "finished_at": "2026-10-09T21:24:04.462324Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "risk-scorer-replay__MbGDdUY",
+      "task": "risk-scorer-replay",
+      "reward": 1.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T18:57:32.912504Z",
+      "finished_at": "2026-10-09T20:43:58.764214Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "risk-scorer-replay__UyW9o8p",
+      "task": "risk-scorer-replay",
+      "reward": 1.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T21:49:31.255174Z",
+      "finished_at": "2026-10-09T22:41:16.797787Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "risk-scorer-replay__gpUDfjt",
+      "task": "risk-scorer-replay",
+      "reward": 1.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T18:23:25.290342Z",
+      "finished_at": "2026-10-09T19:13:30.941958Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "risk-scorer-replay__rYPuWcb",
+      "task": "risk-scorer-replay",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T19:44:05.340256Z",
+      "finished_at": "2026-10-09T21:43:31.423920Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "rs-archive-clone__8ZRJdZd",
+      "task": "rs-archive-clone",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T21:24:04.520128Z",
+      "finished_at": "2026-10-09T23:06:33.854389Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "rs-archive-clone__A8BApiK",
+      "task": "rs-archive-clone",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T21:59:50.386214Z",
+      "finished_at": "2026-10-09T22:52:32.693437Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "rs-archive-clone__E4pioxz",
+      "task": "rs-archive-clone",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T18:23:25.387241Z",
+      "finished_at": "2026-10-09T19:38:28.318075Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "rs-archive-clone__JufiZZ5",
+      "task": "rs-archive-clone",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T19:57:15.297018Z",
+      "finished_at": "2026-10-09T21:49:31.243150Z"
+    },
+    {
+      "job": "luna-repeats-tb4",
+      "trial": "rs-archive-clone__pdXmBY7",
+      "task": "rs-archive-clone",
+      "reward": 0.0,
+      "exception_type": null,
+      "started_at": "2026-10-09T19:13:31.015195Z",
+      "finished_at": "2026-10-09T19:44:05.327267Z"
+    }
+  ],
+  "comparison": [
+    {
+      "task": "coq-block-bound",
+      "local_passes": 1,
+      "local_attempts": 1,
+      "official_passes": 5,
+      "official_attempts": 5
+    },
+    {
+      "task": "fin-saccr-rwa",
+      "local_passes": 0,
+      "local_attempts": 1,
+      "official_passes": 4,
+      "official_attempts": 5
+    },
+    {
+      "task": "freecad-platform-drawing",
+      "local_passes": 0,
+      "local_attempts": 1,
+      "official_passes": 4,
+      "official_attempts": 5
+    },
+    {
+      "task": "layout-config-recreation2",
+      "local_passes": 1,
+      "local_attempts": 1,
+      "official_passes": 5,
+      "official_attempts": 5
+    },
+    {
+      "task": "mp-checkpoint-consolidation",
+      "local_passes": 1,
+      "local_attempts": 1,
+      "official_passes": 5,
+      "official_attempts": 5
+    },
+    {
+      "task": "react-lead-form",
+      "local_passes": 1,
+      "local_attempts": 5,
+      "official_passes": 4,
+      "official_attempts": 5
+    },
+    {
+      "task": "risk-scorer-replay",
+      "local_passes": 4,
+      "local_attempts": 5,
+      "official_passes": 2,
+      "official_attempts": 5
+    },
+    {
+      "task": "rs-archive-clone",
+      "local_passes": 0,
+      "local_attempts": 5,
+      "official_passes": 1,
+      "official_attempts": 5
+    }
+  ],
+  "retrieval": {
+    "remote_files": 509,
+    "remote_bytes": 369494414,
+    "all_original_hashes_verified": true,
+    "redacted_files": [
+      "jobs/luna-repeats-tb4/rs-archive-clone__JufiZZ5/agent/codex.txt",
+      "jobs/luna-repeats-tb4/rs-archive-clone__JufiZZ5/agent/sessions/2026/10/09/rollout-2026-10-09T20-00-35-01a12240-d253-7f71-b1fd-b1cba1734780.jsonl",
+      "jobs/luna-repeats-tb4/rs-archive-clone__JufiZZ5/agent/trajectory.json"
+    ],
+    "credential_matches_after_redaction": 0,
+    "oversized_files": [
+      "jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/sessions/2026/10/09/rollout-2026-10-09T15-56-22-01a12161-39b1-7093-92f4-1c67c6cb100b.jsonl",
+      "jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/artifacts/app/output/model.safetensors",
+      "jobs/luna-repeats-tb4/risk-scorer-replay__MbGDdUY/agent/sessions/2026/10/09/rollout-2026-10-09T18-59-36-01a12208-fd91-7431-8bf7-d53573ce188a.jsonl",
+      "jobs/luna-repeats-tb4/rs-archive-clone__8ZRJdZd/agent/sessions/2026/10/09/rollout-2026-10-09T21-26-00-01a1228f-05f2-7913-8535-83ed3f3278a1.jsonl",
+      "jobs/luna-repeats-tb4/rs-archive-clone__JufiZZ5/agent/sessions/2026/10/09/rollout-2026-10-09T20-00-35-01a12240-d253-7f71-b1fd-b1cba1734780.jsonl"
+    ]
+  },
+  "caveats": [
+    "Selected tasks; not a benchmark-wide score",
+    "Five repeats per task are exploratory",
+    "Custom OpenRouter provider and local compaction differ from official direct OpenAI route",
+    "Official replacement policy differs from local no-retry policy",
+    "No Harbor exceptions does not exclude recovered runtime issues",
+    "Three credential-bearing local trace files redacted; originals retained on stopped VM"
+  ],
+  "resource_state": {
+    "vm": "TERMINATED",
+    "service": "inactive and disabled at retrieval",
+    "running_docker_containers_at_retrieval": 0,
+    "monitor": "PAUSED",
+    "disk": "preserved"
+  }
+}

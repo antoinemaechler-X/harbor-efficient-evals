@@ -1,0 +1,807 @@
+[
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/bun-sourcemap-leak__nxXdw9e/agent/sessions/2026/10/09/rollout-2026-10-09T09-24-17-01a11ffa-4343-7823-833e-52d812147f36.jsonl",
+    "trial": "bun-sourcemap-leak__nxXdw9e",
+    "session_meta": {
+      "session_id": "01a11ffa-4343-7823-833e-52d812147f36",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a11ffa-4345-7210-9743-8979100a4cc1"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 264,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 686510,
+          "cached_input_tokens": 628284,
+          "cache_write_input_tokens": 58178,
+          "output_tokens": 42101,
+          "reasoning_output_tokens": 33712,
+          "total_tokens": 728611
+        },
+        "last_token_usage": {
+          "input_tokens": 58181,
+          "cached_input_tokens": 57999,
+          "cache_write_input_tokens": 179,
+          "output_tokens": 1843,
+          "reasoning_output_tokens": 1645,
+          "total_tokens": 60024
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54db7afd000b-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54de59d58714-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54e3894cf4ae-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54eecfbdf14f-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5503aed87a5f-ORD"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/embedding-drift-monitor__yBChP7w/agent/sessions/2026/10/09/rollout-2026-10-09T09-24-19-01a11ffa-4c73-7be3-aa8c-2f1ee4b6b70a.jsonl",
+    "trial": "embedding-drift-monitor__yBChP7w",
+    "session_meta": {
+      "session_id": "01a11ffa-4c73-7be3-aa8c-2f1ee4b6b70a",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a11ffa-4c75-71e3-8d65-35f0503504e1"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 275,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 754246,
+          "cached_input_tokens": 700367,
+          "cache_write_input_tokens": 53813,
+          "output_tokens": 39471,
+          "reasoning_output_tokens": 29700,
+          "total_tokens": 793717
+        },
+        "last_token_usage": {
+          "input_tokens": 53816,
+          "cached_input_tokens": 50361,
+          "cache_write_input_tokens": 3452,
+          "output_tokens": 8540,
+          "reasoning_output_tokens": 8295,
+          "total_tokens": 62356
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54e9fc1bf852-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54ed1fe3e80e-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54f2fc62b837-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54fd69cd8cd5-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c551388aa1233-ORD"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/nextjs-performance__ZNm4EUe/agent/sessions/2026/10/09/rollout-2026-10-09T09-31-51-01a12001-30d1-7022-be3e-ece21a9f2a16.jsonl",
+    "trial": "nextjs-performance__ZNm4EUe",
+    "session_meta": {
+      "session_id": "01a12001-30d1-7022-be3e-ece21a9f2a16",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a12001-30d5-7961-9019-f2cd72642ca8"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 581,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 3697703,
+          "cached_input_tokens": 3594782,
+          "cache_write_input_tokens": 102762,
+          "output_tokens": 64770,
+          "reasoning_output_tokens": 49399,
+          "total_tokens": 3762473
+        },
+        "last_token_usage": {
+          "input_tokens": 102765,
+          "cached_input_tokens": 102645,
+          "cache_write_input_tokens": 117,
+          "output_tokens": 1875,
+          "reasoning_output_tokens": 1701,
+          "total_tokens": 104640
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5ff1496d89f2-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5ff46ad7f4eb-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5ff97fdcead3-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c60043a435076-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6016dc04eacf-ORD"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/production-planning__iFQE4om/agent/sessions/2026/10/09/rollout-2026-10-09T09-33-54-01a12003-114d-7283-8189-d891198ccc8e.jsonl",
+    "trial": "production-planning__iFQE4om",
+    "session_meta": {
+      "session_id": "01a12003-114d-7283-8189-d891198ccc8e",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a12003-114f-7530-a5cd-16821fdfee78"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 568,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 2847703,
+          "cached_input_tokens": 2673316,
+          "cache_write_input_tokens": 174318,
+          "output_tokens": 105448,
+          "reasoning_output_tokens": 95296,
+          "total_tokens": 2953151
+        },
+        "last_token_usage": {
+          "input_tokens": 174321,
+          "cached_input_tokens": 174079,
+          "cache_write_input_tokens": 239,
+          "output_tokens": 789,
+          "reasoning_output_tokens": 516,
+          "total_tokens": 175110
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c62f21a653426-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c62f4fdb4ee24-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c62fa286f928a-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: Unknown error, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6304bdb935c0-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6319dff8c8ee-ORD"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/react-lead-form__hrnVVaG/agent/sessions/2026/10/09/rollout-2026-10-09T09-22-17-01a11ff8-708d-7103-972d-e1c551134c66.jsonl",
+    "trial": "react-lead-form__hrnVVaG",
+    "session_meta": {
+      "session_id": "01a11ff8-708d-7103-972d-e1c551134c66",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a11ff8-7091-7d10-91be-a331242a414d"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 681,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 4519303,
+          "cached_input_tokens": 4395117,
+          "cache_write_input_tokens": 115724,
+          "output_tokens": 86145,
+          "reasoning_output_tokens": 63677,
+          "total_tokens": 4605448
+        },
+        "last_token_usage": {
+          "input_tokens": 117841,
+          "cached_input_tokens": 117595,
+          "cache_write_input_tokens": 243,
+          "output_tokens": 2539,
+          "reasoning_output_tokens": 2301,
+          "total_tokens": 120380
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c51f0bde0e805-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c51f3bf7a0880-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c51f91fc4928a-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5202c8833443-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5216f9fcfafa-ORD"
+      },
+      {
+        "line": 26,
+        "type": "error",
+        "message": "Reconnecting... 1/5 (stream disconnected before completion: Transport error: network error: error decoding response body)"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/risk-scorer-replay__HGpoGPa/agent/sessions/2026/10/09/rollout-2026-10-09T09-32-32-01a12001-d030-7543-bbde-f109457f25f4.jsonl",
+    "trial": "risk-scorer-replay__HGpoGPa",
+    "session_meta": {
+      "session_id": "01a12001-d030-7543-bbde-f109457f25f4",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a12001-d032-7db2-99f0-68ada00dab28"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 1082,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 7075654,
+          "cached_input_tokens": 6834010,
+          "cache_write_input_tokens": 241464,
+          "output_tokens": 192170,
+          "reasoning_output_tokens": 157728,
+          "total_tokens": 7267824
+        },
+        "last_token_usage": {
+          "input_tokens": 241467,
+          "cached_input_tokens": 228030,
+          "cache_write_input_tokens": 13434,
+          "output_tokens": 10249,
+          "reasoning_output_tokens": 7233,
+          "total_tokens": 251716
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c60eff8801251-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c60f31a391238-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c60f88b23dc1f-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c61034d7f000a-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c61182fa7540f-ORD"
+      },
+      {
+        "line": 165,
+        "type": "error",
+        "message": "Error running remote compact task: Invalid Responses API request"
+      },
+      {
+        "line": 166,
+        "type": "turn.failed",
+        "message": "Error running remote compact task: Invalid Responses API request"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/rs-archive-clone__AgkJjyb/agent/sessions/2026/10/09/rollout-2026-10-09T09-40-45-01a12009-561f-7a72-8eaf-4b570fd06253.jsonl",
+    "trial": "rs-archive-clone__AgkJjyb",
+    "session_meta": {
+      "session_id": "01a12009-561f-7a72-8eaf-4b570fd06253",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a12009-5621-7d22-b90b-9e063b0320e5"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 1412,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 19710724,
+          "cached_input_tokens": 19465904,
+          "cache_write_input_tokens": 244424,
+          "output_tokens": 183095,
+          "reasoning_output_tokens": 124911,
+          "total_tokens": 19893819
+        },
+        "last_token_usage": {
+          "input_tokens": 244427,
+          "cached_input_tokens": 244120,
+          "cache_write_input_tokens": 304,
+          "output_tokens": 2032,
+          "reasoning_output_tokens": 1575,
+          "total_tokens": 246459
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6cf9589a1923-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6cfc4d15f790-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6d015ddc0293-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6d0ca8e80c7b-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6d20ccb9f790-ORD"
+      },
+      {
+        "line": 332,
+        "type": "error",
+        "message": "Error running remote compact task: Invalid Responses API request"
+      },
+      {
+        "line": 333,
+        "type": "turn.failed",
+        "message": "Error running remote compact task: Invalid Responses API request"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/session-window-debug__cnWL3GS/agent/sessions/2026/10/09/rollout-2026-10-09T09-24-28-01a11ffa-6ed1-76d2-ab77-2a7f4eebd2bb.jsonl",
+    "trial": "session-window-debug__cnWL3GS",
+    "session_meta": {
+      "session_id": "01a11ffa-6ed1-76d2-ab77-2a7f4eebd2bb",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a11ffa-6ed3-7922-8341-cf5b5a563e01"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 282,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 653884,
+          "cached_input_tokens": 587746,
+          "cache_write_input_tokens": 66090,
+          "output_tokens": 44511,
+          "reasoning_output_tokens": 38892,
+          "total_tokens": 698395
+        },
+        "last_token_usage": {
+          "input_tokens": 66093,
+          "cached_input_tokens": 59208,
+          "cache_write_input_tokens": 6882,
+          "output_tokens": 2533,
+          "reasoning_output_tokens": 2378,
+          "total_tokens": 68626
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5521184cb271-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c55244e36c034-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c552a0f9aafd7-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c55350f563061-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5547cb70f155-ORD"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/vllm-deepseek-streaming__b9PxUzV/agent/sessions/2026/10/09/rollout-2026-10-09T09-34-06-01a12003-41be-74c2-9f3b-519177103612.jsonl",
+    "trial": "vllm-deepseek-streaming__b9PxUzV",
+    "session_meta": {
+      "session_id": "01a12003-41be-74c2-9f3b-519177103612",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a12003-41c0-7e52-ae30-6a851d68736a"
+      },
+      "cwd": "/app/vllm"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 364,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 2237819,
+          "cached_input_tokens": 2134946,
+          "cache_write_input_tokens": 102768,
+          "output_tokens": 33477,
+          "reasoning_output_tokens": 26073,
+          "total_tokens": 2271296
+        },
+        "last_token_usage": {
+          "input_tokens": 102771,
+          "cached_input_tokens": 99731,
+          "cache_write_input_tokens": 3037,
+          "output_tokens": 915,
+          "reasoning_output_tokens": 658,
+          "total_tokens": 103686
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c633f5c3d3215-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c63428bba0006-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c63488af661a5-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6352bc78eace-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c63662f6cf5fe-ORD"
+      }
+    ]
+  },
+  {
+    "rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/wal-recovery-ordering__a9f6L5A/agent/sessions/2026/10/09/rollout-2026-10-09T09-24-14-01a11ffa-3633-7f13-a497-bd50c71a5970.jsonl",
+    "trial": "wal-recovery-ordering__a9f6L5A",
+    "session_meta": {
+      "session_id": "01a11ffa-3633-7f13-a497-bd50c71a5970",
+      "cli_version": "0.159.0",
+      "originator": "codex_exec",
+      "model_provider": "openai",
+      "context_window": {
+        "window_id": "01a11ffa-3635-7f71-9d18-b8c105d79101"
+      },
+      "cwd": "/app"
+    },
+    "base_instruction_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+    "test_restrictions": [
+      "- Do not add or run tests unless the user asks you to test or verify implementation."
+    ],
+    "model_context_window": 258400,
+    "turn_context": {
+      "line": 8,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "summary": "none",
+      "approval_policy": "never",
+      "sandbox_policy": {
+        "type": "danger-full-access"
+      }
+    },
+    "last_token_count": {
+      "line": 208,
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 415013,
+          "cached_input_tokens": 362322,
+          "cache_write_input_tokens": 52652,
+          "output_tokens": 33327,
+          "reasoning_output_tokens": 28166,
+          "total_tokens": 448340
+        },
+        "last_token_usage": {
+          "input_tokens": 52655,
+          "cached_input_tokens": 52386,
+          "cache_write_input_tokens": 266,
+          "output_tokens": 4130,
+          "reasoning_output_tokens": 3959,
+          "total_tokens": 56785
+        },
+        "model_context_window": 258400
+      }
+    },
+    "codex_error_events": [
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54d02b02e259-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54d30e6beaf4-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54d8ab1e071e-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54e3da73d240-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.error",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54f8e8d5feda-ORD"
+      }
+    ]
+  }
+]

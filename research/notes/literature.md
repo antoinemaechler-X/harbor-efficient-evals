@@ -1,6 +1,6 @@
 # Annotated literature and evidence register
 
-Updated 4 October 2026. Notes are paraphrases; mathematical extensions and critiques elsewhere in this workspace are our analysis. “Read” does not imply independent reproduction. Mutable downloads are cached with hashes. The survey is substantial but not exhaustive, especially for work appearing during 2026.
+Updated 12 October 2026 for FAQ implementation fidelity and matched PPI comparisons; other entries retain their earlier reading depth. Notes are paraphrases; mathematical extensions and critiques elsewhere in this workspace are our analysis. “Read” does not imply independent reproduction. Mutable downloads are cached with hashes. The survey is substantial but not exhaustive, especially for work appearing during 2026.
 
 ## Direct overlap: read these first
 
@@ -15,6 +15,8 @@ Skyler Wu, Yash Nair, Emmanuel J. Candès. [arXiv:2601.20251v3](https://arxiv.or
 **Why it matters:** separates prediction quality from estimator validity. The active-learning versus variance-reduction tradeoff is more subtle than selecting hard questions.
 
 **Project implications:** questions drawn, distinct labels purchased, API executions, and dollars are different units. Agent reruns introduce stochastic outcomes; small task banks and weak history may weaken efficiency. Its cold-start transfer experiments should not be ignored. User's work with Skyler already extends sampling without replacement. An interpretation-sensitive oracle-policy question is recorded [privately](faq-oracle-check.md); it does not invalidate the main design-based unbiasedness argument.
+
+**Implementation fidelity, 12 October:** the SWE replay retains FAQ's factor model, prior, Laplace updates, hybrid policy, correction, and Eq. 9. Ten-label feedback, rank-two prescribed settings, cross-sectional agent histories, a matched fixed-draw comparator, numerical fallback details, and added interval diagnostics distinguish this adaptation from a reproduction of the tuned paper experiment. [Component-level audit and PPI relationship](faq-oracle-check.md#10-what-the-implementation-retains-from-faq-and-how-ppi-fits).
 
 ### L02 — EarlyEval: Cheaper Agent Evaluation via Early Outcome Prediction
 
@@ -80,7 +82,7 @@ Felipe Maia Polo and coauthors. [arXiv:2402.14992](https://arxiv.org/abs/2402.14
 
 Anastasios N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael I. Jordan, Tijana Zrnic. [arXiv:2301.09633](https://arxiv.org/abs/2301.09633).
 
-**Reading depth:** primary abstract and foundational connection; no local PDF yet. Prediction-based estimates are rectified using labeled examples to support valid inference. Essential intellectual antecedent for any “use predictions but retain uncertainty” claim. The agent project must explain its sampling and cost model beyond this general principle.
+**Reading depth, updated 11 October:** cached v4 PDF/text; mean-estimation warmup, main rectifier theorem, distinction between nonasymptotic and normal-approximation variants. The mean estimator adds a labeled prediction-error correction to an unlabeled prediction average. A valid confidence set for each component can produce a finite-sample valid combined set; a normal approximation is only one choice. The paper explicitly connects mean estimation to classical model-assisted survey estimation. The agent project must specify finite-bank sampling, predictor training, and cost semantics rather than treating correction itself as new. [Source hashes](../sources/faq-ppi-exploration-2026-10-11.json).
 
 ### L09 — Time-uniform, nonparametric, nonasymptotic confidence sequences
 
@@ -175,6 +177,22 @@ Zongxia Li and coauthors. [arXiv:2607.08964](https://arxiv.org/abs/2607.08964), 
 [Official experiments repository](https://github.com/SWE-bench/experiments); [community trajectory collection](https://huggingface.co/datasets/tarsur385/swebench-verified-trajectories).
 
 **Inspection depth:** three official 500-task result/cost files downloaded; community card inspected, full community corpus not downloaded. Official summaries supply trustworthy starting identifiers and historical reported costs, but not per-prefix costs by themselves. Raw traces still require model/scaffold/version alignment, selection and license checks, and honest train/test separation. Marin's [project page](https://openathena.ai/projects/marin/) establishes relevant open model infrastructure, not a confirmed compatible trajectory bank.
+
+### L24 — PPI++: Efficient Prediction-Powered Inference
+
+Anastasios N. Angelopoulos, John C. Duchi, Tijana Zrnic. [arXiv:2311.01453v2](https://arxiv.org/abs/2311.01453v2), 26 March 2024 revision.
+
+**Reading depth, 11 October:** mean specialization, asymptotic interval theorem, Section 6 power tuning; PDF/text cached. It weights prediction assistance and estimates an efficient weight instead of always trusting predictions fully. The dominance result is asymptotic, not a guarantee for an arbitrary tiny sample. For our fixed bank, known prediction means eliminate the independent-unlabeled-sample variance term. Historical weight tuning is a useful baseline; same-target tuning needs its own validity argument. [Derived finite-bank formulas and exact checks](faq-oracle-check.md#4-ppi-suggests-power-tuning-with-a-different-finite-bank-formula).
+
+### L25 — Cross-Prediction-Powered Inference
+
+Tijana Zrnic, Emmanuel J. Candès. [arXiv:2309.16598v3](https://arxiv.org/abs/2309.16598v3), 28 February 2024 revision; PNAS 2024.
+
+**Reading depth, 11 October:** mean estimator and unbiasedness, prediction-stability assumption, mean CLT; PDF/text cached. Training excludes the labeled fold used for correction. The original independent-unlabeled-sample geometry and stability condition matter. It does not automatically validate a predictor trained during adaptive task selection. Our exact finite-bank transplantation example and a conditional remainder correction are documented [separately](faq-oracle-check.md#5-cross-ppi-handles-training-reuse-but-its-original-sample-geometry-matters), without disputing the original theorem.
+
+**Finite-bank distinction, 12 October:** independent with-replacement draw folds each correct over the entire task bank and support exact unbiased cross-fitted mean estimation, even when task IDs repeat. This differs from the distinct-task-fold counterexample above. Opposite-fold scalar calibration is a limited cross-fitting comparator, not the paper's full model-training experiment; fold dependence prevents treating pooled residual sample variance as automatically exact. [Derivation and conservative interval options](faq-oracle-check.md#10-what-the-implementation-retains-from-faq-and-how-ppi-fits).
+
+PPI-family PDF versions, content hashes, retrieval date, and FAQ source commit are in the [11 October source register](../sources/faq-ppi-exploration-2026-10-11.json).
 
 ## Additional leads, not yet adopted as evidence
 

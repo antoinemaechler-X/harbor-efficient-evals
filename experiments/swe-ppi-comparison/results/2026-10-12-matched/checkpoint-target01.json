@@ -1,0 +1,8 @@
+{
+  "target": "20250131_amazon-q-developer-agent-20241202-dev",
+  "status": "complete",
+  "fit": {
+    "initial_training_bce": 0.8200983042885613,
+    "final_training_bce": 0.16156088658767925
+  }
+}

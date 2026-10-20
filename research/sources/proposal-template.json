@@ -1,0 +1,8 @@
+{
+  "retrieved": "2026-10-09",
+  "course": "https://cs329z.stanford.edu/project.html",
+  "template": "https://www.overleaf.com/latex/templates/template-for-iclr-2025-conference-submission/gqzkdyycxtvt",
+  "style_url": "https://raw.githubusercontent.com/ICLR/Master-Template/master/iclr2025/iclr2025_conference.sty",
+  "style_sha256": "9e280a9ff99be84ad190f5cafe047a1a32c2eeb9ca14232ddceae42d8489c697",
+  "embedding": "Style embedded verbatim in proposal; author display enabled and conference header replaced with course header."
+}

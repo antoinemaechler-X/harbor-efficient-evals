@@ -1,0 +1,17 @@
+{
+  "retrieved_at_utc": "2026-10-12T02:30:03.945431+00:00",
+  "dataset": "princeton-nlp/SWE-bench",
+  "revision": "e48e2bd1e9fecd5bbd641e9414ac59da9f2e69f6",
+  "split": "test",
+  "dataset_metadata_url": "https://huggingface.co/api/datasets/princeton-nlp/SWE-bench",
+  "download_url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench/resolve/e48e2bd1e9fecd5bbd641e9414ac59da9f2e69f6/data/test-00000-of-00001.parquet",
+  "download_bytes": 12097227,
+  "parquet_sha256": "db4f70ef735b3162c74801ddcdf8d7bae8d704193788c6d844f898c20b571cbb",
+  "ids_sha256": "da952f8ab35eec92e11351d30bd2390515542a31eb1baee2f499a042c4a1d543",
+  "metadata_sha256": "473d78bca2f129744e94f97499b38ed024e1447c85b7251050929030e3453104",
+  "unique_task_count": 2294,
+  "extraction": "SELECT instance_id FROM read_parquet(path) ORDER BY instance_id",
+  "reader": "duckdb 1.4.3",
+  "reader_installation": "isolated /private/tmp/swe-full-parquet-reader; project dependencies unchanged",
+  "paid_calls": 0
+}

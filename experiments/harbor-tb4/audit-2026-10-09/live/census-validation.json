@@ -1,0 +1,23 @@
+{
+  "completed_trials": 7,
+  "unique_trial_ids": 7,
+  "unique_trial_names": 7,
+  "completed_sessions": 7,
+  "unique_session_ids": 7,
+  "planned_easy_counts": {
+    "terminal-bench/layout-config-recreation2": 1,
+    "terminal-bench/mp-checkpoint-consolidation": 1,
+    "terminal-bench/fin-saccr-rwa": 1,
+    "terminal-bench/coq-block-bound": 1,
+    "terminal-bench/freecad-platform-drawing": 1
+  },
+  "planned_repeats_counts": {
+    "terminal-bench/react-lead-form": 5,
+    "terminal-bench/risk-scorer-replay": 5,
+    "terminal-bench/rs-archive-clone": 5
+  },
+  "completed_repeats_counts": {
+    "terminal-bench/react-lead-form": 2
+  },
+  "interpretation": "No duplicate IDs among completed copied trials. Counts verify plans, not completion of all 20. Unique IDs and Docker isolation support fresh attempts but not statistical independence."
+}

@@ -1,0 +1,39 @@
+{
+  "bank_identification_interval": [
+    0.5,
+    0.5
+  ],
+  "confidence_level": 0.95,
+  "cost": {
+    "expected_cost_from_prior_unique_cache": 20.788784798046844,
+    "expected_unique_units": 5.247966990947575,
+    "interpretation": "prior-cost projection, not a bill or measured real-world saving",
+    "known_observed_cost": 25.2,
+    "n_observations_missing_cost": 0,
+    "unit": "synthetic_units"
+  },
+  "estimate": 0.6492079933774703,
+  "hoeffding_interval": [
+    0.0,
+    1.0
+  ],
+  "hoeffding_radius_unclipped": 0.9775984281295714,
+  "iid_draw_standard_error_diagnostic": 0.15500746200107096,
+  "interval_contract": "Fixed budget and frozen iid proposals; bounded fixed bank labels. Not a confidence sequence; do not stop at a favorable prefix or retain only fast completions.",
+  "n_bank_units": 6,
+  "n_cached_duplicate_draws": 6,
+  "n_completed_units": 6,
+  "n_draws": 12,
+  "n_unique_selected": 6,
+  "plan_id": "a588a7beea920dd8a57a7f16e3ba9404ed2d2a511bae0b57e3840b7ce9666bae",
+  "status": "complete",
+  "status_counts": {
+    "budget_interrupted": 0,
+    "cancelled": 0,
+    "completed": 6,
+    "integration_error": 0,
+    "timeout": 0
+  },
+  "target": "fixed_task_attempt_bank_mean",
+  "unresolved_units": []
+}

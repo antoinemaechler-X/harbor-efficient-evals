@@ -1,0 +1,8 @@
+{
+  "target": "20250605_atlassian-rovo-dev",
+  "status": "complete",
+  "fit": {
+    "initial_training_bce": 0.8194080042024096,
+    "final_training_bce": 0.16458262633501924
+  }
+}

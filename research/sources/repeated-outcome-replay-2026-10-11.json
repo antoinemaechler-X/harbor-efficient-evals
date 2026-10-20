@@ -1,0 +1,52 @@
+{
+  "date_local": "2026-10-11",
+  "experiment": "experiments/repeated-outcome-replay/README.md",
+  "data_source": "https://huggingface.co/datasets/penfever/delphi-rl-scaling-laws-6279-evals/resolve/39739677eab9c8532bd9e91338b24e9e37d4e03d/delphi-rl-scaling-laws-6279_evals_2026-06-20.tar.gz",
+  "revision": "39739677eab9c8532bd9e91338b24e9e37d4e03d",
+  "archive_sha256": "df59148d257d00e1609aed3991e0f8353ba7938a4b616d6c202d2379aa65d401",
+  "audit": "experiments/historical-replay/results/delphi_pass128_feasibility.json",
+  "estimand": "Mean of the fixed observed N=1319 task x M=128 binary-attempt bank for each model. c/128 is not treated as a true success probability.",
+  "alignment_caveat": "Archived driver uses unshuffled GSM8K test order; every gold sequence matches 1319 doc_ids in independently hashed Stage-E anchor. Prompt/doc hashes absent in this archive, so identity remains inferred, not cryptographically established.",
+  "no_new_downloads": true,
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "monte_carlo_runs": 0,
+  "files": {
+    "experiments/repeated-outcome-replay/README.md": {
+      "bytes": 1951,
+      "sha256": "ea792bb2e3d4f0efca8b9ed101270427bc455ff548fa42ee0fec5e3d35a46a88"
+    },
+    "experiments/repeated-outcome-replay/analyze.py": {
+      "bytes": 9325,
+      "sha256": "b48050001fbb53862041228dcd8b353b71bd16a6201c9e0838e0c4c0252d213f"
+    },
+    "experiments/repeated-outcome-replay/report.md": {
+      "bytes": 6807,
+      "sha256": "145b3e43637aacf43622e4afbd7badcfa1734ac70673173e9a514bee72ed03bf"
+    },
+    "experiments/repeated-outcome-replay/results/2026-10-11/design_variances.csv": {
+      "bytes": 177151,
+      "sha256": "c4f4d337930b83d642b8a5fa031573a32023221e990f3a632904166a51e3fe73"
+    },
+    "experiments/repeated-outcome-replay/results/2026-10-11/flexible_success_counts.csv": {
+      "bytes": 54472,
+      "sha256": "f2f027089a565635cdc5778a9ad6079e9db280a6c01eb0f77907d6227d304ff9"
+    },
+    "experiments/repeated-outcome-replay/results/2026-10-11/manifest.json": {
+      "bytes": 12780,
+      "sha256": "16361f0d4390bb80b0c3657d65f4c0c96c760d97da46516bc63874fd08d0cd51"
+    },
+    "experiments/repeated-outcome-replay/results/2026-10-11/model_components.csv": {
+      "bytes": 13550,
+      "sha256": "21fb971b12e0ee89fbc3287afb38d82c836ff9686340f1229301638cf67a79f8"
+    },
+    "experiments/repeated-outcome-replay/results/2026-10-11/summary.csv": {
+      "bytes": 9828,
+      "sha256": "8e06041d8c6c8c2206d4f09124f9cfc267e956f57964b5d2413d07dc09562ae2"
+    },
+    "experiments/repeated-outcome-replay/test_two_stage_variance.py": {
+      "bytes": 2159,
+      "sha256": "9cc46cd204d3ca0aa7cb22fd350571ba3298166b0625ad7320fd7fd683b2e539"
+    }
+  }
+}

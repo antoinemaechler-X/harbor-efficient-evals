@@ -1,0 +1,305 @@
+{
+  "date_local": "2026-10-11",
+  "date_utc": "2026-10-12",
+  "scope": "public data audit and offline fixed-bank statistical replay; no paid inference or collaborator messages",
+  "swebench": {
+    "repository": "https://github.com/SWE-bench/experiments",
+    "revision": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "source_files_manifest": "experiments/historical-replay/results/swe_download_manifest.json",
+    "candidate_runs": 13,
+    "accepted_runs": 11,
+    "tasks_per_accepted_run": 500,
+    "downloaded_bytes": 647261,
+    "protocol_reference": "https://www.swebench.com/verified",
+    "quality_gate": "same500taskIDs; all outcomes explicit booleans; one attempt; v2.0.0; metadata aggregate agrees to one-decimal-percent precision",
+    "exclusions": {
+      "20260219_mini-v2.0.0_gpt-5-2-codex": "missing per_instance_details.json (HTTP404)",
+      "20260226_mini-v2.0.0_gemini-3-pro-high": "per-instance mean0.0 conflicts metadata0.696"
+    }
+  },
+  "marin_stage_e": {
+    "url": "https://huggingface.co/datasets/laion/delphi-1e23-25b-stageE-rl-eval-artifacts",
+    "revision": "4aa209d9f86fd653ce8bc03fa5b1047c02f88bd3",
+    "matrix": "experiments/data-audits/results/marin_delphi_gsm8k_flexible.csv",
+    "matrix_sha256": "45225eff7608883e99354004c50b1d2ecbe95ffa9c759722416e8167ec033e0f",
+    "tasks": 1319,
+    "model_arms": 5,
+    "grading": "flexible-extract exact_match; doc_hash joins",
+    "raw_source_records": [
+      {
+        "cache_file": "research/cache/marin-audit/stageE-gsm8k2k_D1_samples.jsonl",
+        "url": "https://huggingface.co/datasets/laion/delphi-1e23-25b-stageE-rl-eval-artifacts/resolve/4aa209d9f86fd653ce8bc03fa5b1047c02f88bd3/gsm8k2k_D1_samples.jsonl",
+        "bytes": 13966512,
+        "sha256": "9ef57b205b49f307597fd9c14ad1784beaed6680039609e2776e5c8cf31a43ea"
+      },
+      {
+        "cache_file": "research/cache/marin-audit/stageE-gsm8k2k_D2_samples.jsonl",
+        "url": "https://huggingface.co/datasets/laion/delphi-1e23-25b-stageE-rl-eval-artifacts/resolve/4aa209d9f86fd653ce8bc03fa5b1047c02f88bd3/gsm8k2k_D2_samples.jsonl",
+        "bytes": 14137446,
+        "sha256": "0d5b4423629082f406caf7f1cb61f35cad6712efce5b142b2b1f1525f37f3b0d"
+      },
+      {
+        "cache_file": "research/cache/marin-audit/stageE-gsm8k2k_D3_samples.jsonl",
+        "url": "https://huggingface.co/datasets/laion/delphi-1e23-25b-stageE-rl-eval-artifacts/resolve/4aa209d9f86fd653ce8bc03fa5b1047c02f88bd3/gsm8k2k_D3_samples.jsonl",
+        "bytes": 14021768,
+        "sha256": "1b074bc2d7197ed72b01f2424c86a2c25d822bc0967639f9cb61404c571273cd"
+      },
+      {
+        "cache_file": "research/cache/marin-audit/stageE-gsm8k2k_D4_samples.jsonl",
+        "url": "https://huggingface.co/datasets/laion/delphi-1e23-25b-stageE-rl-eval-artifacts/resolve/4aa209d9f86fd653ce8bc03fa5b1047c02f88bd3/gsm8k2k_D4_samples.jsonl",
+        "bytes": 13975879,
+        "sha256": "267191c069535697b3e529a97568c09c936fb5aa866662c1a8717f9dcfbcc817"
+      },
+      {
+        "cache_file": "research/cache/marin-audit/stageE-gsm8k2k_base_samples.jsonl",
+        "url": "https://huggingface.co/datasets/laion/delphi-1e23-25b-stageE-rl-eval-artifacts/resolve/4aa209d9f86fd653ce8bc03fa5b1047c02f88bd3/gsm8k2k_base_samples.jsonl",
+        "bytes": 14105868,
+        "sha256": "5f47fa68ebd0d2e15fc80610484ff0c3ab28586755c88fe0641564785977df8c"
+      }
+    ],
+    "raw_to_matrix_check": "All 6595 cells equal the corresponding raw flexible-extract exact_match field; verified2026-10-11."
+  },
+  "delphi_pass128": {
+    "revision": "39739677eab9c8532bd9e91338b24e9e37d4e03d",
+    "audit": "experiments/historical-replay/results/delphi_pass128_feasibility.json",
+    "replayed": true,
+    "caveat": "Gold sequence + documented source order establishes inferred alignment only; count files lack doc hashes;17completeGSM8Kcolumns share recorded protocol.",
+    "separate_replay": "experiments/repeated-outcome-replay/report.md",
+    "not_pooled_with_binary_bank": true
+  },
+  "openthoughts": {
+    "audit": "experiments/historical-replay/results/openthoughts_partial_identification.json",
+    "replayed": false,
+    "timeout_policy": "Unscored outcomes remain unknown in[0,1]; no timeout-to-zero conversion."
+  },
+  "statistics": {
+    "reference": "https://arxiv.org/abs/1309.4029",
+    "seed": 20261011,
+    "monte_carlo_repetitions": 2000,
+    "estimand": "fixed saved per-task outcome-bank mean",
+    "variance": "exact design SRSWOR/stratified correction with sample variance ddof1",
+    "normal_intervals": "approximate; empirical coverage reported, not finite-sample or stopping guarantee",
+    "serfling_intervals": "bounded fixed-budget; union bound strata",
+    "exact_binary_intervals": "hypergeometric inversion with Bonferroni across historical strata; fixed-budget",
+    "faq_reproduction": false,
+    "live_cost_savings_measured": false,
+    "independent_pilot_sensitivity": "Pilot10/20/40 of100 labels, remaining-bank correction only; overlaps math-agent two-stage study and is retained as independent supporting evidence.",
+    "exact_partition_followup": {
+      "output": "experiments/historical-replay/results/2026-10-11-exact-partitions",
+      "seed": 20261011,
+      "repetitions": 2000,
+      "budget": 100,
+      "strata": [
+        2,
+        3,
+        5
+      ],
+      "targets": "11 SWE and 5 Marin, leave-model-out",
+      "result": "All proportional and guarded-Neyman stratified mean widths exceed exact SRS for all16 targets; planned independent n50/200 confirmation criterion not met, so not run.",
+      "guarantee_scope": "At least95% per fixed prespecified design; neither simultaneous across comparisons nor optional-stopping coverage"
+    },
+    "joint_exact_followup": {
+      "construction": "Standard Neyman confidence-region inversion with likelihood-ratio ordering and projection onto total successes; H2proportional SWE only, n100",
+      "paired_replay": "experiments/historical-replay/results/2026-10-11-joint-exact",
+      "exact_expectations": "experiments/historical-replay/results/2026-10-11-joint-exact-expectations",
+      "candidate_nulls": 63001,
+      "observation_pairs": 2601,
+      "validation": "Every null checked using exact integer-combination PMFs converted to float; rational tinybank reference tests",
+      "minimum_region_coverage": 0.9500003062001154,
+      "minimum_projected_interval_coverage": 0.9502167030351307,
+      "mean_expected_width_joint": 0.15435410163489324,
+      "mean_expected_width_srs": 0.1628135211165513,
+      "narrower_targets": 8,
+      "total_targets": 11,
+      "not_claimed": [
+        "novel statistics",
+        "optimal width",
+        "optional stopping",
+        "simultaneous comparisons",
+        "live agent savings"
+      ]
+    }
+  },
+  "files": {
+    "experiments/historical-replay/.gitignore": {
+      "bytes": 18,
+      "sha256": "35740b6d3be41e8085fa77e0f4f2cfebd19344518e9cc9bfa8ad9cbdf1412fb7"
+    },
+    "experiments/historical-replay/README.md": {
+      "bytes": 3783,
+      "sha256": "2ab06ebb4fcb4aaf23b8096d72eda6b6c36b58afb3d2cd49c22b32481cb55630"
+    },
+    "experiments/historical-replay/audit_cached_candidates.py": {
+      "bytes": 6652,
+      "sha256": "4cccc32e4770e021e9c16b0c015971c4170f87eb3c9389d09d623bdd0867f866"
+    },
+    "experiments/historical-replay/download_swe.py": {
+      "bytes": 3742,
+      "sha256": "77c73e34980a4067e28b4a2c3dad89bb9e80c66dbbd5e76c842cfdf6ea0d6a03"
+    },
+    "experiments/historical-replay/exact_interval_replay.py": {
+      "bytes": 4327,
+      "sha256": "f369d1fc03238dc48507b26990bd7cd2b1703d2321b7257b884a7bd41b790b6f"
+    },
+    "experiments/historical-replay/pilot_power_replay.py": {
+      "bytes": 4634,
+      "sha256": "8bcdb69d7915576f02db11a4f14006362e9e693f2c5e64dea25e389bb7f5869c"
+    },
+    "experiments/historical-replay/replay.py": {
+      "bytes": 17227,
+      "sha256": "a3b603e637d46624456ddf94fcb42a58ad803c18e826938bf76884a934f9eea2"
+    },
+    "experiments/historical-replay/report.md": {
+      "bytes": 20328,
+      "sha256": "92f082eab92ebb7ddf1611af63e69195cf1451a15106b1ffc3a0aade16f5160e"
+    },
+    "experiments/historical-replay/results/2026-10-11/manifest.json": {
+      "bytes": 1116,
+      "sha256": "6ebe35690b0fc0d2a16a7f68c43ffee14dfd206b7db4576e9bb8652969d50e44"
+    },
+    "experiments/historical-replay/results/2026-10-11/replay.csv": {
+      "bytes": 310755,
+      "sha256": "37d806d6d937bb0c7041eef6275f74564f6cb0c8aaf99b7b8df1d370b8048db2"
+    },
+    "experiments/historical-replay/results/2026-10-11/target_diagnostics.csv": {
+      "bytes": 9889,
+      "sha256": "ec02b1a946e17a217fd22ad2c79621c6118ee23c96a1ba5da5fb4d2949cdc51d"
+    },
+    "experiments/historical-replay/results/2026-10-11-exact/exact_intervals.csv": {
+      "bytes": 51632,
+      "sha256": "0582ca0c5b31947667d9779efd4c9b26303fb4ddca63ea551fc7f56d3584cefb"
+    },
+    "experiments/historical-replay/results/2026-10-11-exact/manifest.json": {
+      "bytes": 708,
+      "sha256": "4d605d5496c19051dce6d33794acf434d09c070639eecd6d76a8093754904d90"
+    },
+    "experiments/historical-replay/results/2026-10-11-guarded/manifest.json": {
+      "bytes": 1116,
+      "sha256": "3e5d5e978f86df3d38bb91cfd07bac0ae23a00b8f5fad61a70d13d7e357b04ba"
+    },
+    "experiments/historical-replay/results/2026-10-11-guarded/method_summary.csv": {
+      "bytes": 23813,
+      "sha256": "dd302f1f537ef9da071e2ea7fd5574f777de6075458314bc3a442b5ab8928d5c"
+    },
+    "experiments/historical-replay/results/2026-10-11-guarded/replay.csv": {
+      "bytes": 369227,
+      "sha256": "a68e3112d3ec3f3ead7b62f7a70cf6cf3be5733cebebdbee4b2d7c98fc91e257"
+    },
+    "experiments/historical-replay/results/2026-10-11-guarded/target_diagnostics.csv": {
+      "bytes": 9889,
+      "sha256": "ec02b1a946e17a217fd22ad2c79621c6118ee23c96a1ba5da5fb4d2949cdc51d"
+    },
+    "experiments/historical-replay/results/2026-10-11-guarded/variance_equivalent_counts.csv": {
+      "bytes": 26653,
+      "sha256": "6728ea691cd621d5f195a20142850dbc44f015220d1ab1d313b8f442782d0a0e"
+    },
+    "experiments/historical-replay/results/2026-10-11-pilot-power/manifest.json": {
+      "bytes": 762,
+      "sha256": "2b121803370bb0d29c62e2a615c263254b16cac6b957a612b0c6fa9a4807e054"
+    },
+    "experiments/historical-replay/results/2026-10-11-pilot-power/pilot_power.csv": {
+      "bytes": 10181,
+      "sha256": "713eabdb22983238d5a5bad10eb1b5ee028fcde32230ac5898f6f4dd42173911"
+    },
+    "experiments/historical-replay/results/delphi_pass128_feasibility.json": {
+      "bytes": 11370,
+      "sha256": "f48cb7af9e07d847d4d4680f193910419e7e8a86a3f9e78512d84ef31c4a8b7d"
+    },
+    "experiments/historical-replay/results/openthoughts_partial_identification.json": {
+      "bytes": 13699,
+      "sha256": "3a1bce5b1cc5a2ce7b735f7a61c3de388d32c95c287e459bd201afb8db87210b"
+    },
+    "experiments/historical-replay/results/swe_download_manifest.json": {
+      "bytes": 12640,
+      "sha256": "42099156183b2b5957781c0eb08e35e6d2ddee6a824eaeb21bcdcaa42d6b2e54"
+    },
+    "experiments/historical-replay/results/swe_source_audit.json": {
+      "bytes": 4407,
+      "sha256": "a13a74b498a13bcdd3a7edf1f59cfa3e5d09c88947d56bc5c93e8b2274f899ea"
+    },
+    "experiments/historical-replay/results/swe_v2_costs.csv": {
+      "bytes": 101573,
+      "sha256": "2813ac6b4c6e3d5527f2db62b95147ee8ef4bbaa9fb24cff9e0b74b090aa2ccb"
+    },
+    "experiments/historical-replay/results/swe_v2_outcomes.csv": {
+      "bytes": 33930,
+      "sha256": "b6c7a26df9b681811f1de6a360a07292a5b11c99920f3cb2794e5fd25f72b947"
+    },
+    "experiments/historical-replay/summarize.py": {
+      "bytes": 3297,
+      "sha256": "c51cc064ba68204d66020c61aa89d3c974a073f5a0896932ba6187a381758d1c"
+    },
+    "experiments/historical-replay/test_pilot_power.py": {
+      "bytes": 1307,
+      "sha256": "408f22af0d38352ead1eddb5efffaa4d65ecbe9875ef2bc1c0c180e945d72488"
+    },
+    "experiments/historical-replay/test_replay.py": {
+      "bytes": 3541,
+      "sha256": "84f1858fb2dd04c3327623104c1028a75ced04acd713f8a4da5346e47a51a6c2"
+    },
+    "experiments/historical-replay/exact_partition_replay.py": {
+      "bytes": 9726,
+      "sha256": "e6083eabfd4f5dbc1aaf11fc78d63aab38cecc85da23681fa059ace657d89004"
+    },
+    "experiments/historical-replay/results/2026-10-11-exact-partitions/exact_partitions.csv": {
+      "bytes": 24077,
+      "sha256": "877c628c8628e703e8412998b81da2aaee9d97dae2f06500fa08cdb94dbaffbd"
+    },
+    "experiments/historical-replay/results/2026-10-11-exact-partitions/manifest.json": {
+      "bytes": 1799,
+      "sha256": "6d6e45c1370939826d5bf6ce9d6d163c2686a116588c32e1d1c7cde684c89de2"
+    },
+    "experiments/historical-replay/results/2026-10-11-exact-partitions/summary.csv": {
+      "bytes": 1910,
+      "sha256": "01e9ee0443bfbef81d6c48c79e0eed4069a1deb95d6e041970326fecba6030f4"
+    },
+    "experiments/historical-replay/test_exact_partitions.py": {
+      "bytes": 2880,
+      "sha256": "e036839d4c63f66be76d37e14001295d8c2462410b2c1ba3799384434308ae49"
+    },
+    "experiments/historical-replay/joint_exact_expectations.py": {
+      "bytes": 5903,
+      "sha256": "e8457ffe1a966bcfa3b7f2a3dbafa36f946469357e06a7689fe5f381ec748914"
+    },
+    "experiments/historical-replay/joint_exact_replay.py": {
+      "bytes": 10012,
+      "sha256": "6564688cbb5511d3036c11077205f9c77e4c276405635d4c63cd7e24e9658ce9"
+    },
+    "experiments/historical-replay/results/2026-10-11-joint-exact/interval_table.csv": {
+      "bytes": 37488,
+      "sha256": "c9dad9ff75ddc33acccecc3d214a879dff209b8bbe32be62176ea602902dd9d3"
+    },
+    "experiments/historical-replay/results/2026-10-11-joint-exact/manifest.json": {
+      "bytes": 1438,
+      "sha256": "06123173a903c4dc29abcc5c83e64cea14c981d478cd1ed8297c389f9f779174"
+    },
+    "experiments/historical-replay/results/2026-10-11-joint-exact/replay.csv": {
+      "bytes": 5043,
+      "sha256": "1fd501162cc735cd444ef2f93d5ef1e05002cddbac4dc4bffa72ad9d32098a5f"
+    },
+    "experiments/historical-replay/results/2026-10-11-joint-exact/summary.csv": {
+      "bytes": 324,
+      "sha256": "700a52ee29750b58d8c1ab2f85a7a8ecfdb7deef636bfe440bc929b9a88596d7"
+    },
+    "experiments/historical-replay/results/2026-10-11-joint-exact/validation.json": {
+      "bytes": 514,
+      "sha256": "3112d210761f10167b3e705955e2952f0c262c671a122515a50bc6dbf7b644d3"
+    },
+    "experiments/historical-replay/results/2026-10-11-joint-exact-expectations/exact-expectations.csv": {
+      "bytes": 4123,
+      "sha256": "21fce4d89d5e7db6bc5888ab1da2918dc6d640380eeffb9d288b91c0883603e6"
+    },
+    "experiments/historical-replay/results/2026-10-11-joint-exact-expectations/manifest.json": {
+      "bytes": 1866,
+      "sha256": "251268c7833f87174b154c026838a645a1598e8be6ae4880052497533733b191"
+    },
+    "experiments/historical-replay/results/2026-10-11-joint-exact-expectations/summary.csv": {
+      "bytes": 543,
+      "sha256": "dd7f4eff6dc6048743809ff8d84474dad077bfae4f1c738c0952d5ba2822b41c"
+    },
+    "experiments/historical-replay/test_joint_exact.py": {
+      "bytes": 2707,
+      "sha256": "309d914d3577d8307dd880eb3aca2dbf7e77357d700d404eb713b95aeaed9755"
+    }
+  }
+}

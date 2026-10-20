@@ -1,0 +1,41 @@
+{
+  "captured_at": "2026-10-09T19:09:55.398016+00:00",
+  "containers": [
+    {
+      "id": "b1d38b9d9fa5",
+      "name": "/risk-scorer-replay__mbgdduy__env-main-1",
+      "cgroup": {
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+        "memory.peak": "2358976512",
+        "memory.current": "2207932416",
+        "memory.max": "4294967296",
+        "cpu.stat": "usage_usec 106960080\nuser_usec 52908793\nsystem_usec 54051286\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 2792\nnr_throttled 34\nthrottled_usec 3419439\nnr_bursts 0\nburst_usec 0",
+        "pids.events": "max 0"
+      }
+    },
+    {
+      "id": "dc0fdb3f4f2f",
+      "name": "/rs-archive-clone__e4pioxz__env-main-1",
+      "cgroup": {
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+        "memory.peak": "2544160768",
+        "memory.current": "1842446336",
+        "memory.max": "4294967296",
+        "cpu.stat": "usage_usec 702225181\nuser_usec 505136228\nsystem_usec 197088953\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 13536\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+        "pids.events": "max 0"
+      }
+    },
+    {
+      "id": "5a5b77cb4693",
+      "name": "/risk-scorer-replay__gpudfjt__env-main-1",
+      "cgroup": {
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+        "memory.peak": "2410987520",
+        "memory.current": "1695543296",
+        "memory.max": "4294967296",
+        "cpu.stat": "usage_usec 191042813\nuser_usec 99966655\nsystem_usec 91076158\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 9078\nnr_throttled 213\nthrottled_usec 51346026\nnr_bursts 0\nburst_usec 0",
+        "pids.events": "max 0"
+      }
+    }
+  ]
+}

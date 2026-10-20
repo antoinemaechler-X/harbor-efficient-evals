@@ -1,0 +1,16 @@
+[
+  {
+    "split": "marin_8b_base",
+    "rows": 89,
+    "tasks": 89,
+    "solves": 0,
+    "atif_parseable": 89
+  },
+  {
+    "split": "marin_8b_sft_step5720",
+    "rows": 89,
+    "tasks": 89,
+    "solves": 1,
+    "atif_parseable": 89
+  }
+]

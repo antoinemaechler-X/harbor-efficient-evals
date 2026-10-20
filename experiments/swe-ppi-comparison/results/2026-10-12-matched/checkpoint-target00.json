@@ -1,0 +1,8 @@
+{
+  "target": "20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+  "status": "complete",
+  "fit": {
+    "initial_training_bce": 0.8199930789878764,
+    "final_training_bce": 0.16030759915566797
+  }
+}

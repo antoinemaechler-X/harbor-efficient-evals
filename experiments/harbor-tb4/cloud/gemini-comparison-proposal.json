@@ -1,0 +1,30 @@
+{
+  "status": "awaiting_budget_selection_not_launched",
+  "dataset": "terminal-bench/terminal-bench@4.0.0",
+  "agent": "mini-swe-agent",
+  "model": "openrouter/google/gemini-3.8-flash",
+  "reasoning_effort": "high",
+  "n_attempts": 1,
+  "concurrency": 5,
+  "tasks": [
+    "session-window-debug",
+    "wal-recovery-ordering",
+    "embedding-drift-monitor",
+    "vllm-deepseek-streaming",
+    "react-lead-form"
+  ],
+  "selection_reason": "Reuse five previously run tasks across streaming, recovery, numerical debugging, and frontend workflows; exploratory paired system comparison, not representative benchmark score.",
+  "reference": {
+    "url": "https://www.tbench.ai/",
+    "accuracy_percent": 19.09,
+    "trials": 330,
+    "reported_total_cost_usd": 1828.77,
+    "average_cost_per_trial_usd": 5.541727272727273
+  },
+  "notes": [
+    "Changing both harness and model permits system comparison, not isolation of model effect.",
+    "Exact upstream harness version/configuration still to verify before launch.",
+    "Preserve official task limits and save traces locally; no public upload.",
+    "Budget not yet selected; VM remains stopped."
+  ]
+}

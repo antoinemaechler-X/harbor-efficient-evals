@@ -1,0 +1,18 @@
+{
+  "target": "20250131_amazon-q-developer-agent-20241202-dev",
+  "status": "complete",
+  "fit": {
+    "target": "20250131_amazon-q-developer-agent-20241202-dev",
+    "history_count": 14,
+    "initial_training_bce": 0.8200983042885613,
+    "final_training_bce": 0.16156088658767925
+  },
+  "budgets": [
+    20,
+    50,
+    100,
+    200,
+    400
+  ],
+  "elapsed_seconds": 39.908438459038734
+}

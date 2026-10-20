@@ -1,0 +1,41 @@
+{
+  "recorded_at_utc": "2026-10-12T02:23:32.793164+00:00",
+  "scope": "User explicitly restricts next larger-bank study to agentic tool/environment tasks. Primary-page availability check, not completed dataset audit.",
+  "sources": [
+    {
+      "url": "https://www.swebench.com/",
+      "claim": "Full SWE-bench has 2294 instances."
+    },
+    {
+      "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/test",
+      "claim": "Agent submission directories coexist with RAG-only directories; agentic-only filtering required."
+    },
+    {
+      "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/test/20250227_sweagent-claude-3-7-20250219",
+      "claim": "SWE-agent1.0 Claude3.7 single-attempt submission with results folder and tool/config description."
+    },
+    {
+      "url": "https://huggingface.co/datasets/nebius/SWE-agent-trajectories",
+      "claim": "80036 attempts, task/model identifiers, target correctness and exit status; viewer advertises3 model labels."
+    },
+    {
+      "url": "https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories",
+      "claim": "67074 attempts using Qwen3-Coder480B/OpenHands0.54.0; card reports3792 resolved issues, not total task count."
+    },
+    {
+      "url": "https://huggingface.co/datasets/nebius/SWE-rebench-V2",
+      "claim": "32079 executable tasks in20 languages; complete multi-model outcome coverage not established."
+    },
+    {
+      "url": "https://github.com/marin-community/marin/issues/9225#issuecomment-5777718831",
+      "claim": "Previously cached and audited documentation of2299 common R2E-Gym tasks, two models, eight-attempt records; raw export not public here."
+    }
+  ],
+  "source_version": "Mutable primary pages inspected via web tool; pin revisions before normalization or replay. R2E-Gym uses existing cached note.",
+  "downloaded_dataset_files": 0,
+  "dataset_hashes": null,
+  "outcome_matrix_verified": false,
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "collaborator_messages": 0
+}

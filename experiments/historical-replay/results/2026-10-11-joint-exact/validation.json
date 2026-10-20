@@ -1,0 +1,12 @@
+{
+  "candidates": 63001,
+  "observations": 2601,
+  "minimum_candidate_region_coverage": 0.9500003062001154,
+  "minimum_candidate_projected_interval_coverage": 0.9502167030351307,
+  "maximum_candidate_rejection_probability": 0.04999969379988452,
+  "lgamma_raw_mass_error": 2.5002222514558525e-13,
+  "maximum_pmf_difference_vs_exact_integer_combinations": 3.114175584073564e-14,
+  "probability_guard": 1e-10,
+  "log_likelihood_ratio_tie_tolerance": 1e-10,
+  "table_build_and_full_audit_seconds": 4.587198624853045
+}

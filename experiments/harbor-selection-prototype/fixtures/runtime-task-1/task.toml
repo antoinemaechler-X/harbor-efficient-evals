@@ -1,0 +1,14 @@
+schema_version = "1.4"
+
+[task]
+name = "offline/runtime-task-1"
+version = "1.0.0"
+
+[metadata]
+description = "Offline serialization fixture; never execute"
+
+[agent]
+timeout_sec = 1.0
+
+[verifier]
+timeout_sec = 1.0

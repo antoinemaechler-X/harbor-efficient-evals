@@ -1,0 +1,100 @@
+{
+  "official_rollout": "experiments/harbor-tb4/audit-2026-10-09/official/react-success/agent/sessions/2026/09/29/rollout-2026-09-29T20-49-18-01a0eeed-d2ce-74d2-a296-e8306ad66417.jsonl",
+  "old_rollout": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/react-lead-form__hrnVVaG/agent/sessions/2026/10/09/rollout-2026-10-09T09-22-17-01a11ff8-708d-7103-972d-e1c551134c66.jsonl",
+  "corrected_rollout": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/agent/sessions/2026/10/09/rollout-2026-10-09T18-24-06-01a121e8-79e1-7bf1-8c84-85818fa53a57.jsonl",
+  "comparison": [
+    {
+      "line": 1,
+      "field": "base_instructions",
+      "official_sha256": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0",
+      "old_matches": true,
+      "corrected_matches": true,
+      "difference": null
+    },
+    {
+      "line": 3,
+      "field": "payload_or_message_content",
+      "official_sha256": "27b0e689e848b8f31cd2b9ed5f045413d2d2bd5910a60ccb5a28754a8803a186",
+      "old_matches": true,
+      "corrected_matches": true,
+      "difference": null
+    },
+    {
+      "line": 4,
+      "field": "payload_or_message_content",
+      "official_sha256": "952ea9c0f98f428e60c916c76facb5e7028a123f775a540abdecb3f9303c2c54",
+      "old_matches": true,
+      "corrected_matches": true,
+      "difference": null
+    },
+    {
+      "line": 5,
+      "field": "payload_or_message_content",
+      "official_sha256": "54bad2fb861b27ddb3f8747121b133774eebc8e154a7378226e0ad693e4b79a0",
+      "old_matches": true,
+      "corrected_matches": true,
+      "difference": null
+    },
+    {
+      "line": 6,
+      "field": "payload_or_message_content",
+      "official_sha256": "e0d071747fbc0ef4dbfcef03b84035747b7785e0c296e502bc88708b83b47e67",
+      "old_matches": false,
+      "corrected_matches": false,
+      "difference": "current_date only"
+    },
+    {
+      "line": 7,
+      "field": "payload_or_message_content",
+      "official_sha256": "510fd5de75bd3bfd90082f8580431700c0773d566170bdefa961500b749f436b",
+      "old_matches": false,
+      "corrected_matches": false,
+      "difference": "current_date only"
+    },
+    {
+      "line": 8,
+      "field": "payload_or_message_content",
+      "official_sha256": "c92788ce9d01ab216acfe68113bded456d149ab17c6c4a7095d48afb856f5451",
+      "old_matches": false,
+      "corrected_matches": false,
+      "difference": "current_date and unique turn identifiers"
+    },
+    {
+      "line": 9,
+      "field": "payload_or_message_content",
+      "official_sha256": "bea53cd32a82de0e3deb268d8053f16b2dad2bb38f37900ca479145dcb6290a1",
+      "old_matches": true,
+      "corrected_matches": true,
+      "difference": null
+    }
+  ],
+  "verified_shared_settings": {
+    "cli_version": "0.159.0",
+    "model": "gpt-6-luna",
+    "effort": "max",
+    "summary": "none",
+    "comp_hash": "3000",
+    "usable_context_window": 258400,
+    "approval_policy": "never",
+    "sandbox_policy": "danger-full-access",
+    "code_mode_custom_tool": "exec"
+  },
+  "hashing_notes": "Comparison SHA256s use json.dumps(value, sort_keys=True) default separators (not raw text). The separate base_instruction_text_sha256 hashes UTF-8 text bytes only.",
+  "base_prompt_hashes": {
+    "official_rollout": {
+      "base_instruction_text_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+      "base_instruction_text_characters": 18037,
+      "base_instructions_object_sha256_json_sorted_default_separators": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0"
+    },
+    "old_rollout": {
+      "base_instruction_text_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+      "base_instruction_text_characters": 18037,
+      "base_instructions_object_sha256_json_sorted_default_separators": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0"
+    },
+    "corrected_rollout": {
+      "base_instruction_text_sha256": "b707476816bfe5e571a1bd2179f130fff2b132da5ab8e61063acdb7fd24daf12",
+      "base_instruction_text_characters": 18037,
+      "base_instructions_object_sha256_json_sorted_default_separators": "cdea0bc7bee2a97472a1833662a04b96eea86d2b9cb62d68a027c79f529d43a0"
+    }
+  }
+}

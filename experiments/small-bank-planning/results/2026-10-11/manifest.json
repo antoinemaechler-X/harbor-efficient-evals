@@ -1,0 +1,31 @@
+{
+  "date_local": "2026-10-11",
+  "date_utc": "2026-10-12",
+  "python": "3.12.14",
+  "method": "Exact combinatorial enumeration and algebra; no Monte Carlo seed needed.",
+  "models": "Synthetic Bernoulli probabilities only; no model execution.",
+  "cost": {
+    "paid_inference_calls": 0,
+    "cloud_jobs": 0
+  },
+  "inputs": [
+    {
+      "path": "experiments/small-bank-planning/planning.py",
+      "sha256": "4442b148a3dc6101e3a82c7d5562ed6f68647d86d830e6a1857fc5df67292c71"
+    },
+    {
+      "path": "experiments/statistical-audits/exact_binary_audit.py",
+      "sha256": "318f6a8f4f7f7bd49690e0bc0483002e2b74164e80ccc6078bf7f84c8a8c79a2"
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2006.04347v4"
+  ],
+  "source_scope": "Background on finite-population vs sequential inference; calculations here are local derivations.",
+  "notes": [
+    "Exact interval target is the realized fixed binary bank, not stochastic expected performance.",
+    "Width threshold is a fixed-n planning property of the specified equal-tailed interval, not a lower bound over all designs.",
+    "Change detection means observing a member of a specified changed subset, not a general regression significance test.",
+    "Normal reference widths in stochastic_noise.csv are scale illustrations, not guaranteed confidence intervals."
+  ]
+}

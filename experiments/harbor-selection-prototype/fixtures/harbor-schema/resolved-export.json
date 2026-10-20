@@ -1,0 +1,109 @@
+{
+  "job_lock": {
+    "schema_version": 3,
+    "created_at": "2026-10-12T00:00:00+00:00",
+    "harbor": {
+      "version": "0.23.0",
+      "git_commit_hash": "17d91f43ffad95d265ed0e32a35d93bc85083516",
+      "is_editable": true
+    },
+    "n_concurrent_trials": 2,
+    "retry": {
+      "max_retries": 0
+    },
+    "trials": [
+      {
+        "schema_version": 2,
+        "task": {
+          "name": "task-0",
+          "type": "local",
+          "digest": "sha256:b57faf0d30745f909da0b46434db928d66be86910420ff45b9146ef9ac7b8814",
+          "path": "/SYNTHETIC-NONEXECUTABLE/task-0"
+        },
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent": {
+          "name": "oracle",
+          "model_name": null
+        },
+        "environment": {
+          "type": "docker",
+          "delete": true
+        },
+        "verifier": {
+          "disable": false,
+          "environment_mode": "shared"
+        }
+      },
+      {
+        "schema_version": 2,
+        "task": {
+          "name": "task-1",
+          "type": "local",
+          "digest": "sha256:3c3be97f7d1ed7b25bdf0ed144c0c5d84e6565683f7a9b62d5ef17aa3b8ed144",
+          "path": "/SYNTHETIC-NONEXECUTABLE/task-1"
+        },
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent": {
+          "name": "oracle",
+          "model_name": null
+        },
+        "environment": {
+          "type": "docker",
+          "delete": true
+        },
+        "verifier": {
+          "disable": false,
+          "environment_mode": "shared"
+        }
+      }
+    ]
+  },
+  "trial_configs": [
+    {
+      "task": {
+        "path": "/SYNTHETIC-NONEXECUTABLE/task-0"
+      },
+      "trial_name": "task-0__fixture",
+      "trials_dir": "/SYNTHETIC-NONEXECUTABLE/jobs",
+      "job_id": "00000000-0000-0000-0000-000000000010",
+      "install_only": false,
+      "timeout_multiplier": 1.0,
+      "agent": {
+        "name": "oracle",
+        "model_name": null
+      },
+      "environment": {
+        "type": "docker",
+        "delete": true
+      },
+      "verifier": {
+        "disable": false
+      }
+    },
+    {
+      "task": {
+        "path": "/SYNTHETIC-NONEXECUTABLE/task-1"
+      },
+      "trial_name": "task-1__fixture",
+      "trials_dir": "/SYNTHETIC-NONEXECUTABLE/jobs",
+      "job_id": "00000000-0000-0000-0000-000000000010",
+      "install_only": false,
+      "timeout_multiplier": 1.0,
+      "agent": {
+        "name": "oracle",
+        "model_name": null
+      },
+      "environment": {
+        "type": "docker",
+        "delete": true
+      },
+      "verifier": {
+        "disable": false
+      }
+    }
+  ],
+  "expected_agent_version": "synthetic-fixture-v1",
+  "reward_key": "reward"
+}

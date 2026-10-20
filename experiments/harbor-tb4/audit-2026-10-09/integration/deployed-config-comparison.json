@@ -1,0 +1,27 @@
+[
+  {
+    "file": "easy.json",
+    "remote_sha256": "381186247d92dd891bdf20bd111163a6e3111eb9c1806bcd477fabe00725931d",
+    "local_sha256": "381186247d92dd891bdf20bd111163a6e3111eb9c1806bcd477fabe00725931d"
+  },
+  {
+    "file": "repeats.json",
+    "remote_sha256": "cbd3eb316d670d3f6ae8b2457e7662c4e923d2d8b4e37f7776945be2b599eb9f",
+    "local_sha256": "cbd3eb316d670d3f6ae8b2457e7662c4e923d2d8b4e37f7776945be2b599eb9f"
+  },
+  {
+    "file": "run_jobs.py",
+    "remote_sha256": "51751773a3ad56e0f419d26db40de77e54e170de71b884922fd92cc4160895b8",
+    "local_sha256": "51751773a3ad56e0f419d26db40de77e54e170de71b884922fd92cc4160895b8"
+  },
+  {
+    "file": "run_cloud.py",
+    "remote_sha256": "13b6660a07045b2f1938939b88cabb2de04ee7fbe98bde511849f1bfac993135",
+    "local_sha256": "13b6660a07045b2f1938939b88cabb2de04ee7fbe98bde511849f1bfac993135"
+  },
+  {
+    "file": "codex-provider.json",
+    "remote_sha256": "9fea9f48d24372b4487ac2dadcbe9a3aa1189dfa4d8b32896854a4ac41c4fc98",
+    "local_sha256": "9fea9f48d24372b4487ac2dadcbe9a3aa1189dfa4d8b32896854a4ac41c4fc98"
+  }
+]

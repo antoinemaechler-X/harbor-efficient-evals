@@ -1,0 +1,656 @@
+[
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/bun-sourcemap-leak__nxXdw9e/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54db7afd000b-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54de59d58714-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54e3894cf4ae-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54eecfbdf14f-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5503aed87a5f-ORD"
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/embedding-drift-monitor__yBChP7w/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54e9fc1bf852-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54ed1fe3e80e-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54f2fc62b837-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54fd69cd8cd5-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c551388aa1233-ORD"
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/nextjs-performance__ZNm4EUe/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5ff1496d89f2-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5ff46ad7f4eb-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5ff97fdcead3-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c60043a435076-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6016dc04eacf-ORD"
+      },
+      {
+        "line": 67,
+        "type": "diagnostic",
+        "message": "2026-10-09T09:36:51.627006Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/components/shipments-client.tsx:"
+      },
+      {
+        "line": 121,
+        "type": "diagnostic",
+        "message": "2026-10-09T09:41:42.949964Z ERROR codex_core::tools::router: error=write_stdin failed: Unknown process id 37778"
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/production-planning__iFQE4om/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c62f21a653426-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c62f4fdb4ee24-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c62fa286f928a-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: Unknown error, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6304bdb935c0-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6319dff8c8ee-ORD"
+      },
+      {
+        "line": 119,
+        "type": "diagnostic",
+        "message": "2026-10-09T09:48:23.667112Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: \"Rejected(\\\"`/bin/bash -lc 'rm -f /tmp/production_plan_input.json'` rejected: rm -f style commands are not permitted. Use a safer approach\\\")\" }"
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/react-lead-form__hrnVVaG/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c51f0bde0e805-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c51f3bf7a0880-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c51f91fc4928a-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5202c8833443-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5216f9fcfafa-ORD"
+      },
+      {
+        "line": 26,
+        "type": "error",
+        "message": "Reconnecting... 1/5 (stream disconnected before completion: Transport error: network error: error decoding response body)"
+      },
+      {
+        "line": 89,
+        "type": "diagnostic",
+        "message": "2026-10-09T09:32:21.663204Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: \"Rejected(\\\"`/bin/bash -lc 'backup_dir=\\\\\\\"$(mktemp -d /tmp/lead-output-check.XXXXXX)\\\\\\\"\\\\ncp -a /app/output \\\\\\\"$backup_dir/output\\\\\\\"\\\\nrestore_output() {\\\\n  rm -rf /app/output\\\\n  cp -a \\\\\\\"$backup_dir/output\\\\\\\" /app/output\\\\n  rm -rf \\\\\\\"$backup_dir\\\\\\\"\\\\n}\\\\ntrap restore_output EXIT\\\\nrm -rf /app/output\\\\nnpx tsx --eval '\\\\\\\"'import { submitLead } from \\\\\\\\\\\\\\\"./src/lib/submitLead.ts\\\\\\\\\\\\\\\"; \u2026794 chars truncated\u2026n\\\\\\\\\\\\\\\", \\\\\\\\\\\\\\\"utf8\\\\\\\\\\\\\\\")); const incomplete = JSON.parse(fs.readFileSync(\\\\\\\\\\\\\\\"/app/output/incomplete_leads.json\\\\\\\\\\\\\\\", \\\\\\\\\\\\\\\"utf8\\\\\\\\\\\\\\\")); const reconciliation = JSON.parse(fs.readFileSync(\\\\\\\\\\\\\\\"/app/output/reconciliation.json\\\\\\\\\\\\\\\", \\\\\\\\\\\\\\\"utf8\\\\\\\\\\\\\\\")); console.log(JSON.stringify({ first, promoted, crm, incomplete, reconciliation })); })();'\\\\\\\"` rejected: rm -f style commands are not permitted. Use a safer approach\\\")\" }"
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/risk-scorer-replay__HGpoGPa/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c60eff8801251-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c60f31a391238-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c60f88b23dc1f-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c61034d7f000a-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c61182fa7540f-ORD"
+      },
+      {
+        "line": 165,
+        "type": "error",
+        "message": "Error running remote compact task: Invalid Responses API request"
+      },
+      {
+        "line": 166,
+        "type": "turn.failed",
+        "message": {
+          "message": "Error running remote compact task: Invalid Responses API request"
+        }
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/rs-archive-clone__AgkJjyb/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6cf9589a1923-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6cfc4d15f790-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6d015ddc0293-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6d0ca8e80c7b-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6d20ccb9f790-ORD"
+      },
+      {
+        "line": 332,
+        "type": "error",
+        "message": "Error running remote compact task: Invalid Responses API request"
+      },
+      {
+        "line": 333,
+        "type": "turn.failed",
+        "message": {
+          "message": "Error running remote compact task: Invalid Responses API request"
+        }
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/session-window-debug__cnWL3GS/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5521184cb271-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c55244e36c034-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c552a0f9aafd7-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c55350f563061-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c5547cb70f155-ORD"
+      },
+      {
+        "line": 45,
+        "type": "diagnostic",
+        "message": "2026-10-09T09:28:34.623926Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/app/merger.py:"
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/vllm-deepseek-streaming__b9PxUzV/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c633f5c3d3215-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c63428bba0006-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c63488af661a5-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c6352bc78eace-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c63662f6cf5fe-ORD"
+      },
+      {
+        "line": 99,
+        "type": "diagnostic",
+        "message": "2026-10-09T09:37:40.905781Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/vllm/vllm/reasoning/deepseek_v3_reasoning_parser.py:"
+      },
+      {
+        "line": 110,
+        "type": "diagnostic",
+        "message": "2026-10-09T09:37:50.404319Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/vllm/vllm/tool_parsers/deepseekv3_tool_parser.py:"
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-cloud",
+    "path": "experiments/harbor-tb4/results/luna-cloud/results/jobs/luna-codex-tb4-cloud/wal-recovery-ordering__a9f6L5A/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 8,
+        "type": "error",
+        "message": "Reconnecting... 2/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54d02b02e259-ORD)"
+      },
+      {
+        "line": 10,
+        "type": "error",
+        "message": "Reconnecting... 3/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54d30e6beaf4-ORD)"
+      },
+      {
+        "line": 12,
+        "type": "error",
+        "message": "Reconnecting... 4/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54d8ab1e071e-ORD)"
+      },
+      {
+        "line": 14,
+        "type": "error",
+        "message": "Reconnecting... 5/5 (unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54e3da73d240-ORD)"
+      },
+      {
+        "line": 16,
+        "type": "item.completed",
+        "message": "Falling back from WebSockets to HTTPS transport. unexpected status 404 Not Found: 2c\r\n{\"error\":{\"message\":\"Not Found\",\"code\":404}}, url: wss://openrouter.ai/api/v1/responses, cf-ray: a47c54f8e8d5feda-ORD"
+      }
+    ],
+    "websocket_errors": 7,
+    "fallbacks": 1
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/coq-block-bound__7wrqs4o/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 70,
+        "type": "item.completed",
+        "message": "Heads up: Long threads and multiple compactions can cause the model to be less accurate. Start a new thread when possible to keep threads small and targeted."
+      },
+      {
+        "line": 136,
+        "type": "item.completed",
+        "message": "Heads up: Long threads and multiple compactions can cause the model to be less accurate. Start a new thread when possible to keep threads small and targeted."
+      },
+      {
+        "line": 279,
+        "type": "diagnostic",
+        "message": "2026-10-09T17:47:15.164828Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/Scratch.v:"
+      },
+      {
+        "line": 468,
+        "type": "diagnostic",
+        "message": "2026-10-09T17:55:36.059580Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/Scratch.v:"
+      },
+      {
+        "line": 783,
+        "type": "diagnostic",
+        "message": "2026-10-09T18:13:26.090474Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/Scratch.v:"
+      },
+      {
+        "line": 803,
+        "type": "item.completed",
+        "message": "Heads up: Long threads and multiple compactions can cause the model to be less accurate. Start a new thread when possible to keep threads small and targeted."
+      },
+      {
+        "line": 895,
+        "type": "diagnostic",
+        "message": "2026-10-09T18:20:17.503487Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/Scratch.v:"
+      },
+      {
+        "line": 931,
+        "type": "diagnostic",
+        "message": "2026-10-09T18:22:07.613300Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: \"Rejected(\\\"`/bin/bash -lc 'rm -f Scratch.v Scratch.vo Scratch.glob Scratch.vok Scratch.vos .Scratch.aux'` rejected: rm -f style commands are not permitted. Use a safer approach\\\")\" }"
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/fin-saccr-rwa__jZaz7Ey/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/freecad-platform-drawing__7X6stfS/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/layout-config-recreation2__9rJytTy/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 160,
+        "type": "item.completed",
+        "message": "Heads up: Long threads and multiple compactions can cause the model to be less accurate. Start a new thread when possible to keep threads small and targeted."
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-easy-tb4/mp-checkpoint-consolidation__qm4eK8i/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 146,
+        "type": "item.completed",
+        "message": "Heads up: Long threads and multiple compactions can cause the model to be less accurate. Start a new thread when possible to keep threads small and targeted."
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__JzjyFtN/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 109,
+        "type": "diagnostic",
+        "message": "2026-10-09T18:36:16.806010Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: \"Rejected(\\\"`/bin/bash -lc 'rm -f .lead-pipeline-check.ts'` rejected: rm -f style commands are not permitted. Use a safer approach\\\")\" }"
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/react-lead-form__pjGVMe6/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 86,
+        "type": "diagnostic",
+        "message": "2026-10-09T18:49:56.656280Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /app/src/lib/submitLead.ts:"
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__MbGDdUY/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/risk-scorer-replay__gpUDfjt/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 562,
+        "type": "diagnostic",
+        "message": "2026-10-09T18:30:35.255824Z ERROR codex_core::tools::router: error=failed to read code-mode host message: early eof"
+      },
+      {
+        "line": 1797,
+        "type": "diagnostic",
+        "message": "2026-10-09T18:41:53.116111Z ERROR codex_core::tools::router: error=code-mode host closed its stdout"
+      },
+      {
+        "line": 2312,
+        "type": "item.completed",
+        "message": "Heads up: Long threads and multiple compactions can cause the model to be less accurate. Start a new thread when possible to keep threads small and targeted."
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  },
+  {
+    "root": "luna-repeat-cloud",
+    "path": "experiments/harbor-tb4/results/luna-repeat-cloud/results/jobs/luna-repeats-tb4/rs-archive-clone__E4pioxz/agent/codex.txt",
+    "events": [
+      {
+        "line": 1,
+        "type": "diagnostic",
+        "message": "WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir \"/tmp\" (codex_home: AbsolutePathBuf(\"/tmp/codex-home\"))"
+      },
+      {
+        "line": 186,
+        "type": "item.completed",
+        "message": "Heads up: Long threads and multiple compactions can cause the model to be less accurate. Start a new thread when possible to keep threads small and targeted."
+      }
+    ],
+    "websocket_errors": 0,
+    "fallbacks": 0
+  }
+]

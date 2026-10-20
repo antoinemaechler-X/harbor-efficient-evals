@@ -1,0 +1,844 @@
+{
+  "repository": "https://github.com/SWE-bench/experiments",
+  "revision": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+  "date_local": "2026-10-11",
+  "inventory_candidates": 24,
+  "rag_excluded": [
+    "20231010_rag_claude2",
+    "20231010_rag_gpt35",
+    "20231010_rag_swellama13b",
+    "20231010_rag_swellama7b",
+    "20240402_rag_claude3opus",
+    "20240402_rag_gpt4"
+  ],
+  "agentic_candidates": 18,
+  "accepted": 17,
+  "excluded": [
+    {
+      "condition": "20240402_sweagent_claude3opus",
+      "name": "SWE-agent + Claude 3 Opus",
+      "date": "2024-04-02",
+      "date_definition": "submission_directory_prefix; not verified training-step or execution timestamp",
+      "scaffold": "SWE-agent",
+      "scaffold_family": "SWE-agent",
+      "model": [
+        "claude-3-opus-20240229"
+      ],
+      "model_display": "Claude 3 Opus",
+      "model_org": "Anthropic",
+      "agent_org": "SWE-agent",
+      "attempts": "1",
+      "checked_metadata": true,
+      "flags": [],
+      "genuine_training_checkpoint": false,
+      "protocol_identity": "submission metadata only; scaffold/task/grader revision equality unverified",
+      "population": 2294,
+      "reported_aggregate_population": 2085,
+      "reported_aggregate_resolved": 241,
+      "resolved_unique": 213,
+      "report_schema": "legacy_detailed",
+      "source_status_counts": {
+        "no_generation": 233,
+        "generated": 2343,
+        "with_logs": 2343,
+        "install_fail": 0,
+        "reset_failed": 7,
+        "no_apply": 163,
+        "applied": 2014,
+        "test_errored": 0,
+        "test_timeout": 4,
+        "resolved": 241
+      },
+      "unique_status_counts": {
+        "no_generation": 204,
+        "generated": 2063,
+        "with_logs": 2063,
+        "install_fail": 0,
+        "reset_failed": 7,
+        "no_apply": 151,
+        "applied": 1762,
+        "test_errored": 0,
+        "test_timeout": 4,
+        "resolved": 213
+      },
+      "duplicate_status_counts": {
+        "no_generation": 29,
+        "generated": 280,
+        "with_logs": 280,
+        "no_apply": 12,
+        "applied": 252,
+        "resolved": 28
+      },
+      "explicitly_listed_unique_ids": 2266,
+      "unlisted_ids": 28,
+      "source_files": [
+        "research/cache/swe-full-audit/20240402_sweagent_claude3opus/file_inventory.json",
+        "research/cache/swe-full-audit/20240402_sweagent_claude3opus/result_inventory.json",
+        "research/cache/swe-full-audit/20240402_sweagent_claude3opus/README.md",
+        "research/cache/swe-full-audit/20240402_sweagent_claude3opus/metadata.yaml",
+        "research/cache/swe-full-audit/20240402_sweagent_claude3opus/results.json",
+        "research/cache/swe-full-audit/20240402_sweagent_claude3opus/resolved_by_repo.json"
+      ],
+      "scoring_contract": "official full-bank resolved count divided by2294; nonresolved includes missing/integration cases and is not a completed-run-success estimand",
+      "accepted": false,
+      "exclusion_reasons": [
+        "official_denominator_not2294",
+        "aggregate_resolved_vs_unique_ID_conflict",
+        "per_repo_denominator_conflict",
+        "per_repo_resolved_conflict"
+      ]
+    }
+  ],
+  "canonical_task_ids": {
+    "method": "Official Amazon20240509 generated/no_generation disjoint partition, checked against all accepted per-repo denominators",
+    "source": "20240509_amazon-q-developer-agent-20240430-dev",
+    "independent_ids": "research/cache/swe-full-audit/canonical_task_ids.json",
+    "independent_sha256": "da952f8ab35eec92e11351d30bd2390515542a31eb1baee2f499a042c4a1d543"
+  },
+  "endpoint": "Fixed recorded full-denominator submission-resolution indicator, not model success probability or completed-attempt-only performance",
+  "score_contract_source": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/analysis/get_results.py",
+  "score_contract_support": "Loop all dataset instances; count each repository denominator; append resolved only for resolved report; overall rate=len(resolved)/len(swebench). Legacy reports additionally verified against per-repo full denominators and unique resolved counts.",
+  "observed_sensitivity": "Drop explicitly listed no_generation/no_logs/install/reset/test errors/timeouts/no_apply and legacy unlisted or unclassified generated items. Compact schemas do not expose every failure cause; this is a conservative observable-status restriction, not proof every retained attempt completed normally.",
+  "chronology": "Submission dates/releases, not training iterations. One model revision date is later than submission prefix; metadata retained verbatim and flagged.",
+  "sources_bytes": 1909415,
+  "sources": [
+    {
+      "path": "research/cache/swe-full-audit/inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/contents/evaluation/test?ref=40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+      "bytes": 25057,
+      "sha256": "4871ae2e26a20eb4cb74aa57f3a5e6130ff430d8d450a0992d8021ec6c3545f1"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_claude3opus/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/9b8dd3fc13d8367fdec2e12cbd9dc45c796c8bac",
+      "bytes": 1064,
+      "sha256": "1159137e011c550f7822723e0608a1e45887413b78e4116d89dc17d71daf7564"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_claude3opus/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/8a389cc48ce1c97cd6054ba26766bbcdf73aff3d",
+      "bytes": 1577,
+      "sha256": "8cf378bb5339fd9db45178b792688c126bb504a0b05803d4b20e6611c9478a19"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_claude3opus/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240402_sweagent_claude3opus/README.md",
+      "git_blob_sha": "50d4511884e724d5d30cf68e3a57548516119bba",
+      "bytes": 1330,
+      "sha256": "428cca6fc14cf17932fc14b19eb680afdbcf41b2abd6d6aa58e61c1698a1756c"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_claude3opus/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240402_sweagent_claude3opus/metadata.yaml",
+      "git_blob_sha": "a77422dc0a795def0159ab71834b2d276a42a246",
+      "bytes": 516,
+      "sha256": "f12b85e78b91e939f45517cf9ce3e3bdf7a7131f102f33c7c27ce6fe1fd4c73e"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_claude3opus/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240402_sweagent_claude3opus/results/results.json",
+      "git_blob_sha": "db2e1d0f1da9cbd6f9bf08df699b400ff27a1b36",
+      "bytes": 219924,
+      "sha256": "8fdbed3c59e0c5f09b427132e3d0dfe7ba8c472bd93daf743a224aa75c32b93e"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_claude3opus/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240402_sweagent_claude3opus/results/resolved_by_repo.json",
+      "git_blob_sha": "6beff0210797d37a88af4c1191ba179214fd1835",
+      "bytes": 652,
+      "sha256": "babeb7719b665a9f7cb193bfeb9bec3d58c77fce73265c0d66350b713c37887e"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_gpt4/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/521b97f3d513c7336a98cc179f37880a0068ac69",
+      "bytes": 1272,
+      "sha256": "97cdebe28cb572edd7f03a0e57cdfdcf0f8e119f87af56a297b4f5868f19004e"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_gpt4/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/85e4bbe799cc4de8c19a2616a7848816365a623b",
+      "bytes": 1804,
+      "sha256": "84191326afb3a4d254353be84134f06dccae2b1ec8e3ba128d8ffabda881d375"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_gpt4/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240402_sweagent_gpt4/README.md",
+      "git_blob_sha": "50d4511884e724d5d30cf68e3a57548516119bba",
+      "bytes": 1330,
+      "sha256": "428cca6fc14cf17932fc14b19eb680afdbcf41b2abd6d6aa58e61c1698a1756c"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_gpt4/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240402_sweagent_gpt4/metadata.yaml",
+      "git_blob_sha": "3b456dfe07e5b85c56f06a93b2ace4c58a3fec47",
+      "bytes": 527,
+      "sha256": "a4adcb8c31d1bd84624123d87ab35bc9c458b62fe99ad7e0fd49cd8f00856e3b"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_gpt4/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240402_sweagent_gpt4/results/results.json",
+      "git_blob_sha": "086bc8e653f83003e83c271941d0c8607340592c",
+      "bytes": 203705,
+      "sha256": "e8082bc952b8e41364c2cf5e48741f2f6779860677cc0cff9d173a1297ddb5e2"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240402_sweagent_gpt4/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240402_sweagent_gpt4/results/resolved_by_repo.json",
+      "git_blob_sha": "b9ddf1d869f7704aeb2c0cca4da51ae28ebbb73d",
+      "bytes": 783,
+      "sha256": "cd2d6ba4c8c33e15a50b9a25847fc810a2172e6227cb3c68cca3f6b372e3dd9f"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240509_amazon-q-developer-agent-20240430-dev/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/c6b1cb714ef854e1cc665b99fc8634e194e845e9",
+      "bytes": 1065,
+      "sha256": "4390fd32fd4f35f902ca062c2a3b90c6683cdecabd395564ecaeff48eccc4e59"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240509_amazon-q-developer-agent-20240430-dev/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/065dd1ec5fe6066e7a0903cffb7bae44b2e140b7",
+      "bytes": 1110,
+      "sha256": "6a6907f0dfaaa1a3c7278c0a3c72c7c9d37d47d2fa9b7b07cf09f3250fa959dd"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240509_amazon-q-developer-agent-20240430-dev/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240509_amazon-q-developer-agent-20240430-dev/README.md",
+      "git_blob_sha": "3c38a8364d183ae81a7062d94c570108290ab9ad",
+      "bytes": 1135,
+      "sha256": "d4ba3dca8b494d95a1ae49913f97f881cc8321b42df483d7f27ac7bbd74e2160"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240509_amazon-q-developer-agent-20240430-dev/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240509_amazon-q-developer-agent-20240430-dev/metadata.yaml",
+      "git_blob_sha": "28ae13b189e7176aa8df5595082aade0abe87e76",
+      "bytes": 527,
+      "sha256": "6948530c8dcc5457ddfafee0752cc7982d480bd1dd292b8e4e9c13e830356277"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240509_amazon-q-developer-agent-20240430-dev/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240509_amazon-q-developer-agent-20240430-dev/results/results.json",
+      "git_blob_sha": "591850f9617012e20be93fd07bb2415a86bba088",
+      "bytes": 214800,
+      "sha256": "8ecc654c9499309d13675c9c7198471c5cd1e23651efb9012f2de2fb95b1f3f0"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240509_amazon-q-developer-agent-20240430-dev/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240509_amazon-q-developer-agent-20240430-dev/results/resolved_by_repo.json",
+      "git_blob_sha": "c1603757002dc4096e8c9fc263fdaa068205d9c1",
+      "bytes": 783,
+      "sha256": "da05e7947fb97bb69956945fab905c9672b7957f6a3975a8fc645461697c1cbf"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240615_appmap-navie_gpt4o/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/2b9b7ff73730caefb35bd2d819876f6abb892b00",
+      "bytes": 1062,
+      "sha256": "b3d2ccf0a096f3d5b2fcf5f0768bb449542905da90c8ec260b249e90168c020c"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240615_appmap-navie_gpt4o/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/2950065316ddfce2aad3ae3fed79fbdc71ac2c0b",
+      "bytes": 1336,
+      "sha256": "4d23a5ea3809d7f7d561eed93bcc4d738c794c17a94a3dee697201d14df7379d"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240615_appmap-navie_gpt4o/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240615_appmap-navie_gpt4o/README.md",
+      "git_blob_sha": "07f98ca3c94ba8e3e315ecea67a7eec7778dda7a",
+      "bytes": 407,
+      "sha256": "9d1fda607c6fbff6b00ec67c6a1aa6be9b401f96d7d537a4d331c7ba92232523"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240615_appmap-navie_gpt4o/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240615_appmap-navie_gpt4o/metadata.yaml",
+      "git_blob_sha": "4192a23d9f358468dc8643584ae3cf1f94d868c0",
+      "bytes": 455,
+      "sha256": "4da6a1434c0bfa05ebce631a8e3511fdf2dfb9588845100b760cb660d125a7da"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240615_appmap-navie_gpt4o/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240615_appmap-navie_gpt4o/results/results.json",
+      "git_blob_sha": "563517de356c68e6ceb26c9fe298176d2f375e78",
+      "bytes": 213393,
+      "sha256": "603234602d4d2ffe1a35189011fb41c2fb51a9ce1aabfc2a35fe1aed66831fa4"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240615_appmap-navie_gpt4o/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240615_appmap-navie_gpt4o/results/resolved_by_repo.json",
+      "git_blob_sha": "46cec41d204bc1dc3dd54dc9ff2ecb81d501b760",
+      "bytes": 783,
+      "sha256": "7de39c9ee0a3682892ae8f0f2fd385d4441002a36e5ec743968e48d517cebda4"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240617_factory_code_droid/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/ffd5de865a95c287797ddbbf9aa70a2f43029b6a",
+      "bytes": 1064,
+      "sha256": "7a9b398fad0101c4608d88b0b6613613577fcbc1e88281c8529ff329319a2809"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240617_factory_code_droid/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/03e45b8f177f1baa3a6d5ec71a9f09d9b9a12030",
+      "bytes": 1336,
+      "sha256": "d0d182e6a36d6c1b63cc0200e99b423d428c112efd484a42e18ad1f4d5478908"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240617_factory_code_droid/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240617_factory_code_droid/README.md",
+      "git_blob_sha": "42ece3765a239ab66937455ce5439f78d36953f9",
+      "bytes": 1150,
+      "sha256": "ce46fa346363c318753c4b3f5563ab6daed74f914876395a2ff0cffeca37adfd"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240617_factory_code_droid/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240617_factory_code_droid/metadata.yaml",
+      "git_blob_sha": "7d69ef022f135dfddd0a6343a2052232ccd252b9",
+      "bytes": 415,
+      "sha256": "c45b216a39ed386af24265a5740ab9219f7bd56a406abcd8c5590e332d051081"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240617_factory_code_droid/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240617_factory_code_droid/results/results.json",
+      "git_blob_sha": "4da8efa104c6ca21dfc4378df6f9a607c8ab296a",
+      "bytes": 219324,
+      "sha256": "d03d13eea7934113987e63dc4d48cf77bedac71d29b54a759fc7e65970f21f9d"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240617_factory_code_droid/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240617_factory_code_droid/results/resolved_by_repo.json",
+      "git_blob_sha": "4254267a522348a3f2a45cad263aa788d6ce2038",
+      "bytes": 784,
+      "sha256": "621441350373f40fbf4744e63f57c6ef31654069593cd4866c2d88923e11e08b"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240620_sweagent_claude3.5sonnet/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/e610005775ad92be84f4d52c341ef0cd17f05631",
+      "bytes": 1064,
+      "sha256": "c318558b8ebd2aebd4e7c846d67bef225bf3444dca5896239316cdfca4f33d82"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240620_sweagent_claude3.5sonnet/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/9c3c3b601dde992c59c6bee27a2441df6439fa27",
+      "bytes": 879,
+      "sha256": "6c4b3405baaf829df6cc0e31ef6f122924030f42d1f995e9eba243d810e505cf"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240620_sweagent_claude3.5sonnet/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240620_sweagent_claude3.5sonnet/README.md",
+      "git_blob_sha": "50d4511884e724d5d30cf68e3a57548516119bba",
+      "bytes": 1330,
+      "sha256": "428cca6fc14cf17932fc14b19eb680afdbcf41b2abd6d6aa58e61c1698a1756c"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240620_sweagent_claude3.5sonnet/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240620_sweagent_claude3.5sonnet/metadata.yaml",
+      "git_blob_sha": "17c5675f5db5355ac8ee376345640c96c9584d3e",
+      "bytes": 536,
+      "sha256": "07840b0594fc5e4181926e38a43de67b43bb34d3c2e7e422f71e3451f2742a72"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240620_sweagent_claude3.5sonnet/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240620_sweagent_claude3.5sonnet/results/results.json",
+      "git_blob_sha": "f3ba7ff76738f709ce35bd430147bf51cc864678",
+      "bytes": 14337,
+      "sha256": "fb390d807fde449b68c3c29ba06e07fb9347a4bd20c0bb94d4fb496ca77d1b52"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240620_sweagent_claude3.5sonnet/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240620_sweagent_claude3.5sonnet/results/resolved_by_repo.json",
+      "git_blob_sha": "c23b8d8dd43a9c37378ee3060e9d3fcbee74bce9",
+      "bytes": 783,
+      "sha256": "63190a7b6ba10412f295efc0f6e1726390f453a781d985f7ea94f98368094c33"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240628_autocoderover-v20240620/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/a8ad12bbfa291ce7c2cee7ffec2cbec5d4c0d5e5",
+      "bytes": 1062,
+      "sha256": "eda4cc3769e669df707dcdb04dd3a3691dbdea9fe096eefe185661334e92e17a"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240628_autocoderover-v20240620/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/26388a7bf433787729167b8b82a0cc8e9a8ff523",
+      "bytes": 1336,
+      "sha256": "e558937d407ac65623942abaf653ac4e7b51cbb78449fc0fa5c52f0955a82c92"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240628_autocoderover-v20240620/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240628_autocoderover-v20240620/README.md",
+      "git_blob_sha": "aaa69c8d3f459a20267a951f89170b49fad6ed60",
+      "bytes": 895,
+      "sha256": "960a6c321750e4cebb584bb7e2b196e0c427d3588c9db23c868601d90621bd50"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240628_autocoderover-v20240620/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240628_autocoderover-v20240620/metadata.yaml",
+      "git_blob_sha": "56bc5f7004851d920aa8dce6184997257ab0bc97",
+      "bytes": 461,
+      "sha256": "c830a4dddab312a9096ac592f05eefcf0f6039a5707d2b2c6c89cc66832f267d"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240628_autocoderover-v20240620/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240628_autocoderover-v20240620/results/results.json",
+      "git_blob_sha": "f71fa8af146f5fb2c4e84ee5b6fa85d2b8020072",
+      "bytes": 215021,
+      "sha256": "5104921cd4ee98044118ba9d406a5a0dc37eb278476b0169d1ead3a696f07f8a"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240628_autocoderover-v20240620/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240628_autocoderover-v20240620/results/resolved_by_repo.json",
+      "git_blob_sha": "90d8636f192d05b92b39a04e95e1275a19758d4b",
+      "bytes": 783,
+      "sha256": "3da60c7b19f17f86d96f8160b7d8a2c32e753d387b4e7aa3c8b515b147401f4b"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240721_amazon-q-developer-agent-20240719-dev/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/dff540b3bb6c3739a3073c082dd139593d41a0d1",
+      "bytes": 1065,
+      "sha256": "cccb00b49429601f1a566f9f7b8a859c581a07e7fcbc93e1f43dfc885d5b435a"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240721_amazon-q-developer-agent-20240719-dev/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/d25f97e756f140f6e7f8f25793a72c847fdc8aad",
+      "bytes": 1336,
+      "sha256": "05a22db4e49886a80a3555737e64a5fe7ee43ffadd800409e60615cb7259cffe"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240721_amazon-q-developer-agent-20240719-dev/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240721_amazon-q-developer-agent-20240719-dev/README.md",
+      "git_blob_sha": "e797485334c1cfef8040e6cf4074af7d2af2dae6",
+      "bytes": 1140,
+      "sha256": "0e2b269ba118dd3d70d2f1217f5e47750d7dfbd345982044b6b89ddf9dd461a8"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240721_amazon-q-developer-agent-20240719-dev/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240721_amazon-q-developer-agent-20240719-dev/metadata.yaml",
+      "git_blob_sha": "0af3174f849e82c2103b39441237cf808a425aac",
+      "bytes": 607,
+      "sha256": "6989530b9192b89829d6b9a3a3593c0a0ca0f47d08d6d60c28b4c0fdf8a6e2f8"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240721_amazon-q-developer-agent-20240719-dev/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240721_amazon-q-developer-agent-20240719-dev/results/results.json",
+      "git_blob_sha": "e73c6767ac47053ee1316d17d359395f7db07fba",
+      "bytes": 218809,
+      "sha256": "23b3ae5ccef5d383250ab8864f68eb96cc01812676031b3590a9366ef8c4fea7"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240721_amazon-q-developer-agent-20240719-dev/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240721_amazon-q-developer-agent-20240719-dev/results/resolved_by_repo.json",
+      "git_blob_sha": "5a6040165306cde035c2455d692932504a2eeae2",
+      "bytes": 784,
+      "sha256": "f75d34d6b93125d94f3f280bec46295f74d55bd9eb4d78dd3352fa990a38a58f"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240728_sweagent_gpt4o/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/8a6efd7cb5697aa0eea470cf6317acb6cff11657",
+      "bytes": 1064,
+      "sha256": "ea227a35c759a5409286c5cffb84c1f8d3ab2794bd240912b728b32664829df7"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240728_sweagent_gpt4o/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/c92fd91de4cf50b6d14cf2b9bb61094523d87bae",
+      "bytes": 879,
+      "sha256": "f2149c110a1066f5a5e01389dcf51ac3a38e21be431a9144fc243e461ef25a6b"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240728_sweagent_gpt4o/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240728_sweagent_gpt4o/README.md",
+      "git_blob_sha": "50d4511884e724d5d30cf68e3a57548516119bba",
+      "bytes": 1330,
+      "sha256": "428cca6fc14cf17932fc14b19eb680afdbcf41b2abd6d6aa58e61c1698a1756c"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240728_sweagent_gpt4o/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240728_sweagent_gpt4o/metadata.yaml",
+      "git_blob_sha": "d2e88749ac33b4daf79355562441d216ec71bb45",
+      "bytes": 529,
+      "sha256": "7df6c9ee070cbb8f05b93b76b14c0f677fbf477587e007d19e9f5f6394163fff"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240728_sweagent_gpt4o/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240728_sweagent_gpt4o/results/results.json",
+      "git_blob_sha": "a8764721de59312d0c17510e13aa66c4a58cc32a",
+      "bytes": 17969,
+      "sha256": "36b764dc6733644c77ca32570a1b1e84b3dd4bf5d3585dfb4d09289d3530822b"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240728_sweagent_gpt4o/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240728_sweagent_gpt4o/results/resolved_by_repo.json",
+      "git_blob_sha": "410c10bf125fce8a2815c6ed537a23afa5bbbcc3",
+      "bytes": 782,
+      "sha256": "673e7c753fa5f3f1c07f0f353325539dba57daa8dde402dec2f7523edc4e23a6"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240820_honeycomb/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/9da2f5549fe07bc4ce72931271f083a7a39a0918",
+      "bytes": 841,
+      "sha256": "74c64afe39eede5a5142e9b4ade3fabea54fcf5b1857aa0e642750834626e097"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240820_honeycomb/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/cfca0298da6e5970242a712736f1d103e5950319",
+      "bytes": 879,
+      "sha256": "183b0740886c4b500ee316cc3d13b1222cc1aaa93ab0189b093d0a848e0b4817"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240820_honeycomb/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240820_honeycomb/README.md",
+      "git_blob_sha": "893c2bc216d287de2278384b7226530868ef4eb9",
+      "bytes": 356,
+      "sha256": "9acadcf9ebf373b9ec4f79c9bce2c0dd25ab0e2509a75ee7f4505539b7863be8"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240820_honeycomb/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240820_honeycomb/metadata.yaml",
+      "git_blob_sha": "afb5a5eb644100af0295c00696de4a9a60c9d4ed",
+      "bytes": 438,
+      "sha256": "73de7c7ebe64d078d362661cea9721ad938ba54e2b1f3db60d693d49eb489a26"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240820_honeycomb/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240820_honeycomb/results/results.json",
+      "git_blob_sha": "dd1e104275ec47e8a1ddf743586b2651d4a19ef2",
+      "bytes": 26572,
+      "sha256": "99460abf7f1d8a3287112cc48ac4e2cea1ebd80ae2c766ede7119e26c3106e78"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20240820_honeycomb/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20240820_honeycomb/results/resolved_by_repo.json",
+      "git_blob_sha": "bb30b5b79df3713d9e8f4f54cc4318458df83e5f",
+      "bytes": 784,
+      "sha256": "1d1d40ca8e4ff27944e4ef31b4fb3d8a2c65c44870dd35f51744fb50280cb1d8"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/85b37241e9283312fdfbbd342610cd773b5f0ed7",
+      "bytes": 1064,
+      "sha256": "9e8abce81819c490cc90404bec8ba6261a2851777c6dbe7c74e796987137d625"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/ad4e1ef77a213d38d8cef3f14ecf48c47938606b",
+      "bytes": 879,
+      "sha256": "afa05358731e0939cbda4904a09ce3ff2a8f334bc7cb118f67f62b0c61ae0fa0"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/README.md",
+      "git_blob_sha": "f5cf8687cfdf4d0c04c1c23b96d1eb5fc7a16695",
+      "bytes": 3699,
+      "sha256": "462232f3792f7dcd64ade0168011ef289433999c72f9d12c2596331ed87c44ec"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/metadata.yaml",
+      "git_blob_sha": "b97365c59bd174666eb27ecdd265c75eec634721",
+      "bytes": 593,
+      "sha256": "d2a2d2c6bf4e095c2bd7ab0ff13e7ee3c7177eca3cb66f3b66908e05a74db612"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/results/results.json",
+      "git_blob_sha": "bedbdde7a712a491b0eacd4d4bebb5384ab06f1f",
+      "bytes": 21068,
+      "sha256": "bf9f379467bc0bdffa75b76c502ab332b03b64bf3e589c75c9e88b3b4862bd76"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20241103_OpenHands-CodeAct-2.1-sonnet-20241022/results/resolved_by_repo.json",
+      "git_blob_sha": "d16052d05277ee4d3bde4028a1ab0bcdd7e20c6f",
+      "bytes": 785,
+      "sha256": "e6dc9c2d9988c7a2aaf98663f9be1829db345f919f77c8f9a0a719db0bc2ef7d"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/9cc2f297c79cf1dc35b8fc11cf74794428af265d",
+      "bytes": 1290,
+      "sha256": "5f4f9e413d398dc1812bec25cc629ad2bac86360f1f855e6a2f713ed812ab9fb"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/869c941231f2b1089506d8ee0cf35b2885729b8a",
+      "bytes": 879,
+      "sha256": "c0a54406a43332e297cae2204fbbd8de546147e5e232f1bf2f40839605381039"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/README.md",
+      "git_blob_sha": "da0f1f355805f8d91b5c141496f26bbf0d08ea6b",
+      "bytes": 4360,
+      "sha256": "4f42b7bc869c62a5534a3530fc0a04f928cf50f925062f358d90c60b9f9e65b9"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/metadata.yaml",
+      "git_blob_sha": "4eeefa4d861006aba9499bdb726205e5ae8d0448",
+      "bytes": 650,
+      "sha256": "b375a1f9be9dc0b26b18916d0094110e1d0a9103e5344c3ad1795042ad623ad9"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/results/results.json",
+      "git_blob_sha": "397027ee5dd5c699c44d0f09053c45bf959715f2",
+      "bytes": 18274,
+      "sha256": "e277aaa6b57e81e1aecce1f4d7a60008db81c61908f2e4c73b5147537a492e1b"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022/results/resolved_by_repo.json",
+      "git_blob_sha": "2310a07be02f2cae5f3e6f9b15de88de16ab3c48",
+      "bytes": 784,
+      "sha256": "a364bdaca402f3de6636bf53d6bfa65f968114888f10083dbaa64a20ddb3c6cf"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250131_amazon-q-developer-agent-20241202-dev/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/338a9095d655e3f753443d14b222be9951542d21",
+      "bytes": 1065,
+      "sha256": "4510adffc2b0aab16cfcc8c5831d0d9363cbb856942ce3bfece58bb3b12d9479"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250131_amazon-q-developer-agent-20241202-dev/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/19040f9a54db3caed485f83982a883bd6d41b0dc",
+      "bytes": 879,
+      "sha256": "cce7d8625020a5fe819281e031b6401a29d60677a0015fb4478a472979c3d536"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250131_amazon-q-developer-agent-20241202-dev/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250131_amazon-q-developer-agent-20241202-dev/README.md",
+      "git_blob_sha": "431a8576e6ea95238905b7fe029a3a9aa0cb7ea2",
+      "bytes": 1488,
+      "sha256": "25f1bca8c3cb6de9a95265681ec4d3ad3cff14d79e3bda08b3455c56397c725d"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250131_amazon-q-developer-agent-20241202-dev/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250131_amazon-q-developer-agent-20241202-dev/metadata.yaml",
+      "git_blob_sha": "bb6dd63d9071ec8d40f6d436fe146503c6804c9d",
+      "bytes": 609,
+      "sha256": "13b89aa4f857a4af0387d06a0312ccdbb6cef4bea497fb669c5ecdbf1312b76c"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250131_amazon-q-developer-agent-20241202-dev/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250131_amazon-q-developer-agent-20241202-dev/results/results.json",
+      "git_blob_sha": "54143c3366c865230c6c6f50533979fd2d8cea98",
+      "bytes": 20849,
+      "sha256": "dcace2f2e28cc7fe7be291ee6d8468c1d8382baf084502f971ff0acae06ad9c0"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250131_amazon-q-developer-agent-20241202-dev/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250131_amazon-q-developer-agent-20241202-dev/results/resolved_by_repo.json",
+      "git_blob_sha": "9fb4f77a5f79df7d6911a088c1468e1a73abe951",
+      "bytes": 785,
+      "sha256": "7cf228682cad859f97d17714e74e7adf964c725c26fbfa937df60f5011c975a4"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250227_sweagent-claude-3-7-20250219/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/506172085459b3a872cb98b4b10a2e3d9edd2aec",
+      "bytes": 1063,
+      "sha256": "055b765392ca967430fbea46936ec74a55dbebd90c9f443450841d0c989b9034"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250227_sweagent-claude-3-7-20250219/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/85271f0548ece06ad8f400ac2e891d706abcd775",
+      "bytes": 879,
+      "sha256": "7ee57b03f409afbd01feec40cdf60ac33d65fd29da07822b735101a57481f58d"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250227_sweagent-claude-3-7-20250219/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250227_sweagent-claude-3-7-20250219/README.md",
+      "git_blob_sha": "fbdaf4b1727da0c1addf2861d31a9c02eddeb188",
+      "bytes": 437,
+      "sha256": "1c1bf2677b6847bfa7ed0d59fea86e71cc2f63b6afec4f81e2485d26717523a2"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250227_sweagent-claude-3-7-20250219/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250227_sweagent-claude-3-7-20250219/metadata.yaml",
+      "git_blob_sha": "f7c99873ace9d1a3cc50722e5693b1c485a71b8d",
+      "bytes": 588,
+      "sha256": "9fdccefe78227fa46ff15a94cf7742fbc2156b94a05b1a74d7f9f3a74fb5316e"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250227_sweagent-claude-3-7-20250219/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250227_sweagent-claude-3-7-20250219/results/results.json",
+      "git_blob_sha": "3f8d5597f76eace7e96d571ab29d1ce0ca45cb15",
+      "bytes": 24241,
+      "sha256": "ac0b9969ff8f516d6bd8449dfd9a4271582db5fa9fb868153cbc9bb4e7bd8db2"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250227_sweagent-claude-3-7-20250219/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250227_sweagent-claude-3-7-20250219/results/resolved_by_repo.json",
+      "git_blob_sha": "2da859407248a5e54e9c727ce5dc2fa812af0829",
+      "bytes": 786,
+      "sha256": "0e8005d0bb8aaa358b2acf2081d3d55c2e78957b08f4fb37eab3db41422d96c5"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250522_amazon-q-developer-agent-20250405-dev/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/ef78301a7f8b13af84684cddfa35152ea20401ba",
+      "bytes": 1065,
+      "sha256": "f785a8a8ca9c0c64473820ee643034baae27112c4bdce8c612e5beb2db21296a"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250522_amazon-q-developer-agent-20250405-dev/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/fa7248674507be31a6902b1fb157306aa639578e",
+      "bytes": 879,
+      "sha256": "bf91fcc9674b93b7efa9f9de6cec5f2da79c1dcf2ef87949f4b3db099e8db646"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250522_amazon-q-developer-agent-20250405-dev/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250522_amazon-q-developer-agent-20250405-dev/README.md",
+      "git_blob_sha": "a1f949e520083b7ef5f4e85c2406c50ded1dc1af",
+      "bytes": 1488,
+      "sha256": "0e1a84ac680cb03886e3c10e7db92d8d653960cdf4396d35b5e0c7ca9e61d7e8"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250522_amazon-q-developer-agent-20250405-dev/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250522_amazon-q-developer-agent-20250405-dev/metadata.yaml",
+      "git_blob_sha": "1bc45fe3e481618f0e1bf0ac563e60c539d114c3",
+      "bytes": 606,
+      "sha256": "60ff03c2880fcd524aa92131a232c39b0df9febd006f2948e8a7ca1c05186087"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250522_amazon-q-developer-agent-20250405-dev/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250522_amazon-q-developer-agent-20250405-dev/results/results.json",
+      "git_blob_sha": "4fc276b14ab5973fd04eaa5d7bc213a8f26a847c",
+      "bytes": 25615,
+      "sha256": "07588fe286927cd6353e9a3e741c6b886cd91987daea4a1a7c8ff0ef47263985"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250522_amazon-q-developer-agent-20250405-dev/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250522_amazon-q-developer-agent-20250405-dev/results/resolved_by_repo.json",
+      "git_blob_sha": "b367817cb2e7743109ab4c7accc8ea4e72d1d522",
+      "bytes": 786,
+      "sha256": "ef58783294d32673e4c1b60f0ec0ae97dcaf2ba79e964e0cf21468e6a5ece2e0"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250605_atlassian-rovo-dev/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/5bfeb5079128c08ea38feaaff2438f4d00d46b19",
+      "bytes": 1063,
+      "sha256": "7b928bacf6ddeaafa23af19a92ae0ebb10109ad2b65e28e1c2d1095cfe357b95"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250605_atlassian-rovo-dev/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/a9297be3e73644a03f92344dc50bbe1902d6b429",
+      "bytes": 879,
+      "sha256": "4d728dd2dae158dc9cfecebbd764546ca1c0225cb977bb657358838b02bc9a24"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250605_atlassian-rovo-dev/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250605_atlassian-rovo-dev/README.md",
+      "git_blob_sha": "6a018f199dab52215e7751a1a34f7a0405044d8d",
+      "bytes": 5800,
+      "sha256": "f62ebf436aa6d759d2652386d4bfac3313da6bbcb960e49edd59a9764d9e7f0e"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250605_atlassian-rovo-dev/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250605_atlassian-rovo-dev/metadata.yaml",
+      "git_blob_sha": "9b1141aae8d96e24852e8b534e0261ea5fa54c51",
+      "bytes": 551,
+      "sha256": "181f8a333e9931deffdc1a96c80bbc3add692d0845ae1394f0657ba35d9f43e4"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250605_atlassian-rovo-dev/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250605_atlassian-rovo-dev/results/results.json",
+      "git_blob_sha": "518824147141afd4225075457b24ff82486ec3a0",
+      "bytes": 29207,
+      "sha256": "ee0be148d815ed279bd4697060dd3eacd2ce02f0e5866131eb87c38a9fc014f3"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20250605_atlassian-rovo-dev/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20250605_atlassian-rovo-dev/results/resolved_by_repo.json",
+      "git_blob_sha": "fd3fe02fe6d1a04ad0777d21ee9b8d9ce707cf53",
+      "bytes": 787,
+      "sha256": "ea77fca34bf04380d781f0bf68ed62cd86ed73cb1675f3f70f7195b6fe0f163a"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251027_salesforce_SAGE/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/f77f2167292c4fc45a9d18c9fcf35adb3bc90c64",
+      "bytes": 1064,
+      "sha256": "23eb152b7a57b074faf0078eaaaf7298dc3009a8ac1422143dc587d63b2e01e2"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251027_salesforce_SAGE/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/82972553c0139da6f62045c2d90f7eb27c099b11",
+      "bytes": 879,
+      "sha256": "6016db68769732b8d7f617d8f346d66bb488919d4e056024e7d3045b7b7d1b25"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251027_salesforce_SAGE/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20251027_salesforce_SAGE/README.md",
+      "git_blob_sha": "b11b4bb23518e46c9a632699d63226d6390384f1",
+      "bytes": 2031,
+      "sha256": "b9570285eb1b2d08b37dc7ae99007109226be6f82d3a09ca059554cb9b33cb6e"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251027_salesforce_SAGE/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20251027_salesforce_SAGE/metadata.yaml",
+      "git_blob_sha": "87a4f78e75cfc3349a46393c3e0a830ef25cc1a4",
+      "bytes": 775,
+      "sha256": "b023e1bf7de92c23e730283463a8312ac75ae787f387f7bd1cf346f526937cab"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251027_salesforce_SAGE/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20251027_salesforce_SAGE/results/results.json",
+      "git_blob_sha": "a104629d81581a092f962396a608c54e2c320c87",
+      "bytes": 30508,
+      "sha256": "7a8be8373239d3b2dfe7c52b94c582a3215119d378da054cca2baf0e4190afa5"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251027_salesforce_SAGE/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20251027_salesforce_SAGE/results/resolved_by_repo.json",
+      "git_blob_sha": "0e3604ee387d265042501f6dd3deb2824f7f7e8c",
+      "bytes": 785,
+      "sha256": "086be53cc85a712bb682db7f4b65265395b5f1b7ac5415cf0a7c053e0ab8234b"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251219_sonar-foundation-agent_claude-opus-4-5/file_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/d9c665bb5575b90cc5537176c8af07067b6c8ce4",
+      "bytes": 1063,
+      "sha256": "0b9beac244db14b456a5a5159b554f883675412b87b19149c1e41954017fa034"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251219_sonar-foundation-agent_claude-opus-4-5/result_inventory.json",
+      "url": "https://api.github.com/repos/SWE-bench/experiments/git/trees/e740a1fc41fdf1c82f41e4cf362abfe4d4691129",
+      "bytes": 879,
+      "sha256": "5427de6a9f4dc1b5ea1e441f81beda1adddb0793576a6ff0af2e7c68a903c21e"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251219_sonar-foundation-agent_claude-opus-4-5/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20251219_sonar-foundation-agent_claude-opus-4-5/README.md",
+      "git_blob_sha": "24f6f754db70549aa5acbfd6b2a6df074c508c50",
+      "bytes": 2375,
+      "sha256": "7e1dc1c812b901d86f51ae48c8817551af6dcc1a57f041e5979822e516233371"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251219_sonar-foundation-agent_claude-opus-4-5/metadata.yaml",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20251219_sonar-foundation-agent_claude-opus-4-5/metadata.yaml",
+      "git_blob_sha": "444e60ec7cd1efa8904a400fe8630fd82ef70146",
+      "bytes": 837,
+      "sha256": "89f1c634bac8f9c5a7dbdb95c65d3d9bb97101b746fafb4798e545d740b3c503"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251219_sonar-foundation-agent_claude-opus-4-5/results.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20251219_sonar-foundation-agent_claude-opus-4-5/results/results.json",
+      "git_blob_sha": "42962637ab56e1b07f6461f789e182d66c3a2c68",
+      "bytes": 36699,
+      "sha256": "07c3254043e68e3e20100466ffa7d854834c1d56018688f9296f522646d5a9cf"
+    },
+    {
+      "path": "research/cache/swe-full-audit/20251219_sonar-foundation-agent_claude-opus-4-5/resolved_by_repo.json",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/test/20251219_sonar-foundation-agent_claude-opus-4-5/results/resolved_by_repo.json",
+      "git_blob_sha": "d64a00e32b89549b7d2d5dc8d86f066f13adb988",
+      "bytes": 789,
+      "sha256": "457b7e3be870b850ee0953ec93a238b4280f468a2e1fdb1ab358916d8f1139aa"
+    },
+    {
+      "path": "research/cache/swe-full-audit/README.md",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/README.md",
+      "bytes": 12830,
+      "sha256": "d7119a4ea21056232f54073b24310d36a9797ddfc6ce7da8bdd579affc487582"
+    },
+    {
+      "path": "research/cache/swe-full-audit/analysis__get_results.py",
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/analysis/get_results.py",
+      "bytes": 6060,
+      "sha256": "033b63eace2b7c6d032f2fe097bed37874e795c5bff31238b19dc86332bddba6"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "labels": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "predictions": [
+    0.1,
+    0.2,
+    0.6,
+    0.8,
+    0.3,
+    0.9
+  ],
+  "pilot_size": 2,
+  "residual_size": 2,
+  "enumerated_designs": 90,
+  "target": 0.5,
+  "expectation": 0.5,
+  "maximum_conditional_bias": 1.1102230246251565e-16,
+  "actual_variance": 0.03902469135802469,
+  "mean_conditional_variance": 0.03902469135802469,
+  "mean_estimated_variance": 0.03902469135802469,
+  "pilot_slopes": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "recycled_expectation": 0.5000000000000001,
+  "recycled_actual_variance": 0.028445902777777782,
+  "recycled_mean_estimated_variance": 0.02844590277777778
+}

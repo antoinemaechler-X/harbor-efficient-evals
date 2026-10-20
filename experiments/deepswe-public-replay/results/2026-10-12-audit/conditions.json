@@ -1,0 +1,2058 @@
+[
+  {
+    "model": "claude-fable-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_fable_5_high",
+    "n_trials": 452,
+    "n_scored": 430,
+    "n_passed": 295,
+    "n_excluded": 22,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 22,
+      "4": 91
+    },
+    "published_pass_rate": 0.686046511627907,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 430,
+      "model_routing_404": 22
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1011.2764046504425,
+    "duration_median_seconds": 878.2996015,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-fable-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_fable_5_low",
+    "n_trials": 452,
+    "n_scored": 433,
+    "n_passed": 258,
+    "n_excluded": 19,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 19,
+      "4": 94
+    },
+    "published_pass_rate": 0.5958429561200924,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 430,
+      "agent_timeout": 3,
+      "model_routing_404": 19
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 608.5787738429203,
+    "duration_median_seconds": 393.4904245,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-fable-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_fable_5_max",
+    "n_trials": 452,
+    "n_scored": 436,
+    "n_passed": 304,
+    "n_excluded": 16,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 16,
+      "4": 97
+    },
+    "published_pass_rate": 0.6972477064220184,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 436,
+      "model_routing_404": 16
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2018.455254,
+    "duration_median_seconds": 1875.512492,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-fable-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_fable_5_medium",
+    "n_trials": 452,
+    "n_scored": 436,
+    "n_passed": 285,
+    "n_excluded": 16,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 16,
+      "4": 97
+    },
+    "published_pass_rate": 0.6536697247706422,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 435,
+      "model_routing_404": 16,
+      "agent_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 804.5466830929204,
+    "duration_median_seconds": 631.0298855,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-fable-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_fable_5_xhigh",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 316,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6991150442477876,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1411.5830643938052,
+    "duration_median_seconds": 1231.553523,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-4-8",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_4_8_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 234,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5176991150442478,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1066.9037837323008,
+    "duration_median_seconds": 887.7987455,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-4-8",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_4_8_low",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 184,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.4079822616407982,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 451,
+      "verifier_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 651.1627087455752,
+    "duration_median_seconds": 517.0755535000001,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-4-8",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_4_8_max",
+    "n_trials": 452,
+    "n_scored": 429,
+    "n_passed": 253,
+    "n_excluded": 23,
+    "n_scored_tasks": 111,
+    "scored_attempts_per_task": {
+      "1": 2,
+      "2": 3,
+      "3": 3,
+      "4": 103
+    },
+    "published_pass_rate": 0.5897435897435898,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 423,
+      "provider_timeout": 21,
+      "agent_timeout": 6,
+      "upstream_provider_error": 2
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 3661.21118775,
+    "duration_median_seconds": 2952.8726214999997,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-4-8",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_4_8_medium",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 220,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.48672566371681414,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 880.0083837986725,
+    "duration_median_seconds": 729.1386,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-4-8",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_4_8_xhigh",
+    "n_trials": 452,
+    "n_scored": 447,
+    "n_passed": 243,
+    "n_excluded": 5,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "1": 1,
+      "3": 2,
+      "4": 110
+    },
+    "published_pass_rate": 0.5436241610738255,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 444,
+      "provider_timeout": 5,
+      "agent_timeout": 3
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2259.9773800973453,
+    "duration_median_seconds": 1836.477026,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_5_high",
+    "n_trials": 452,
+    "n_scored": 449,
+    "n_passed": 327,
+    "n_excluded": 3,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 3,
+      "4": 110
+    },
+    "published_pass_rate": 0.7282850779510023,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 449,
+      "unclassified_exception": 1,
+      "verifier_timeout": 2
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1164.4534170154868,
+    "duration_median_seconds": 1009.175197,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_5_low",
+    "n_trials": 452,
+    "n_scored": 449,
+    "n_passed": 261,
+    "n_excluded": 3,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "1": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.5812917594654788,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 449,
+      "verifier_timeout": 3
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 469.2772807035398,
+    "duration_median_seconds": 336.731392,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_5_max",
+    "n_trials": 449,
+    "n_scored": 444,
+    "n_passed": 327,
+    "n_excluded": 5,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "2": 1,
+      "3": 6,
+      "4": 106
+    },
+    "published_pass_rate": 0.7364864864864865,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 444,
+      "unclassified_exception": 1,
+      "verifier_timeout": 4
+    },
+    "n_has_trajectory": 449,
+    "duration_mean_seconds": 1911.7595934342985,
+    "duration_median_seconds": 1802.96902,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_5_medium",
+    "n_trials": 452,
+    "n_scored": 447,
+    "n_passed": 308,
+    "n_excluded": 5,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "1": 1,
+      "3": 2,
+      "4": 110
+    },
+    "published_pass_rate": 0.6890380313199105,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 447,
+      "unclassified_exception": 1,
+      "verifier_timeout": 4
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 759.2629332853983,
+    "duration_median_seconds": 588.072412,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-opus-5",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_opus_5_xhigh",
+    "n_trials": 451,
+    "n_scored": 447,
+    "n_passed": 327,
+    "n_excluded": 4,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "2": 1,
+      "3": 3,
+      "4": 109
+    },
+    "published_pass_rate": 0.7315436241610739,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 447,
+      "verifier_timeout": 4
+    },
+    "n_has_trajectory": 451,
+    "duration_mean_seconds": 1560.465749600887,
+    "duration_median_seconds": 1448.438762,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-sonnet-4-6",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_sonnet_4_6_high",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 135,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.29933481152993346,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 448,
+      "provider_timeout": 1,
+      "agent_timeout": 3
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2822.4933025707965,
+    "duration_median_seconds": 2376.0683245,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-sonnet-5",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_sonnet_5_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 218,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.4823008849557522,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 451,
+    "duration_mean_seconds": 1728.2193087920355,
+    "duration_median_seconds": 1539.1866639999998,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-sonnet-5",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_sonnet_5_low",
+    "n_trials": 452,
+    "n_scored": 449,
+    "n_passed": 137,
+    "n_excluded": 3,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "1": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.3051224944320713,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 449,
+      "verifier_timeout": 3
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 738.713530119469,
+    "duration_median_seconds": 628.6772905,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-sonnet-5",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_sonnet_5_max",
+    "n_trials": 452,
+    "n_scored": 442,
+    "n_passed": 238,
+    "n_excluded": 10,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "2": 3,
+      "3": 4,
+      "4": 106
+    },
+    "published_pass_rate": 0.5384615384615384,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 422,
+      "provider_timeout": 8,
+      "agent_timeout": 19,
+      "upstream_provider_error": 1,
+      "context_window_exceeded": 1,
+      "rate_limit": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 4869.159938278761,
+    "duration_median_seconds": 4371.328456499999,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-sonnet-5",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_sonnet_5_medium",
+    "n_trials": 452,
+    "n_scored": 450,
+    "n_passed": 179,
+    "n_excluded": 2,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 2,
+      "4": 111
+    },
+    "published_pass_rate": 0.3977777777777778,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 450,
+      "verifier_timeout": 1,
+      "unclassified_exception": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1121.441886880531,
+    "duration_median_seconds": 980.8059874999999,
+    "cost_basis": null
+  },
+  {
+    "model": "claude-sonnet-5",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_claude_sonnet_5_xhigh",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 224,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.49667405764966743,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 451,
+      "verifier_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2415.372323716814,
+    "duration_median_seconds": 2230.4011535,
+    "cost_basis": null
+  },
+  {
+    "model": "deepseek-v4-flash",
+    "provider": "deepseek",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_deepseek_v4_flash_max",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 241,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5331858407079646,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1438.9961937522123,
+    "duration_median_seconds": 1383.7182735000001,
+    "cost_basis": null
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "provider": "deepseek",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_deepseek_v4_pro_max",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 284,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6283185840707964,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2212.510104011062,
+    "duration_median_seconds": 2104.8520015000004,
+    "cost_basis": null
+  },
+  {
+    "model": "gemini-3-1-pro-preview",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gemini_3_1_pro_preview_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 53,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.1172566371681416,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 2,
+    "n_included_null_reward": 2,
+    "error_categories": {
+      "none": 451,
+      "agent_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 867.7979107013274,
+    "duration_median_seconds": 734.5636605,
+    "cost_basis": null
+  },
+  {
+    "model": "gemini-3-5-flash",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gemini_3_5_flash_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 163,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.3606194690265487,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 1,
+    "n_included_null_reward": 1,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1125.160160705752,
+    "duration_median_seconds": 973.6770345,
+    "cost_basis": null
+  },
+  {
+    "model": "gemini-3-6-flash",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gemini_3_6_flash_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 211,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.4668141592920354,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 2,
+    "n_included_null_reward": 2,
+    "error_categories": {
+      "none": 440,
+      "agent_timeout": 12
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1477.8607510707964,
+    "duration_median_seconds": 1214.8670550000002,
+    "cost_basis": null
+  },
+  {
+    "model": "gemini-3-7-flash",
+    "provider": "gemini",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gemini_3_7_flash_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 295,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6526548672566371,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1244.9565387986727,
+    "duration_median_seconds": 1064.5330275000001,
+    "cost_basis": null
+  },
+  {
+    "model": "gemini-3-7-flash",
+    "provider": "gemini",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gemini_3_7_flash_low",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 243,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5376106194690266,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1252.0731730707964,
+    "duration_median_seconds": 1102.7230410000002,
+    "cost_basis": null
+  },
+  {
+    "model": "gemini-3-7-flash",
+    "provider": "gemini",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gemini_3_7_flash_medium",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 296,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6548672566371682,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 451,
+      "agent_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1240.376194079646,
+    "duration_median_seconds": 1066.1105834999998,
+    "cost_basis": null
+  },
+  {
+    "model": "gemini-3-8-flash",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gemini_3_8_flash_high",
+    "n_trials": 447,
+    "n_scored": 447,
+    "n_passed": 330,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 5,
+      "4": 108
+    },
+    "published_pass_rate": 0.738255033557047,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 447
+    },
+    "n_has_trajectory": 447,
+    "duration_mean_seconds": 686.76915198434,
+    "duration_median_seconds": 604.643838,
+    "cost_basis": null
+  },
+  {
+    "model": "gemini-3-8-flash",
+    "provider": "vertex_ai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gemini_3_8_flash_medium",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 321,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.7101769911504425,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 826.5496385464602,
+    "duration_median_seconds": 668.1031395,
+    "cost_basis": null
+  },
+  {
+    "model": "glm-5-2",
+    "provider": "zai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_glm_5_2_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 164,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.36283185840707965,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 446,
+      "agent_timeout": 6
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1794.4733617809734,
+    "duration_median_seconds": 1565.2561315,
+    "cost_basis": null
+  },
+  {
+    "model": "glm-5-2",
+    "provider": "zai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_glm_5_2_max",
+    "n_trials": 452,
+    "n_scored": 450,
+    "n_passed": 197,
+    "n_excluded": 2,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 2,
+      "4": 111
+    },
+    "published_pass_rate": 0.43777777777777777,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 416,
+      "agent_timeout": 34,
+      "verifier_timeout": 1,
+      "unclassified_exception": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2624.0967806615045,
+    "duration_median_seconds": 2296.799606,
+    "cost_basis": null
+  },
+  {
+    "model": "glm-5-3-flash",
+    "provider": "anthropic",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_glm_5_3_flash_max",
+    "n_trials": 448,
+    "n_scored": 448,
+    "n_passed": 284,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "2": 1,
+      "3": 2,
+      "4": 110
+    },
+    "published_pass_rate": 0.6339285714285714,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 445,
+      "agent_timeout": 3
+    },
+    "n_has_trajectory": 448,
+    "duration_mean_seconds": 1537.7995419129463,
+    "duration_median_seconds": 1322.635727,
+    "cost_basis": null
+  },
+  {
+    "model": "glm-5-3",
+    "provider": "zai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_glm_5_3_max",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 311,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.6895787139689579,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 442,
+      "agent_timeout": 9,
+      "verifier_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2118.781064068584,
+    "duration_median_seconds": 1845.7513749999998,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-4",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_4_xhigh",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 234,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5176991150442478,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1368.707164818584,
+    "duration_median_seconds": 1209.517342,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-5",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_5_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 291,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6438053097345132,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2048.0589126172567,
+    "duration_median_seconds": 1881.0672625,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-5",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_5_low",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 122,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.26991150442477874,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 569.9958436615044,
+    "duration_median_seconds": 485.6083185,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-5",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_5_medium",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 244,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5398230088495575,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1288.995063800885,
+    "duration_median_seconds": 1132.512228,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-5",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_5_xhigh",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 303,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6703539823008849,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1806.325186988938,
+    "duration_median_seconds": 1588.3887945,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-luna",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_luna_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 200,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.4424778761061947,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 473.83880740929203,
+    "duration_median_seconds": 394.07379549999996,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-luna",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_luna_low",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 7,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.015486725663716814,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 77.14656007522125,
+    "duration_median_seconds": 69.9232685,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-luna",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_luna_max",
+    "n_trials": 448,
+    "n_scored": 448,
+    "n_passed": 301,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "1": 1,
+      "3": 1,
+      "4": 111
+    },
+    "published_pass_rate": 0.671875,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 448
+    },
+    "n_has_trajectory": 448,
+    "duration_mean_seconds": 1122.9470243995536,
+    "duration_median_seconds": 982.9724034999999,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-luna",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_luna_medium",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 51,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.11283185840707964,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 181.5252541438053,
+    "duration_median_seconds": 151.8156975,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-luna",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_luna_xhigh",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 257,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5685840707964602,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 731.6846703871681,
+    "duration_median_seconds": 608.986619,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-sol",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_sol_high",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 313,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.6940133037694013,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 451,
+      "verifier_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 593.8525424159292,
+    "duration_median_seconds": 516.9483255,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-sol",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_sol_low",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 205,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.45353982300884954,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 262.2510164579646,
+    "duration_median_seconds": 211.1408625,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-sol",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_sol_max",
+    "n_trials": 452,
+    "n_scored": 450,
+    "n_passed": 327,
+    "n_excluded": 2,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "2": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.7266666666666667,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 450,
+      "verifier_timeout": 2
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1127.4708863097346,
+    "duration_median_seconds": 1011.550836,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-sol",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_sol_medium",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 276,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6106194690265486,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 423.3752944181416,
+    "duration_median_seconds": 354.895511,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-sol",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_sol_xhigh",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 319,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.7073170731707317,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 451,
+      "verifier_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 800.9833530730089,
+    "duration_median_seconds": 694.5637165,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-terra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_terra_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 243,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5376106194690266,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 364.28598192699116,
+    "duration_median_seconds": 314.963429,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-terra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_terra_low",
+    "n_trials": 449,
+    "n_scored": 449,
+    "n_passed": 108,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 3,
+      "4": 110
+    },
+    "published_pass_rate": 0.24053452115812918,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 449
+    },
+    "n_has_trajectory": 449,
+    "duration_mean_seconds": 176.52513473942093,
+    "duration_median_seconds": 151.960538,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-terra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_terra_max",
+    "n_trials": 451,
+    "n_scored": 451,
+    "n_passed": 314,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.6962305986696231,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 451
+    },
+    "n_has_trajectory": 451,
+    "duration_mean_seconds": 1016.6698429312638,
+    "duration_median_seconds": 927.549964,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-terra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_terra_medium",
+    "n_trials": 450,
+    "n_scored": 450,
+    "n_passed": 158,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 2,
+      "4": 111
+    },
+    "published_pass_rate": 0.3511111111111111,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 450
+    },
+    "n_has_trajectory": 450,
+    "duration_mean_seconds": 229.60274282444445,
+    "duration_median_seconds": 193.9660975,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-5-6-terra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_gpt_5_6_terra_xhigh",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 272,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6017699115044248,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 584.0832282876106,
+    "duration_median_seconds": 509.04962550000005,
+    "cost_basis": null
+  },
+  {
+    "model": "gpt-6-astra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "verified_openai_handoff",
+    "config": "mini_swe_agent_gpt_6_astra_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 331,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.7323008849557522,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 0,
+    "duration_mean_seconds": 1038.6858407079646,
+    "duration_median_seconds": 893.5,
+    "cost_basis": "Current pricing at all context lengths: $10/M uncached input, $12.50/M cache writes, $1/M cache reads, $50/M output; no separate compute-unit fee."
+  },
+  {
+    "model": "gpt-6-astra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "verified_openai_handoff",
+    "config": "mini_swe_agent_gpt_6_astra_low",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 303,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6703539823008849,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 0,
+    "duration_mean_seconds": 613.4247787610619,
+    "duration_median_seconds": 480.5,
+    "cost_basis": "Current pricing at all context lengths: $10/M uncached input, $12.50/M cache writes, $1/M cache reads, $50/M output; no separate compute-unit fee."
+  },
+  {
+    "model": "gpt-6-astra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "verified_openai_handoff",
+    "config": "mini_swe_agent_gpt_6_astra_max",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 331,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.7323008849557522,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 0,
+    "duration_mean_seconds": 1982.966814159292,
+    "duration_median_seconds": 1773.5,
+    "cost_basis": "Current pricing at all context lengths: $10/M uncached input, $12.50/M cache writes, $1/M cache reads, $50/M output; no separate compute-unit fee."
+  },
+  {
+    "model": "gpt-6-astra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "verified_openai_handoff",
+    "config": "mini_swe_agent_gpt_6_astra_medium",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 329,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.7278761061946902,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 0,
+    "duration_mean_seconds": 883.9358407079646,
+    "duration_median_seconds": 747.5,
+    "cost_basis": "Current pricing at all context lengths: $10/M uncached input, $12.50/M cache writes, $1/M cache reads, $50/M output; no separate compute-unit fee."
+  },
+  {
+    "model": "gpt-6-astra",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "verified_openai_handoff",
+    "config": "mini_swe_agent_gpt_6_astra_xhigh",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 335,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.7411504424778761,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 0,
+    "duration_mean_seconds": 1132.4004424778761,
+    "duration_median_seconds": 959.0,
+    "cost_basis": "Current pricing at all context lengths: $10/M uncached input, $12.50/M cache writes, $1/M cache reads, $50/M output; no separate compute-unit fee."
+  },
+  {
+    "model": "grok-4-5",
+    "provider": "xai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_grok_4_5_high",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 243,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5376106194690266,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 484.7029359800885,
+    "duration_median_seconds": 430.0852805,
+    "cost_basis": null
+  },
+  {
+    "model": "grok-4-6",
+    "provider": "xai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "high",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_grok_4_6_high",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 294,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.6518847006651884,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 450,
+      "verifier_timeout": 1,
+      "agent_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1083.3027900442478,
+    "duration_median_seconds": 1029.24484,
+    "cost_basis": null
+  },
+  {
+    "model": "grok-4-6",
+    "provider": "xai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "low",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_grok_4_6_low",
+    "n_trials": 452,
+    "n_scored": 449,
+    "n_passed": 187,
+    "n_excluded": 3,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "1": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.41648106904231624,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 449,
+      "verifier_timeout": 3
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 325.2500623561947,
+    "duration_median_seconds": 274.1087945,
+    "cost_basis": null
+  },
+  {
+    "model": "grok-4-6",
+    "provider": "xai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "medium",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_grok_4_6_medium",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 305,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.6747787610619469,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 895.5380579646018,
+    "duration_median_seconds": 860.0352045,
+    "cost_basis": null
+  },
+  {
+    "model": "grok-4-6",
+    "provider": "xai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_grok_4_6_xhigh",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 301,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.6674057649667405,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 451,
+      "verifier_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 1272.0394239115044,
+    "duration_median_seconds": 1245.886441,
+    "cost_basis": null
+  },
+  {
+    "model": "kimi-k2-7-code",
+    "provider": "openrouter",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": null,
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_kimi_k2_7_code_default",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 138,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.3053097345132743,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 452
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2163.7950712809734,
+    "duration_median_seconds": 1931.6495705,
+    "cost_basis": null
+  },
+  {
+    "model": "kimi-k3",
+    "provider": "moonshot",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "max",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_kimi_k3_max",
+    "n_trials": 452,
+    "n_scored": 451,
+    "n_passed": 309,
+    "n_excluded": 1,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "3": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.6851441241685144,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 441,
+      "agent_timeout": 10,
+      "verifier_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 4539.09233250885,
+    "duration_median_seconds": 3971.695667,
+    "cost_basis": null
+  },
+  {
+    "model": "muse-spark-1-1",
+    "provider": "openai",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_muse_spark_1_1_xhigh",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 241,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5331858407079646,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 451,
+      "agent_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 897.5133296747788,
+    "duration_median_seconds": 688.5861825,
+    "cost_basis": null
+  },
+  {
+    "model": "muse-spark-1-2",
+    "provider": "openrouter",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_muse_spark_1_2_xhigh",
+    "n_trials": 452,
+    "n_scored": 452,
+    "n_passed": 248,
+    "n_excluded": 0,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "4": 113
+    },
+    "published_pass_rate": 0.5486725663716814,
+    "complete_four_scores": true,
+    "complete_four_raw_rewards": true,
+    "n_included_null_score_value": 0,
+    "n_included_null_reward": 0,
+    "error_categories": {
+      "none": 450,
+      "agent_timeout": 2
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 927.8692516349557,
+    "duration_median_seconds": 784.787489,
+    "cost_basis": null
+  },
+  {
+    "model": "qwen3-8-max",
+    "provider": "openrouter",
+    "harness": "mini-swe-agent",
+    "reasoning_effort": "xhigh",
+    "metrics_source": "trial_summary",
+    "config": "mini_swe_agent_qwen3_8_max_xhigh",
+    "n_trials": 452,
+    "n_scored": 449,
+    "n_passed": 258,
+    "n_excluded": 3,
+    "n_scored_tasks": 113,
+    "scored_attempts_per_task": {
+      "1": 1,
+      "4": 112
+    },
+    "published_pass_rate": 0.5746102449888641,
+    "complete_four_scores": false,
+    "complete_four_raw_rewards": false,
+    "n_included_null_score_value": 1,
+    "n_included_null_reward": 1,
+    "error_categories": {
+      "none": 448,
+      "verifier_timeout": 3,
+      "agent_timeout": 1
+    },
+    "n_has_trajectory": 452,
+    "duration_mean_seconds": 2572.300761716814,
+    "duration_median_seconds": 2426.1480615,
+    "cost_basis": null
+  }
+]

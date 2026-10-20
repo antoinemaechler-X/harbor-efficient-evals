@@ -1,0 +1,41 @@
+{
+  "date_local": "2026-10-11",
+  "python": "3.14.6",
+  "source_pin": "17d91f43ffad95d265ed0e32a35d93bc85083516",
+  "adapter_tests_passed": 6,
+  "all_prototype_tests_passed": 22,
+  "cli_flow": "manifest -> plan -> observation -> observe -> report",
+  "fixture": "Synthetic field-shape fixture derived from inspected public schema; not executed by Harbor",
+  "paid_model_calls": 0,
+  "cloud_jobs": 0,
+  "source_hashes": {
+    "experiments/harbor-selection-prototype/harbor_adapter.py": "d132a8c1d9056dca04a8c00b3b1e4f389836602ca59bb7ca82bf80a9fa98b67d",
+    "experiments/harbor-selection-prototype/test_harbor_adapter.py": "d17a804ab818d544c995c474d787528713bca4df16b16c912c16973a133a5787",
+    "experiments/harbor-selection-prototype/selection.py": "57617c49791ff83b3dfa835e72837ff24fc53ae6f8a9f5b9a1bfe14e7e65796b",
+    "vendor/harbor/src/harbor/models/task/task.py": "6b87b99d62b438b8e2692f7a03c12b2f14a9ecf26a667efd7c2c16b970254211",
+    "vendor/harbor/src/harbor/trial/trial.py": "3bb2c0b9dd7553022ba98da96ef5188abc27e2c8475ac949d541f47c5d86ecc6",
+    "experiments/harbor-selection-prototype/fixtures/harbor-schema/predictions.json": "feb8a2ad66a769f5f6bb1c28f4e25c9bcc7cded139bb0dab6eae8bd97a856073",
+    "experiments/harbor-selection-prototype/fixtures/harbor-schema/resolved-export.json": "51153f7c9dd647ccf5c711f5e2a069c2db4e7d472509851af35d0501957324c3",
+    "experiments/harbor-selection-prototype/fixtures/harbor-schema/trial-0-lock.json": "1e0e196e7e78c4c77335dfc289699cd3d2c763843e639cef34f58547fec7bf04",
+    "experiments/harbor-selection-prototype/fixtures/harbor-schema/trial-0-result.json": "e6cb7921e465dbd1a1f7d032b0ab500f7f095642887e51aca68cf0112a059116",
+    "experiments/harbor-selection-prototype/fixtures/harbor-schema/trial-1-lock.json": "a65b9fdd35d6a437bf8c55ea9595a6c36d2cdba540fb2820125ec0d12c0325eb",
+    "experiments/harbor-selection-prototype/fixtures/harbor-schema/trial-1-result.json": "092e8a7633de592785aad247bbcd061e1182fbb6ab4556273e9bcc35a94d0ce2"
+  },
+  "important_mapping_rules": [
+    "Use TrialLock.task.digest, not deprecated TrialResult.task_checksum",
+    "Normalize null fields in lock hashes because Harbor persists trial locks with exclude_none=True",
+    "Compare full exported TrialConfig hash to full TrialResult.config hash"
+  ],
+  "limitations": [
+    "No installed-Harbor schema validation/integration execution",
+    "Only one agent, finished single-step outcomes, no regrades/simulated users/retries",
+    "Explicit version/commit and full config binding; environment-bearing configs unsupported"
+  ],
+  "followup_source_change": {
+    "path": "experiments/harbor-selection-prototype/selection.py",
+    "sha256": "33057b999557ccaeb0cadc3ae05cc0f7ec695e20a466d0490281bb10dd1db62b",
+    "reason": "Always return exact census singleton when the entire bank is observed, while retaining the unbiased correction separately",
+    "tests_passed": 22,
+    "saved_report_values_changed": false
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "jobId": "38bcca13-9ed9-5cf2-a864-d777ae4c76d1",
+  "trial": {
+    "id": "782b05ed-03b6-51f1-a9f1-634d7770b441",
+    "created_by": "58fc10f1-d67c-4769-8931-9eb8b4f11201",
+    "created_by_user": {
+      "id": "58fc10f1-d67c-4769-8931-9eb8b4f11201",
+      "username": "harbor-hub-bot",
+      "github_username": "harbor-hub-bot",
+      "avatar_url": "https://avatars.githubusercontent.com/u/304011077?v=4",
+      "display_name": null
+    },
+    "task_name": "terminal-bench/react-lead-form",
+    "trial_name": "react-lead-form__7d1d0561",
+    "job_id": "38bcca13-9ed9-5cf2-a864-d777ae4c76d1",
+    "job_name": "lb-pr-2160/1b09c1f6-6b83-4ec8-8016-fe04e6683e9e",
+    "job_visibility": "public",
+    "can_view_job": true,
+    "status": "completed",
+    "hosted_error": null,
+    "hosted_error_code": null,
+    "hosted_phase": null,
+    "job_created_by": "58fc10f1-d67c-4769-8931-9eb8b4f11201",
+    "job_created_by_user": {
+      "id": "58fc10f1-d67c-4769-8931-9eb8b4f11201",
+      "username": "harbor-hub-bot",
+      "github_username": "harbor-hub-bot",
+      "avatar_url": "https://avatars.githubusercontent.com/u/304011077?v=4",
+      "display_name": null
+    },
+    "owner_org": {
+      "id": "ac88d23e-44f4-4fae-8c8e-26a71c5e70e1",
+      "name": "harbor-hub-bot",
+      "display_name": null,
+      "kind": "personal"
+    },
+    "access_relation": null,
+    "can_operate": false,
+    "can_manage_access": false,
+    "can_delete": false,
+    "can_transfer": false,
+    "trajectory_path": "trials/782b05ed-03b6-51f1-a9f1-634d7770b441/trajectory.json",
+    "source": "terminal-bench/terminal-bench",
+    "task_path": null,
+    "config": {
+      "task": {
+        "ref": "sha256:790af6a6308be694896fa5258c3f3c1b536dfa75acdb9936799a4344a3e4573b",
+        "name": "terminal-bench/react-lead-form",
+        "source": "terminal-bench/terminal-bench"
+      },
+      "agent": {
+        "name": "codex",
+        "kwargs": {
+          "version": "0.159.0",
+          "reasoning_effort": "max"
+        },
+        "secrets": [
+          "OPENAI_API_KEY"
+        ],
+        "model_name": "openai/gpt-6-luna"
+      },
+      "verifier": {},
+      "artifacts": [],
+      "trial_name": "react-lead-form__7d1d0561",
+      "trials_dir": "jobs/Terminal Bench 4.0 GPT-6-Luna Max",
+      "environment": {},
+      "credential_mode": "direct",
+      "extra_instructions": [],
+      "static_outbound_ip": true,
+      "timeout_multiplier": 1,
+      "extra_instruction_paths": [],
+      "agent_timeout_multiplier": null,
+      "verifier_timeout_multiplier": null,
+      "agent_setup_timeout_multiplier": null,
+      "environment_build_timeout_multiplier": null
+    },
+    "lock": {
+      "task": {
+        "name": "task",
+        "path": "/tmp/hosted-harbor-task-5utf6k5j/task",
+        "type": "local",
+        "digest": "sha256:790af6a6308be694896fa5258c3f3c1b536dfa75acdb9936799a4344a3e4573b",
+        "source": "terminal-bench/terminal-bench"
+      },
+      "agent": {
+        "env": {
+          "OPENAI_API_KEY": "$${OPENAI_API_KEY}"
+        },
+        "name": "codex",
+        "kwargs": {
+          "version": "0.159.0",
+          "reasoning_effort": "max"
+        },
+        "skills": [],
+        "model_name": "openai/gpt-6-luna",
+        "mcp_servers": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": []
+      },
+      "skills": [],
+      "verifier": {
+        "disable": false,
+        "environment_mode": "separate"
+      },
+      "environment": {
+        "type": "modal",
+        "delete": true,
+        "kwargs": {},
+        "stream": false,
+        "force_build": false,
+        "import_path": "hosted_harbor.isolation.environment:SupervisorEnvironment",
+        "extra_allowed_hosts": [],
+        "extra_docker_compose": [],
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto"
+      },
+      "install_only": false,
+      "bridge_inputs": {},
+      "schema_version": 2,
+      "timeout_multiplier": 1
+    },
+    "agent_info": {
+      "name": "codex",
+      "version": "0.159.0",
+      "model_info": {
+        "name": "gpt-6-luna",
+        "provider": "openai"
+      }
+    },
+    "verifier_result": {
+      "rewards": {
+        "reward": 1
+      }
+    },
+    "exception_info": null,
+    "started_at": "2026-09-29T20:47:49.548762+00:00",
+    "finished_at": "2026-09-29T21:07:56.350428+00:00",
+    "environment_setup": {
+      "started_at": "2026-09-29T20:47:49.601817+00:00",
+      "finished_at": "2026-09-29T20:47:58.183872+00:00"
+    },
+    "agent_setup": {
+      "started_at": "2026-09-29T20:47:58.18393+00:00",
+      "finished_at": "2026-09-29T20:49:14.401117+00:00"
+    },
+    "agent_execution": {
+      "started_at": "2026-09-29T20:49:15.21447+00:00",
+      "finished_at": "2026-09-29T21:07:10.205605+00:00"
+    },
+    "verifier": {
+      "started_at": "2026-09-29T21:07:20.691793+00:00",
+      "finished_at": "2026-09-29T21:07:48.541068+00:00"
+    },
+    "step_results": null,
+    "job_title": "lb-pr-2160/1b09c1f6-6b83-4ec8-8016-fe04e6683e9e"
+  },
+  "jobShares": {
+    "owner_org": {
+      "id": "ac88d23e-44f4-4fae-8c8e-26a71c5e70e1",
+      "name": "harbor-hub-bot",
+      "display_name": null,
+      "kind": "personal"
+    },
+    "orgs": [],
+    "users": []
+  },
+  "viewerOrganizations": [],
+  "hubLink": {
+    "org": "terminal-bench",
+    "name": "react-lead-form"
+  }
+}
