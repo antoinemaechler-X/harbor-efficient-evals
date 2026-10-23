@@ -45,6 +45,7 @@ actual-source Harbor schema/planner checks, and validated result provenance.
 | [TB4 cloud Qwen](harbor-tb4/cloud/README.md) | Same TB4 selection on native x86 Google Cloud. | Complete: 0/10; [results](harbor-tb4/cloud-results.md). |
 | [TB4 cloud Luna](harbor-tb4/cloud/luna/README.md) | Luna + Codex on the same 10 tasks. | Complete: 0/10, including two integration failures; [results](harbor-tb4/luna-cloud-results.md). |
 | [TB4 Luna repeats](harbor-tb4/cloud/luna-repeat/README.md) | Corrected provider config; 5 easier tasks + 15 repeat attempts. | Complete Oct 9: easy 3/5, repeats 5/15, no final Harbor exceptions. $8.20324 model cost; traces verified and credential-redacted. [Results](harbor-tb4/luna-repeat-cloud-results.md). |
+| [Base benchmarks](../base-benchmark/README.md) | Our own task × model matrices: Terminal-Bench 2.1 (89 tasks), Aider Polyglot (225), GPQA Diamond (198) and SkillsBench (87) for DeepSeek V4.1 Flash, Qwen3.8 Flash, MiMo V2.6 Flash, GLM 5.3 Flash (terminus-2, OpenRouter), Claude Haiku 5.5 (Claude Code) and GPT-6 Luna (Codex); one pass each, vendor-default thinking. | Oct 22–23: TB2.1 0.506–0.809, Polyglot 0.476–0.867, GPQA Diamond 0.717–0.914, SkillsBench 0.300–0.418. Unscored tasks count as 0. ~$89 OpenRouter. [Results and caveats](../base-benchmark/README.md#results-2026-10-22-to-2026-10-23). |
 
 ## Where things live
 

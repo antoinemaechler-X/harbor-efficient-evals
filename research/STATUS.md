@@ -1,6 +1,6 @@
 # Research status
 
-Updated **2026-10-12 (Pacific)**, from saved repository evidence. This page is not a live
+Updated **2026-10-23 (Pacific)**, from saved repository evidence. This page is not a live
 cloud monitor. The [experiment index](../experiments/README.md) links each run.
 
 **19 October collaborator handoff:** code, normalized outcome tables, compact
@@ -11,6 +11,26 @@ caches, task archives, and copied runtime sources remain local and ignored.
 
 ## What we know
 
+- **23 October:** SkillsBench (87 tasks, built-in time limits, partial
+  credit), same six models and rules: Haiku 0.418, DeepSeek 0.385, GLM 0.373,
+  MiMo 0.334, Luna 0.302, Qwen 0.300. Unlike the other three benchmarks, the
+  open models often hit the time limit while working (Qwen on 53 tasks), so
+  this one partly measures speed. Three tasks cannot run with any agent and
+  count as 0 for everyone; the oracle passes 71 of 87, and on those 71 the order
+  is unchanged. SkillsBench cost $15.30 on the lab key, which has now used
+  $65.04 in total ($134.96 left).
+  [Results and caveats](../base-benchmark/README.md#results-2026-10-22-to-2026-10-23).
+- **22 October:** new task × model matrices from our own cloud runs, one pass
+  per model per task with unscored tasks counted as 0. Terminal-Bench 2.1 (89
+  tasks, 4x agent limit): Qwen3.8 Flash and GLM 5.3 Flash 0.809, DeepSeek V4.1
+  Flash 0.787, Claude Haiku 5.5 (Claude Code) 0.764, MiMo V2.6 Flash 0.753,
+  GPT-6 Luna (Codex) 0.506. Aider Polyglot (225 tasks, 45 min limit): Qwen
+  0.867, GLM 0.853, DeepSeek 0.667, Haiku 0.627, MiMo 0.511, Luna 0.476. GPQA Diamond (198, 60 min): Qwen 0.914, DeepSeek 0.894, GLM 0.869,
+  Luna 0.854, Haiku 0.823, MiMo 0.717 (possible training exposure; setup
+  failures rerun once). GLM's column merges a broken first run with
+  reruns of only its failures, and Polyglot's C++ tasks partly test recall of
+  hidden API names. OpenRouter spend so far is about $66 ($42.85 on the lab key
+  as of 22 October evening, about $23.57 earlier on a personal key); Haiku and Luna ran on subscriptions. [Results and caveats](../base-benchmark/README.md#results-2026-10-22-to-2026-10-23).
 - **12 October follow-up:** the replay implements FAQ's factor model, online
   posterior updates, hybrid sampling and importance correction; batch ten delays
   feedback. It is an algorithm adaptation with declared settings and numerical

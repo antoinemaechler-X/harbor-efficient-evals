@@ -39,6 +39,7 @@ python -m unittest discover -s experiments/statistical-audits -p 'test_*.py'
 python -m unittest discover -s experiments/harbor-selection-prototype -p 'test_*.py'
 python -m unittest discover -s experiments/swe-full-replay -p 'test_*.py'
 python -m unittest discover -s experiments/swe-ppi-comparison -p 'test_*.py'
+python -m unittest discover -s base-benchmark -p 'test_*.py'
 ```
 
 These tests use local fixtures and do not launch agents or cloud jobs. The
