@@ -1,6 +1,6 @@
 # Research status
 
-**December 10, 2026.** The [one-command reproduction](../README.md) recovers the November 18 Nemotron GPQA stopping comparison from two compact inputs. A [new single-task run](../experiments/harbor-reproduction/live-check.json) verified the Harbor integration locally.
+**December 10, 2026.** The [offline replay](../README.md) recovers the November 18 Nemotron GPQA stopping comparison from two compact inputs. A [new gpt-oss-20b run](../experiments/harbor-reproduction/gpt-oss-gpqa-vm.json) verified benchmark selection, history filtering, grading, and result retrieval on a fresh GCE VM.
 
 ## October archive
 

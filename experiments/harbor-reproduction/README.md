@@ -15,3 +15,5 @@ The [driver](replay.py) uses the study's [estimators](../single-run-history-esti
 ## Live verification
 
 The [root README](../../README.md) uses the general VM evaluation command with GPQA Diamond and the study's gpt-oss-20b model. The evaluator uses the six base columns and the earlier MiniMax column, matching the history available for the first gpt-oss run. Seed 34 selects physics task 0 for this single-task check. A fresh model response can differ from earlier runs.
+
+**December 10, 2026 (Pacific).** On a fresh GCE VM, gpt-oss-20b earned reward 1 with zero exceptions. The trial took 66 seconds and Harbor reported $0.000209 in model usage, excluding VM charges. [Recorded result](gpt-oss-gpqa-vm.json). The [earlier local Docker check](2026-12-10-local-check.json) used a different model.

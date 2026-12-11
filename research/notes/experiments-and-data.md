@@ -1,6 +1,6 @@
 # Experiments, available data, and the next empirical test
 
-**December 10, 2026.** The [reproduction experiment](../../experiments/harbor-reproduction/README.md) reruns the published single-run comparison with frozen inputs. The new one-task live result checks setup and grading. The reported sample savings use the original 198 Nemotron outcomes.
+**December 10, 2026.** The [reproduction experiment](../../experiments/harbor-reproduction/README.md) reruns the published single-run comparison with frozen inputs. The [single-task VM result](../../experiments/harbor-reproduction/gpt-oss-gpqa-vm.json) checks deployment, benchmark selection, and grading with the study model. The reported sample savings use the original 198 Nemotron outcomes.
 
 ## What has actually been run
 
