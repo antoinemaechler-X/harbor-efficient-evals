@@ -50,10 +50,12 @@ def run_vm(root, config, history, project, zone, hours, key):
                 vm,
                 "--zone",
                 zone,
-                "--machine-type=e2-standard-4",
+                "--machine-type=e2-standard-8"
+                if config["batch_size"] > 4 and config["tasks"] > 4
+                else "--machine-type=e2-standard-4",
                 "--image-family=ubuntu-2404-lts-amd64",
                 "--image-project=ubuntu-os-cloud",
-                "--boot-disk-size=50GB",
+                "--boot-disk-size=100GB" if config["tasks"] > 8 else "--boot-disk-size=50GB",
                 "--boot-disk-auto-delete",
                 "--no-service-account",
                 "--no-scopes",

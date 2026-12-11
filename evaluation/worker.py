@@ -40,6 +40,61 @@ def job_config(config, names):
     return job
 
 
+def graded_trial(record, benchmark):
+    trial = json.loads(record.read_text())
+    name = trial["task_name"].split("/")[-1]
+    exception = (trial.get("exception_info") or {}).get("exception_type")
+    rewards = (trial.get("verifier_result") or {}).get("rewards") or {}
+    reward = rewards.get("reward", next(iter(rewards.values()), None))
+    label = exception
+    if benchmark == "aider-polyglot":
+        stdout = record.parent / "verifier/test-stdout.txt"
+        log = stdout.read_text(errors="replace") if stdout.exists() else ""
+        if name.startswith("polyglot_cpp_") and reward is None and exception == "RewardFileNotFoundError":
+            if "error:" in log or "undefined reference to" in log:
+                reward, label = 0, "CppBuildFailure"
+        if (
+            name.startswith("polyglot_java_")
+            and "Downloading https://services.gradle.org" in log
+            and ("SocketTimeoutException" in log or "UnknownHostException" in log)
+        ):
+            return name, None
+    if reward is None or label not in (None, "AgentTimeoutError", "CppBuildFailure"):
+        return name, None
+    return name, {
+        "reward": reward,
+        "exception": label,
+        "cost_usd": (trial.get("agent_result") or {}).get("cost_usd"),
+    }
+
+
+def grade_batch(config, names, job, output):
+    trials = {}
+    for attempt in range(3):
+        pending = [name for name in names if name not in trials]
+        attempt_name = job if attempt == 0 else f"{job}-retry{attempt}"
+        path = output / f"{attempt_name}.json"
+        path.write_text(json.dumps(job_config(config, pending), indent=2))
+        status = subprocess.run(
+            ["harbor", "run", "-c", str(path), "-o", str(output), "--job-name", attempt_name]
+        )
+        seen = set()
+        for record in (output / attempt_name).glob("*/result.json"):
+            name, result = graded_trial(record, config.get("benchmark"))
+            if name not in pending or name in seen:
+                sys.exit(f"{attempt_name}: unexpected or duplicate result for {name}")
+            seen.add(name)
+            if result is not None:
+                trials[name] = result
+        if len(trials) == len(names):
+            return trials
+        print(
+            f"{attempt_name}: {len(names) - len(trials)} ungraded tasks; Harbor exit {status.returncode}",
+            flush=True,
+        )
+    sys.exit(f"{job}: ungraded after three attempts: {sorted(set(names) - set(trials))}")
+
+
 def main():
     config = json.loads(Path("config.json").read_text())
     history = json.loads(Path("history.json").read_text())
@@ -53,26 +108,8 @@ def main():
         plan = run.plan_batch(size, np.random.default_rng([config["seed"], batch]))
         names = [tasks[draw["task"]] for draw in plan]
         job = f"batch-{batch:03d}"
-        path = output / f"{job}.json"
-        path.write_text(json.dumps(job_config(config, names), indent=2))
         print(f"{job}: {', '.join(names)}", flush=True)
-        status = subprocess.run(["harbor", "run", "-c", str(path), "-o", str(output), "--job-name", job])
-        trials = {}
-        for record in (output / job).glob("*/result.json"):
-            trial = json.loads(record.read_text())
-            name = trial["task_name"].split("/")[-1]
-            exception = (trial.get("exception_info") or {}).get("exception_type")
-            rewards = (trial.get("verifier_result") or {}).get("rewards") or {}
-            reward = rewards.get("reward", next(iter(rewards.values()), None))
-            if exception not in (None, "AgentTimeoutError") or reward is None or name in trials:
-                sys.exit(f"{job}/{name}: ungraded or duplicate trial ({exception}); inspect {record}")
-            trials[name] = {
-                "reward": reward,
-                "exception": exception,
-                "cost_usd": (trial.get("agent_result") or {}).get("cost_usd"),
-            }
-        if status.returncode or set(trials) != set(names):
-            sys.exit(f"{job}: Harbor exited {status.returncode}; expected {names}, got {list(trials)}")
+        trials = grade_batch(config, names, job, output)
         run.record(plan, {draw["task"]: trials[name]["reward"] for draw, name in zip(plan, names)})
         score, width = run.estimate()
         checkpoint = {
