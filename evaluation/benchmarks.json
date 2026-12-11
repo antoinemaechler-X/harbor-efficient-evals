@@ -1,0 +1,25 @@
+{
+  "gpqa-diamond": {
+    "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+    "commit": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+    "directory": "datasets/gpqa-diamond"
+  },
+  "aider-polyglot": {
+    "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+    "commit": "f30b14415dd733c83627204bad0af69a89ceb46f",
+    "directory": "datasets/aider_polyglot",
+    "settings": {"agent_timeout_multiplier": 1.5}
+  },
+  "terminal-bench-2.1": {
+    "dataset": "terminal-bench/terminal-bench-2-1",
+    "ref": "sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+    "prefix": "terminal-bench/",
+    "settings": {"agent_timeout_multiplier": 4.0}
+  },
+  "skillsbench": {
+    "dataset": "benchflow/skillsbench",
+    "ref": "sha256:145925c10bc09425dc0201772cfa50d9b800010081cf5ad77969554a644d7ae1",
+    "prefix": "benchflow/",
+    "settings": {"environment_build_timeout_multiplier": 3.0}
+  }
+}

@@ -1,5 +1,13 @@
 # Experiments
 
+## Harbor reproduction · December 10, 2026
+
+Can a fresh checkout reproduce the first Nemotron GPQA stopping comparison? The 300-replay check recovered 74.0, 85.3 and 101.9 mean tasks for adaptive with history, random with history, and plain random sampling. A fresh gpt-oss-20b trial on GPQA task 0 passed on a GCE VM using seven history columns (seed 34). [Protocol, configuration and results](harbor-reproduction/README.md).
+
+[Nemotron–Polyglot repeat, December 10](nemotron-polyglot-repeat/README.md): stopped December 11 with 128/225 tasks checkpointed.
+
+## October archive
+
 Saved state as of **2026-10-12 (Pacific)**; cloud rows retain their dated October 9 snapshots.
 
 For the **19 October collaborator handoff**, start with the repository's

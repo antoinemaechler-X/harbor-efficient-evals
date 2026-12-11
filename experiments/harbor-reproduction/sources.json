@@ -1,0 +1,29 @@
+{
+  "study": "2026-11-18 stopping curves, GPQA, Nemotron run 1",
+  "seed": [
+    20261118,
+    5
+  ],
+  "replays": 300,
+  "batch_size": 8,
+  "target_half_width": 0.05,
+  "inputs_and_reference": {
+    "base-benchmark/results/benchmarks/aider-polyglot.csv": "dcd0353a7babc52fdead5e929df18cbba17da2f40f5f2b39ffa1e28701210dac",
+    "base-benchmark/results/benchmarks/benchflow__skillsbench.csv": "b2f956bf91f8cc591a4d95390608345fd21b7d0f29dbd67bc03ba992d9184547",
+    "base-benchmark/results/benchmarks/gpqa-diamond.csv": "a83c3df67bfddc3749d33ffcbbab90b7d4bd045c927bbb433d2bcd1688c694da",
+    "base-benchmark/results/benchmarks/terminal-bench__terminal-bench-2-1.csv": "21f6553a968c38bc9ca658321ed0fb625570b2a226cf633217e0769aa79854cf",
+    "experiments/nemotron-gpqa-adaptive/history.csv": "1559c802836ba91ae63f5da587bfa1620f0fd2de7e8b430ef17020e9e03b1d41",
+    "experiments/nemotron-gpqa-adaptive/results/run1_outcomes.csv": "51fdece4abc530c8219026fdc73f6b385c49043ad7de287ccea747b5e88a7ca8",
+    "experiments/single-run-history-estimator/results/2026-11-18-stopping-curves-all-runs/stopping_curves.json": "3832aad6a787683d1303f41d14dab5c3f91f431d8288bc76296fe7a66f107dcc",
+    "experiments/single-run-history-estimator/results/2026-11-18-stopping-curves-all-runs/stopping_curves.py": "cf0740c603e44fac3dcaab8d3152dc789c9f9b6a97b6e57d7a45d14a502909ec"
+  },
+  "polyglot_reference": {
+    "model": "Nemotron 3.5 Super VL, first Aider Polyglot run",
+    "seed": [
+      20261118,
+      18
+    ],
+    "source": "experiments/polyglot-adaptive-live/results/nemotron_run1_outcomes.csv",
+    "sha256": "51433b95936c4c49d70d13e732b0386320ce85025433c43be779ac70b46c6199"
+  }
+}

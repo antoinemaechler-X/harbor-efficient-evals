@@ -1,0 +1,8 @@
+[project]
+name = "harbor-history-evaluation"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.3.2", "scipy==1.16.1", "python-dotenv>=1,<2"]
+
+[project.optional-dependencies]
+live = ["harbor==0.24.0"]

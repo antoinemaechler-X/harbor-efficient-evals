@@ -1,5 +1,7 @@
 # Experiments, available data, and the next empirical test
 
+**December 10, 2026.** The [reproduction experiment](../../experiments/harbor-reproduction/README.md) reruns the published single-run comparison with frozen inputs. The [single-task VM result](../../experiments/harbor-reproduction/gpt-oss-gpqa-vm.json) checks deployment, benchmark selection, and grading with the study model. The reported sample savings use the original 198 Nemotron outcomes.
+
 ## What has actually been run
 
 The initial offline work below covered synthetic statistical experiments, exact finite enumerations, and public-data schema audits. Subsequent authorized Harbor pilots used paid model calls and Google Cloud; see the [experiment index](../../experiments/README.md). October 11 added real-label replay and a small FAQ factor-model adaptation. Live evaluation-method savings and prefix-predictor efficacy remain unmeasured. Public historical costs are not current price quotations.
