@@ -73,7 +73,7 @@ def adaptive_stops(history, outcomes, rng):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__, epilog="Use ./reproduce --live for one paid Harbor task.")
+    parser = argparse.ArgumentParser(description=__doc__)
     parser.parse_args()
     tasks, history = read_gpqa_history()
     outcomes = read_outcomes(tasks)

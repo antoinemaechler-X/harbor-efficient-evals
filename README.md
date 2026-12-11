@@ -1,16 +1,38 @@
 # Efficient agent evaluation with Harbor
 
-How many tasks do you need to run to estimate an agent's benchmark score? This CS329Z project uses historical task scores to choose batches and estimate the full score as new results arrive.
+Estimate a model's full benchmark score from a sample of tasks. The evaluator uses earlier models' outcomes to predict task difficulty, selects tasks in batches, and updates the score estimate after Harbor grades each batch.
 
-## Reproduce a paper result
+## Run an evaluation on a VM
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/), clone this repository, and run the following from its root on macOS or Linux. On first use, uv downloads Python 3.12 if needed and installs the locked dependencies. The replay uses only the two CSVs in this repository.
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and the [Google Cloud CLI](https://cloud.google.com/sdk/docs/install). Run `gcloud auth login` with an account that can create VMs and connect over SSH. Use a billing-enabled project with the Compute Engine API enabled. From the repository root, copy `.env.example` to `.env` and fill in `GCP_PROJECT` and `OPENROUTER_API_KEY`.
 
 ```sh
-./reproduce
+uv run evaluate.py --benchmark gpqa-diamond --model openrouter/openai/gpt-oss-20b --tasks 1 --seed 34
 ```
 
-**Nemotron 3.5 Super VL on GPQA Diamond.** The original run scored 169/198 (85.4%). The command recomputes 300 seeded replays per method. Each replay stops at the first eligible checkpoint where the nominal 95% interval is within ±5 percentage points. Coverage is the fraction of stopping intervals containing the completed run's score.
+This runs the same gpt-oss-20b model and Terminus-2 agent used in the GPQA study. The example draws GPQA physics task 0. Increase `--tasks` for a longer evaluation. The default batch size is eight, with a smaller final batch when needed. The first draw uses the study's uniform warm-up. A single task gives a verifier reward; the interval requires at least two graded tasks.
+
+The command provisions a Google Compute Engine VM, runs Harbor in Docker, copies the trial records into `runs/<vm-name>/`, and deletes the VM and boot disk. The run directory includes the input configuration, selected history model names, draw probabilities, verifier rewards, and score checkpoints. Running an evaluation incurs Google Cloud and OpenRouter charges. The default VM deadline is one hour; use `--vm-hours` for longer jobs. Keep the command running through retrieval. The cloud deadline also deletes the VM if the client disconnects.
+
+| Argument | Use |
+| --- | --- |
+| `--benchmark` | `gpqa-diamond`, `aider-polyglot`, `terminal-bench-2.1`, or `skillsbench` |
+| `--model` | OpenRouter model ID prefixed with `openrouter/` |
+| `--history` | Defaults to [the Harbor history matrix](data/harbor-history.csv). Rows are matched by benchmark and task ID. The evaluator excludes columns matching the target OpenRouter model ID. |
+| `--tasks`, `--batch-size`, `--seed` | Task budget, number of concurrent tasks, and task selection seed |
+| `--project`, `--zone`, `--vm-hours` | Override the project in `.env`, the default `us-central1-a` zone, or the VM deadline |
+
+The history CSV contains six base-model scores for 599 tasks across four benchmarks. Two additional GPQA columns hold earlier MiniMax and gpt-oss runs used in the study. Empty cells mean that history is unavailable for that benchmark. Benchmark versions are [pinned here](evaluation/benchmarks.json).
+
+## Reproducibility
+
+To reproduce the paper's stopping comparison for Nemotron 3.5 Super VL on GPQA Diamond, replay the 198 [saved outcomes](data/nemotron-gpqa-run1.csv) against the same history. This uses only uv and the repository data. The live command above collects fresh observations.
+
+```sh
+uv run --locked python experiments/harbor-reproduction/replay.py
+```
+
+The original run scored **169/198 (85.4%)**. Each method is replayed 300 times. The table reports the first eligible checkpoint with an interval within ±5 percentage points and how often that interval contained the full score.
 
 | Method | Mean tasks at stopping | Coverage |
 | --- | ---: | ---: |
@@ -18,28 +40,4 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/), clone thi
 | Random selection with history | 85.3 | 93.0% |
 | Plain random sampling | 101.9 | 91.3% |
 
-These are replay results for one model on one benchmark. [Protocol and provenance](experiments/harbor-reproduction/README.md)
-
-## Run one new task
-
-Start Docker with the Compose plugin. Copy the example below, then set `OPENROUTER_API_KEY` in the new file.
-
-```sh
-cp .env.example .env
-```
-
-```sh
-./reproduce --live
-```
-
-Harbor runs Gemini 2.5 Flash-Lite on GPQA Diamond physics task 0 through OpenRouter. It prints the historical pass count, the new verifier reward, and model cost when available. Each invocation writes a fresh directory under `runs/`. The task runs locally in Docker and uses paid model calls. A December 10 check took 18 seconds of Harbor runtime and cost about $0.0017 in model usage. Fresh outcomes and prices can vary.
-
-## Data and code
-
-| Location | Contents |
-| --- | --- |
-| [Harbor history matrix](data/harbor-history.csv) | One row per benchmark and task, with six base model scores across 599 tasks. Two additional GPQA columns record earlier runs used by the Nemotron replay. |
-| [Nemotron outcomes](data/nemotron-gpqa-run1.csv) | The held-out run's 198 verifier rewards, matched to GPQA history rows by task ID. |
-| [Reproduction experiment](experiments/harbor-reproduction/README.md) | Replay protocol, pinned live task, saved check and scripts. |
-| [Estimators](experiments/single-run-history-estimator/) | Adaptive selection and history-adjusted estimation used by the replay. |
-| [Experiment index](experiments/README.md) and [research notes](research/README.md) | Earlier experiments, baselines, Harbor pilots, and their limitations. |
+[Protocol and verification](experiments/harbor-reproduction/README.md) · [Estimation code](experiments/single-run-history-estimator/) · [Experiment index](experiments/README.md) · [Research notes](research/README.md)

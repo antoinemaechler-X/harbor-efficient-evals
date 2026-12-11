@@ -1,6 +1,6 @@
 # Reproducing the GPQA stopping comparison
 
-From the repository root, `./reproduce` runs the November 18 stopping-curve comparison for the first Nemotron 3.5 Super VL run. The [root README](../../README.md) gives setup and expected output.
+From the repository root, `uv run --locked python experiments/harbor-reproduction/replay.py` runs the November 18 stopping-curve comparison for the first Nemotron 3.5 Super VL run. The [root README](../../README.md) gives setup and expected output.
 
 ## Inputs
 
@@ -12,6 +12,6 @@ The [outcome CSV](../../data/nemotron-gpqa-run1.csv) contains the held-out Nemot
 
 The [driver](replay.py) uses the study's [estimators](../single-run-history-estimator/). It preserves GPQA row order and the original NumPy seed sequence (20261118, run index 5). The two random-order methods share permutations. The adaptive method draws batches of eight with a 30% uniform component after warm-up. The first eligible checkpoint is 16 tasks. When a replay reaches all 198 without meeting the width target, its stop is 198 and its final score is exact.
 
-## Live example
+## Live verification
 
-`./reproduce --live` runs the [pinned GPQA task and model](live-task.json) with Harbor 0.24.0, Terminus-2, one attempt, and a three-minute agent timeout. The verifier scores the answer 0 or 1. Infrastructure or agent exceptions cause the command to exit with an error and retain the trial for inspection. A completed check is recorded in the [December 10 result](live-check.json). This example exercises the model, agent, Docker environment, and verifier on one question.
+The [root README](../../README.md) uses the general VM evaluation command with GPQA Diamond and the study's gpt-oss-20b model. The evaluator uses the six base columns and the earlier MiniMax column, matching the history available for the first gpt-oss run. Seed 34 selects physics task 0 for this single-task check. A fresh model response can differ from earlier runs.
