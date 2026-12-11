@@ -1,0 +1,20 @@
+{
+  "tasks": [
+    {
+      "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+      "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+      "path": "datasets/gpqa-diamond/0"
+    }
+  ],
+  "agents": [
+    {
+      "name": "terminus-2",
+      "model_name": "openrouter/google/gemini-2.5-flash-lite",
+      "override_timeout_sec": 180
+    }
+  ],
+  "n_attempts": 1,
+  "n_concurrent_trials": 1,
+  "retry": {"max_retries": 0},
+  "environment": {"type": "docker", "delete": true}
+}
