@@ -450,12 +450,14 @@ dependencies = [
 [package.optional-dependencies]
 live = [
     { name = "harbor" },
+    { name = "python-dotenv" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "harbor", marker = "extra == 'live'", specifier = "==0.24.0" },
     { name = "numpy", specifier = "==2.3.2" },
+    { name = "python-dotenv", marker = "extra == 'live'", specifier = ">=1,<2" },
     { name = "scipy", specifier = "==1.16.1" },
 ]
 provides-extras = ["live"]

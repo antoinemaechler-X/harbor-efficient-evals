@@ -1,5 +1,9 @@
 # Research status
 
+**December 10, 2026.** The [one-command reproduction](../README.md) recovers the November 18 Nemotron GPQA stopping comparison from two compact inputs. A [new single-task run](../experiments/harbor-reproduction/live-check.json) verified the Harbor integration locally.
+
+## October archive
+
 Updated **2026-10-12 (Pacific)**, from saved repository evidence. This page is not a live
 cloud monitor. The [experiment index](../experiments/README.md) links each run.
 

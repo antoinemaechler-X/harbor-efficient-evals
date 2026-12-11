@@ -1,76 +1,45 @@
-# Efficient agent evaluation
+# Efficient agent evaluation with Harbor
 
-Stanford CS329Z project: use historical task outcomes to evaluate agents with
-fewer runs, starting with FAQ and a concrete Harbor integration.
+How many tasks do you need to run to estimate an agent's benchmark score? This CS329Z project uses historical task scores to choose batches and estimate the full score as new results arrive.
 
-**Collaborator handoff, 19 October 2026.** Completed experiments below are saved
-October 9–12 evidence, not live job status. Adaptive FAQ works in offline replay;
-the Harbor prototype implements frozen correction. Adaptive execution, measured
-live savings, and an upstream Harbor PR remain unfinished.
+## Reproduce a paper result
 
-- **[Experiments](experiments/README.md):** what each experiment tests, its results, and where the code and traces live.
-- **[Research](research/README.md):** current state, working notes, papers, and source provenance.
-- **[Agent instructions](AGENTS.md):** how to work here and keep the context useful.
-
-## Start here
-
-1. Read [research status](research/STATUS.md) and the
-   [experiment index](experiments/README.md) for findings and limitations.
-2. Inspect [full-SWE replay](experiments/swe-full-replay/README.md) and its
-   [nine-page report](output/pdf/batch-faq-agentic-evaluation-report.pdf): the
-   main FAQ, batching, and initialization experiments.
-3. Compare the [simple historical/PPI baselines](experiments/swe-ppi-comparison/README.md).
-4. For implementation work, start with the
-   [Harbor prototype](experiments/harbor-selection-prototype/README.md) and
-   [integration design](research/notes/harbor-integration.md).
-5. For new experiments, see the [audited DeepSWE bank](experiments/deepswe-public-replay/README.md)
-   and [data-access leads](research/notes/evaluation-data-sources.md).
-
-## Offline quick start
-
-Use Python 3.11+ (the main NumPy studies were originally tested on Python 3.12.14).
-From the repository root:
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), clone this repository, and run the following from its root on macOS or Linux. On first use, uv downloads Python 3.12 if needed and installs the locked dependencies. The replay uses only the two CSVs in this repository.
 
 ```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install -r experiments/statistical-audits/requirements.txt
-python -m unittest discover -s experiments/statistical-audits -p 'test_*.py'
-python -m unittest discover -s experiments/harbor-selection-prototype -p 'test_*.py'
-python -m unittest discover -s experiments/swe-full-replay -p 'test_*.py'
-python -m unittest discover -s experiments/swe-ppi-comparison -p 'test_*.py'
+./reproduce
 ```
 
-These tests use local fixtures and do not launch agents or cloud jobs. The
-Harbor prototype tests need only the Python standard library. Other experiment
-READMEs document their own tests, dependencies, source retrieval, and commands.
-The 19 October handoff passed **87 tests across nine suites** from a clean copy
-without ignored caches or vendor checkouts, using Python 3.11.12 and NumPy 2.3.5.
-Some data-extraction commands require ignored source caches; the normalized
-outcome CSVs and compact completed replay results are included here. Read saved
-results first, and use a new output directory when replaying an experiment.
+**Nemotron 3.5 Super VL on GPQA Diamond.** The original run scored 169/198 (85.4%). The command recomputes 300 seeded replays per method. Each replay stops at the first eligible checkpoint where the nominal 95% interval is within ±5 percentage points. Coverage is the fraction of stopping intervals containing the completed run's score.
 
-## Code map
+| Method | Mean tasks at stopping | Coverage |
+| --- | ---: | ---: |
+| Adaptive selection with history | 74.0 | 91.3% |
+| Random selection with history | 85.3 | 93.0% |
+| Plain random sampling | 101.9 | 91.3% |
 
-| Area | Entry point |
-|---|---|
-| Adaptive FAQ factor model, sampling and batched updates | [batched_faq.py](experiments/batched-faq-replay/batched_faq.py) |
-| Main agentic evaluation and batch-ten study | [full-SWE suite](experiments/swe-full-replay/README.md) |
-| Frozen correction, exact intervals and shift checks | [historical replay](experiments/historical-replay/README.md) |
-| PPI-style estimator comparisons | [PPI comparison](experiments/swe-ppi-comparison/README.md) |
-| Attempt noise and small-bank/statistical checks | [repeated outcomes](experiments/repeated-outcome-replay/README.md), [small banks](experiments/small-bank-planning/README.md), [math audit](experiments/faq-math-audit/README.md) |
-| Harbor plan/dispatch/observe/report and JSON adapter | [selection prototype](experiments/harbor-selection-prototype/README.md) |
-| Completed real-agent pilots and cloud runners | [TB2](experiments/harbor-pilot/README.md), [TB4](experiments/harbor-tb4/README.md), [corrected Luna](experiments/harbor-tb4/cloud/luna-repeat/README.md) |
+These are replay results for one model on one benchmark. [Protocol and provenance](experiments/harbor-reproduction/README.md)
 
-Harbor pilot launchers execute paid work; historical budgets and commands are
-not authorization to rerun them. No live efficiency comparison has been completed.
+## Run one new task
 
-Raw traces, downloaded sources, and local dependencies stay outside Git.
-Experiment configs, compact results, and research notes belong in Git.
-Credentials go in `.env` (see `.env.example`).
+Start Docker with the Compose plugin. Copy the example below, then set `OPENROUTER_API_KEY` in the new file.
 
-The dated TB4 audit retains compact findings and provenance. Its downloaded
-web pages, task archives, copied runtime source, and raw sessions remain local;
-references to those files are evidence locators, not files supplied by a clone.
-Portable links to included evidence work from GitHub. Historical paths inside
-JSON manifests are preserved verbatim for provenance.
+```sh
+cp .env.example .env
+```
+
+```sh
+./reproduce --live
+```
+
+Harbor runs Gemini 2.5 Flash-Lite on GPQA Diamond physics task 0 through OpenRouter. It prints the historical pass count, the new verifier reward, and model cost when available. Each invocation writes a fresh directory under `runs/`. The task runs locally in Docker and uses paid model calls. A December 10 check took 18 seconds of Harbor runtime and cost about $0.0017 in model usage. Fresh outcomes and prices can vary.
+
+## Data and code
+
+| Location | Contents |
+| --- | --- |
+| [Harbor history matrix](data/harbor-history.csv) | One row per benchmark and task, with six base model scores across 599 tasks. Two additional GPQA columns record earlier runs used by the Nemotron replay. |
+| [Nemotron outcomes](data/nemotron-gpqa-run1.csv) | The held-out run's 198 verifier rewards, matched to GPQA history rows by task ID. |
+| [Reproduction experiment](experiments/harbor-reproduction/README.md) | Replay protocol, pinned live task, saved check and scripts. |
+| [Estimators](experiments/single-run-history-estimator/) | Adaptive selection and history-adjusted estimation used by the replay. |
+| [Experiment index](experiments/README.md) and [research notes](research/README.md) | Earlier experiments, baselines, Harbor pilots, and their limitations. |
