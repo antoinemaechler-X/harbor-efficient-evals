@@ -16,5 +16,14 @@
     "experiments/nemotron-gpqa-adaptive/results/run1_outcomes.csv": "51fdece4abc530c8219026fdc73f6b385c49043ad7de287ccea747b5e88a7ca8",
     "experiments/single-run-history-estimator/results/2026-11-18-stopping-curves-all-runs/stopping_curves.json": "3832aad6a787683d1303f41d14dab5c3f91f431d8288bc76296fe7a66f107dcc",
     "experiments/single-run-history-estimator/results/2026-11-18-stopping-curves-all-runs/stopping_curves.py": "cf0740c603e44fac3dcaab8d3152dc789c9f9b6a97b6e57d7a45d14a502909ec"
+  },
+  "polyglot_reference": {
+    "model": "Nemotron 3.5 Super VL, first Aider Polyglot run",
+    "seed": [
+      20261118,
+      18
+    ],
+    "source": "experiments/polyglot-adaptive-live/results/nemotron_run1_outcomes.csv",
+    "sha256": "51433b95936c4c49d70d13e732b0386320ce85025433c43be779ac70b46c6199"
   }
 }

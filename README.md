@@ -26,19 +26,21 @@ The history CSV contains six base-model scores for 599 tasks across four benchma
 
 ## Reproducibility
 
-To reproduce the paper's stopping comparison for Nemotron 3.5 Super VL on GPQA Diamond, replay the 198 [saved outcomes](data/nemotron-gpqa-run1.csv) against the same history. This uses only uv and the repository data. The live command above collects fresh observations.
+**How many tasks would random sampling have needed?** From a clean checkout with uv installed, run the paper's Nemotron–Polyglot comparison locally:
 
 ```sh
-uv run --locked python experiments/harbor-reproduction/replay.py
+uv run --locked python experiments/harbor-reproduction/replay.py --benchmark aider-polyglot
 ```
 
-The original run scored **169/198 (85.4%)**. Each method is replayed 300 times. The table reports the first eligible checkpoint with an interval within ±5 percentage points and how often that interval contained the full score.
+The replay uses the [225 original task scores](data/nemotron-polyglot-run1.csv) and the benchmark's six history models. For each method it draws tasks without replacement, checks the nominal 95% interval every eight tasks starting at 16, and stops at a half-width of ±5 percentage points. The two random methods use identical task orders. Plain random estimates the score with the sample mean; random with history adjusts that estimate using the earlier models. Adaptive selection uses history for both the draws and the estimate.
 
-| Method | Mean tasks at stopping | Coverage |
+| Method | Mean tasks at stopping | Coverage of the full score |
 | --- | ---: | ---: |
-| Adaptive selection with history | 74.0 | 91.3% |
-| Random selection with history | 85.3 | 93.0% |
-| Plain random sampling | 101.9 | 91.3% |
+| Plain random sampling | 144.0 | 93.7% |
+| Random selection with history | 114.2 | 95.7% |
+| Adaptive selection with history | 103.0 | 92.3% |
+
+Plain random stopped at 144 tasks in all 300 replays of these outcomes. Adaptive selection with history used **41.0 fewer tasks on average (28.5%)**. Coverage shows how often the interval at stopping contained the full score of 102/225. These numbers measure tasks under replay; the live evaluation ran all 225. The same command with `--benchmark gpqa-diamond` reproduces the paper's GPQA comparison (74.0 adaptive, 85.3 random with history, 101.9 plain random).
 
 For a new full-bank evaluation, pass its local run directory to the same analysis:
 

@@ -19,6 +19,11 @@ from history_belief import build_belief, estimate
 REPLAYS = 300
 TARGET = 0.05
 BATCH = 8
+NEMOTRON = "openrouter/nvidia/nemotron-3.5-super-vl"
+REFERENCE_FILES = {
+    "gpqa-diamond": ROOT / "data/nemotron-gpqa-run1.csv",
+    "aider-polyglot": ROOT / "data/nemotron-polyglot-run1.csv",
+}
 
 
 def align_outcomes(tasks, pairs):
@@ -45,7 +50,7 @@ def random_stops(history, outcomes, orders, method):
         first = (stops == total) & (widths <= TARGET)
         stops[first] = n
         covered[first] = np.abs(means[first] - outcomes.mean()) <= widths[first]
-    return stops.mean(), covered.mean()
+    return stops, covered
 
 
 def adaptive_stops(history, outcomes, rng):
@@ -66,7 +71,7 @@ def adaptive_stops(history, outcomes, rng):
                     stop, covers = n, abs(mean - truth) <= width
         stops.append(stop)
         covered.append(covers)
-    return np.mean(stops), np.mean(covered)
+    return np.array(stops), np.array(covered)
 
 
 def main():
@@ -87,7 +92,7 @@ def main():
     )
     args = parser.parse_args()
     benchmark = args.benchmark or "gpqa-diamond"
-    model = args.model or "openrouter/nvidia/nemotron-3.5-super-vl"
+    model = args.model or NEMOTRON
     if args.run:
         if args.benchmark or args.model:
             parser.error("--run reads the benchmark and model from its saved configuration")
@@ -100,7 +105,12 @@ def main():
         ]
         pairs = [(task, v["reward"]) for batch in batches for task, v in batch["trials"].items()]
     else:
-        with (args.outcomes or ROOT / "data/nemotron-gpqa-run1.csv").open(newline="") as stream:
+        path = args.outcomes
+        if path is None:
+            if benchmark not in REFERENCE_FILES or model != NEMOTRON:
+                parser.error("Provide --outcomes for this benchmark and model, or use --run")
+            path = REFERENCE_FILES[benchmark]
+        with path.open(newline="") as stream:
             pairs = [(row["task"], row[args.reward_column]) for row in csv.DictReader(stream)]
     bank = select_history(args.history, benchmark, model)
     tasks, history = bank["tasks"], np.array(bank["scores"])
@@ -118,12 +128,29 @@ def main():
     print(f"Full score: {outcomes.sum():g}/{len(tasks)} ({outcomes.mean():.1%})")
     print("First interval within ±5 percentage points")
     print(f"{'Method':<28}{'Mean tasks':>12}{'Coverage':>12}")
-    for label, (tasks_used, coverage) in [
+    methods = [
         ("Adaptive + history", adaptive_stops(history, outcomes, rng)),
         ("Random + history", random_stops(history, outcomes, orders, "reg_shrunk")),
         ("Plain random", random_stops(history, outcomes, orders, "plain")),
-    ]:
-        print(f"{label:<28}{tasks_used:>12.1f}{coverage:>12.1%}")
+    ]
+    for label, (stops, covered) in methods:
+        print(f"{label:<28}{stops.mean():>12.1f}{covered.mean():>12.1%}")
+
+    adaptive, plain = methods[0][1][0], methods[2][1][0]
+    difference = plain.mean() - adaptive.mean()
+    direction = "fewer" if difference >= 0 else "more"
+    print(
+        f"Adaptive + history used {abs(difference):.1f} {direction} tasks than plain random "
+        f"({abs(difference) / plain.mean():.1%} {direction}, mean across replays)."
+    )
+    if np.all(plain == plain[0]):
+        print(f"Plain random stopped at {plain[0]:g} tasks in all {len(plain)} replays.")
+        return
+    low, high = np.quantile(plain, [0.1, 0.9], method="inverted_cdf")
+    print(
+        f"Plain random stopping counts: 10th percentile {low:g}, median {np.median(plain):g}, "
+        f"90th percentile {high:g}."
+    )
 
 
 if __name__ == "__main__":
