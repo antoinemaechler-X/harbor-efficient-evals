@@ -40,4 +40,12 @@ The original run scored **169/198 (85.4%)**. Each method is replayed 300 times. 
 | Random selection with history | 85.3 | 93.0% |
 | Plain random sampling | 101.9 | 91.3% |
 
+For a new full-bank evaluation, pass its local run directory to the same analysis:
+
+```sh
+uv run --locked python experiments/harbor-reproduction/replay.py --run runs/<vm-name>
+```
+
+The [Nemotron–Polyglot repeat](experiments/nemotron-polyglot-repeat/README.md) records the full evaluation command and reference comparison.
+
 [Protocol and verification](experiments/harbor-reproduction/README.md) · [Estimation code](experiments/single-run-history-estimator/) · [Experiment index](experiments/README.md) · [Research notes](research/README.md)

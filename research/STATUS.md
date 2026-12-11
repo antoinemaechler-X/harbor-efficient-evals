@@ -2,6 +2,8 @@
 
 **December 10, 2026.** The [offline replay](../README.md) recovers the November 18 Nemotron GPQA stopping comparison from two compact inputs. A [new gpt-oss-20b run](../experiments/harbor-reproduction/gpt-oss-gpqa-vm.json) verified benchmark selection, history filtering, grading, and result retrieval on a fresh GCE VM.
 
+**December 10, 2026.** Launched a [225-task Nemotron–Polyglot repeat](../experiments/nemotron-polyglot-repeat/README.md) to check whether the original mean saving of 41 tasks at ±5 percentage points persists.
+
 ## October archive
 
 Updated **2026-10-12 (Pacific)**, from saved repository evidence. This page is not a live

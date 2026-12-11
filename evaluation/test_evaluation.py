@@ -49,6 +49,27 @@ class EvaluationTest(unittest.TestCase):
 
 
 class WorkerTest(unittest.TestCase):
+    def test_polyglot_cpp_build_failure_vs_missing_verifier(self):
+        import json
+        from evaluation.worker import graded_trial
+
+        with tempfile.TemporaryDirectory() as folder:
+            trial = Path(folder)
+            record = trial / "result.json"
+            record.write_text(
+                json.dumps(
+                    {
+                        "task_name": "polyglot_cpp_example",
+                        "exception_info": {"exception_type": "RewardFileNotFoundError"},
+                    }
+                )
+            )
+            self.assertIsNone(graded_trial(record, "aider-polyglot")[1])
+            (trial / "verifier").mkdir()
+            (trial / "verifier/test-stdout.txt").write_text("test.cpp:14:2: error: no matching function")
+            grade = graded_trial(record, "aider-polyglot")[1]
+            self.assertEqual((grade["reward"], grade["exception"]), (0, "CppBuildFailure"))
+
     def test_partial_final_batch_and_ungraded_trials(self):
         from contextlib import chdir
         import json
