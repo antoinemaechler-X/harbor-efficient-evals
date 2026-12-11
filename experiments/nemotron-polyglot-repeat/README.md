@@ -12,3 +12,5 @@ uv run evaluate.py --benchmark aider-polyglot --model openrouter/nvidia/nemotron
 ```
 
 **December 10, recovery.** The initial worker stopped after 32 tasks. We copied the trial records, verified the four saved batches against the seeded draws, and resumed on the same VM from batch five under a system service. The interruption adds idle VM time to the end-to-end clock.
+
+**December 11, stopped.** The last complete batch saved locally brought the run to 128 of 225 tasks. The first interval within ±5 percentage points occurred after 104 tasks (46.8% ±4.6 points). The controller was disabled and the VM was shut down on request. The partial bank cannot establish the repeat's full score or support the planned matched replay against plain random sampling.
