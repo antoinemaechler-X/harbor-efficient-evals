@@ -10,3 +10,5 @@ Use the original model and seed, six historical models, pinned Polyglot revision
 uv run evaluate.py --benchmark aider-polyglot --model openrouter/nvidia/nemotron-3.5-super-vl \
   --tasks 225 --batch-size 8 --seed 3183486943371965360 --vm-hours 12
 ```
+
+**December 10, recovery.** The initial worker stopped after 32 tasks. We copied the trial records, verified the four saved batches against the seeded draws, and resumed on the same VM from batch five under a system service. The interruption adds idle VM time to the end-to-end clock.

@@ -103,11 +103,27 @@ def main():
     output = Path("results")
     output.mkdir(exist_ok=True)
     os.environ["OPENROUTER_API_KEY"] = Path("openrouter.key").read_text().strip()
+    checkpoints = output / "checkpoints.jsonl"
+    saved = (
+        [json.loads(line) for line in checkpoints.read_text().splitlines()]
+        if checkpoints.exists()
+        else []
+    )
     for batch, start in enumerate(range(0, config["tasks"], config["batch_size"])):
         size = min(config["batch_size"], config["tasks"] - start)
         plan = run.plan_batch(size, np.random.default_rng([config["seed"], batch]))
         names = [tasks[draw["task"]] for draw in plan]
         job = f"batch-{batch:03d}"
+        if batch < len(saved):
+            prior = saved[batch]
+            if prior["tasks"] != names or prior["draws"] != plan or prior["n"] != start + size:
+                sys.exit(f"{job}: saved checkpoint does not match this configuration")
+            run.record(
+                plan, {draw["task"]: prior["trials"][name]["reward"] for draw, name in zip(plan, names)}
+            )
+            continue
+        if (output / job).exists() or (output / f"{job}.json").exists():
+            sys.exit(f"{job}: found an unfinished batch; preserve and inspect its trials before resuming")
         print(f"{job}: {', '.join(names)}", flush=True)
         trials = grade_batch(config, names, job, output)
         run.record(plan, {draw["task"]: trials[name]["reward"] for draw, name in zip(plan, names)})

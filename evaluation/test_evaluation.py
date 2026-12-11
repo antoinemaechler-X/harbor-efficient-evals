@@ -133,3 +133,13 @@ class WorkerTest(unittest.TestCase):
                         ]
                         self.assertEqual([row["n"] for row in logs], [2, 3])
                         self.assertEqual(len(set(logs[0]["tasks"] + logs[1]["tasks"])), 3)
+                        # Reconstruct the first checkpoint, then dispatch only the unfinished batch.
+                        checkpoint = Path("results/checkpoints.jsonl")
+                        lines = checkpoint.read_text().splitlines(keepends=True)
+                        checkpoint.write_text(lines[0])
+                        Path("results/batch-001").rename("results/prior-batch-001")
+                        Path("results/batch-001.json").rename("results/prior-batch-001.json")
+                        with patch.object(worker.subprocess, "run", side_effect=harbor) as resumed:
+                            worker.main()
+                        self.assertEqual(resumed.call_count, 1)
+                        self.assertEqual(checkpoint.read_text(), "".join(lines))
